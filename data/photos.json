@@ -1723,6 +1723,33 @@
   "caption": "Gravestone of Levicy Nobles, wife of David Sears, recording her age as 76 years.",
   "location": "Union Hill Cemetery, Axson, Atkinson County, Georgia",
   "family_lines": ["herrin"]
+},
+{
+  "id": "jackson-s-williams-grave",
+  "file": "jackson_s_williams_grave.jpg",
+  "type": "grave",
+  "people": [
+    "jackson-s-williams-1830"
+  ],
+  "caption": "Gravestone of J. S. Williams, born February 21, 1830, and died February 10, 1882.",
+  "family_lines": ["herrin"]
+},
+{
+  "id": "jane-elizabeth-booth-fales-grave",
+  "file": "jane_elizabeth_booth_fales_grave.jpg",
+  "type": "grave",
+  "people": ["jane-elizabeth-booth-1845"],
+  "caption": "Gravestone of Elizabeth W. Fales, recording May 17, 1845–January 13, 1929. Photograph shared on Find a Grave; contributor attribution supplied by Art Singletary: patriciaannhand@outlook.com.",
+  "location": "Red Bluff Cemetery, Georgia",
+  "family_lines": ["herrin"]
+},
+{
+  "id": "jane-elizabeth-booth-fales-portrait",
+  "file": "jane_elizabeth_booth_fales_portrait.jpg",
+  "type": "portrait",
+  "people": ["jane-elizabeth-booth-1845"],
+  "caption": "Portrait identified by Art Singletary as Jane Elizabeth Booth Williams Fales. Date unknown.",
+  "family_lines": ["herrin"]
 }
 
 

@@ -5077,6 +5077,67 @@
     "David Sears — age 76, schoolteacher, born North Carolina",
     "Lavina Sears — recorded age apparently 27, keeping house, born Georgia; identified as David's daughter"
   ]
+},
+{
+  "id": "1994-john-williams-family-red-bluff",
+  "type": "Newspaper",
+  "title": "John Williams Family of Red Bluff",
+  "author": "Frances Vickers Wilkes",
+  "publisher": "The Douglas Enterprise",
+  "date": "1994-01-05",
+  "location": "Douglas, Coffee County, Georgia, United States",
+  "people": [
+    "john-williams-sr-1799",
+    "nancy-smith-1799",
+    "isham-williams-1823",
+    "zilpha-williams-1825",
+    "john-williams-1827",
+    "hezekiah-ponder-williams-1828",
+    "mary-williams-1834",
+    "martha-williams-1835",
+    "sarah-williams-1840",
+    "william-williams-1843",
+    "charlotte-herrin-1837",
+    "levi-herrin-1804",
+    "laura-williams-1855",
+    "henry-hw-palmer",
+    "william-smith-sr-1765",
+    "jackson-s-williams-1830"
+  ],
+  "family_lines": ["herrin"],
+  "documents": [
+    "1994_01_05_john_williams_family_red_bluff.jpg"
+  ],
+  "description": "Family-history article by Frances Vickers Wilkes, published January 5, 1994, on page 8-C of The Douglas Enterprise. Discusses John Williams and Nancy Smith, their ten children, settlement near Red Bluff Creek, land ownership, militia appointments, Civil War service, estate administration, and burial at Red Bluff Church cemetery. Includes descendant lists for Hezekiah Ponder Williams, Jackson S. Tobe Williams, and Elias Williams, together with family photographs and captions. This is a retrospective compiled account; individual claims require comparison with original records. Apparent printing errors include Elias's birth year as 1923 and William M. Williams's birth year as 1943. Hezekiah Ponder's birth year appears as both 1828 and 1829. Minnie Lee Doll McClelland's father is identified inconsistently as Jacob J. and Elias D. McClelland. Existing profile dates have not been changed solely to match this article. Some names and text near the lower edge are difficult to read."
+},
+{
+  "id": "jackson-s-williams-indian-wars-pension-index",
+  "type": "Military",
+  "title": "Indian Wars Pension Index — Jackson S. Williams",
+  "people": [
+    "jackson-s-williams-1830"
+  ],
+  "family_lines": ["herrin"],
+  "documents": [
+    "jackson_s_williams_indian_wars_pension_index.png"
+  ],
+  "description": "Indian Wars pension index card naming Jackson S. Williams and Elizabeth Fales, widow. Records service in Captain William H. Cone's company of Georgia–Florida mounted volunteers, with enlistment in 1857 and discharge in 1858. The remarks record his death on February 10, 1882, in Clinch County, Georgia, matching the death date reported for Jackson S. Tobe Williams in the 1994 Douglas Enterprise family-history article. The card identifies a widow's application but does not establish that a pension was awarded. Elizabeth's surname Fales differs from Booth in the newspaper article; a subsequent marriage is possible but has not been established. The filing date and application number require closer verification."
+},
+{
+  "id": "1929-elizabeth-booth-fales-death-certificate",
+  "type": "Death",
+  "title": "1929 Georgia Death Certificate — Elizabeth Fales",
+  "date": "1929-01-13",
+  "publisher": "Georgia State Board of Health, Bureau of Vital Statistics",
+  "location": "Axson, Atkinson County, Georgia, United States",
+  "people": [
+    "jane-elizabeth-booth-1845"
+  ],
+  "family_lines": ["herrin"],
+  "documents": [
+    "1929_elizabeth_booth_fales_death_certificate.jpg"
+  ],
+  "description": "Georgia death certificate, state file number 4131, registered number 25, for Elizabeth Fales, a widow residing in Atkinson County. Records death at Axson on January 13, 1929, and burial at Williams Cemetery on January 14, 1929. The birth entry appears to read May 1844, while the recorded age is 85 years and 7 months; these details conflict with each other and with the 1845 birth year in the supplied FamilySearch screenshot. Names her father as Erwin Booth, born in Clinch County, Georgia, and her mother as Margaret Reeves, birthplace unknown. Elizabeth's birthplace is recorded as Clinch County, Georgia, and her occupation as domestic. The physician recorded the cause of death as Old Age. The spouse's given name and informant's name require closer verification. The certificate was filed February 18, 1929."
 }
 
 ]

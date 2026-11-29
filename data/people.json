@@ -4897,8 +4897,58 @@
   "biography": [
     "According to Folks Huxford's Pioneers of Wiregrass Georgia, volume 1, page 248, David Sears was born in 1830 to David Sears and Levicy Nobles. The sketch reports that he married Jane Arnold, daughter of James Arnold."
   ]
-}
+},
 
+{
+  "id": "jackson-s-williams-1830",
+  "first_name": "Jackson",
+  "middle_name": "S.",
+  "last_name": "Williams",
+  "nickname": "Tobe",
+  "family_lines": ["herrin"],
+  "birth_date": "1830-02-21",
+  "birth_year": 1830,
+  "death_year": 1882,
+  "death_date": "1882-02-10",
+  "burial_place": "Red Bluff Cemetery, Pearson, Atkinson County, Georgia",
+  "father": "john-williams-sr-1799",
+  "mother": "nancy-smith-1799",
+  "spouses": [
+   "jane-elizabeth-booth-1845"
+  ],
+  "biography": [
+    "Jackson S. Williams, known as Tobe, was a son of John Williams and Nancy Smith. According to Frances Vickers Wilkes's article John Williams Family of Red Bluff, published in The Douglas Enterprise on January 5, 1994, he was born in 1830 and grew up in the Red Bluff community.",
+    "The article identifies his wife as Elizabeth Booth, daughter of the Reverend Irwin R. Booth, and lists eight children: Georgia Ann, Binkley, Irwin, Nancy, Charles Wesley, Margaret, Mary, and Jackson S. Jr.",
+    "The article reports that Jackson served as a justice of the peace in the 1061st Militia District of Clinch County during 1852–1853. His home was on land lot 192, and his holdings included lot 193 and seventy acres of lot 174 in the seventh land district.",
+    "According to the article, Jackson enlisted at Waresboro on May 10, 1862, in Company K, 26th Georgia Infantry, Confederate Army, and served three years. These details await comparison with his military service records.",
+    "An Indian Wars pension index card records Jackson S. Williams serving in Captain William H. Cone's company of Georgia–Florida mounted volunteers from 1857 to 1858. Its notation of his death on February 10, 1882, in Clinch County matches the family-history article. The card names Elizabeth Fales as his widow, while the article identifies his wife as Elizabeth Booth. The surname difference remains a research question.",
+    "The article reports that Jackson died at home on February 10, 1882. On April 3, 1882, his widow Elizabeth was appointed guardian of their children except the eldest, Georgia Ann. It also reports that Elizabeth received a Confederate widow's pension and that the estate lands were sold for partition in January 1906.",
+    "His gravestone identifies him as J. S. Williams and records his birth as February 21, 1830, and death as February 10, 1882. The death date agrees with his Indian Wars pension index and the published family-history article."
+  ]
+},
+{
+  "id": "jane-elizabeth-booth-1845",
+  "first_name": "Jane",
+  "middle_name": "Elizabeth",
+  "last_name": "Booth",
+  "family_lines": ["herrin"],
+  "birth_date": "1845-05-17",
+  "birth_year": 1845,
+  "death_year": 1929,
+  "death_date": "1929-01-13",
+  "death_place": "Axson, Atkinson County, Georgia, United States",
+  "burial_place": "Red Bluff Cemetery, Pearson, Atkinson County, Georgia",
+  "spouses": [
+    "jackson-s-williams-1830"
+  ],
+  "biography": [
+    "Jane Elizabeth Booth was the daughter of Erwin Booth and Margaret Reeves, according to her Georgia death certificate, which records her name as Elizabeth Fales. Her gravestone gives her birth date as May 17, 1845. The death certificate's birth entry appears to read May 1844 and gives an age of 85 years and seven months, leaving conflicting birth information.",
+    "Elizabeth married Jackson S. Williams, known as Tobe. The 1994 Douglas Enterprise article John Williams Family of Red Bluff identifies her as Elizabeth Booth and lists eight children: Georgia Ann, Brinkley, Irwin, Nancy, Charles Wesley, Margaret, Mary, and Jackson S. Jr.",
+    "Jackson died on February 10, 1882. According to the newspaper account, Elizabeth was appointed guardian of their children, except the eldest daughter Georgia Ann, on April 3, 1882. The article also reports that she received a Confederate widow's pension.",
+    "Jackson's Indian Wars pension index identifies his widow as Elizabeth Fales. Her death certificate also uses the surname Fales and records her as widowed. Her later marriage history remains to be documented with original records.",
+    "Elizabeth died on January 13, 1929, in Axson, Atkinson County, Georgia, and was buried at Red Bluff Cemetery. Her death certificate records burial the following day at a cemetery named Williams Cemetery. Whether Williams Cemetery was an earlier or alternate name for Red Bluff remains to be confirmed."
+  ]
+}
 
 
 

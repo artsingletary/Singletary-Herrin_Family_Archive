@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jackson S. "Tobe" Williams | Singletary-Herrin Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="#">Reunions</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Jackson S. "Tobe" Williams</h1>
+
+
+            <p><strong>1830–1882</strong></p>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        February 21, 1830
+
+
+
+                </p>
+
+
+
+
+                 <p>
+                    <strong>Died:</strong>
+                    February 10, 1882
+
+
+                 </p>
+
+
+
+                <p>
+                    <strong>Buried:</strong>
+                    <a href="../cemeteries/red-bluff-cemetery.html">
+                        Red Bluff Cemetery
+                    </a>
+                    — Pearson,
+                    Atkinson County,
+                    Georgia
+                </p>
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+                <p>
+                    <strong>Father:</strong>
+
+                    <a href="john-williams-sr-1799.html">
+                        John Williams Sr.
+                    </a>
+                </p>
+
+
+
+
+                <p>
+                    <strong>Mother:</strong>
+
+                    <a href="nancy-smith-1799.html">
+                        Nancy Smith
+                    </a>
+                </p>
+
+
+
+
+
+                <h3>Siblings</h3>
+
+                <ul>
+
+
+
+                        <li>
+                            <a href="hezekiah-ponder-williams-1828.html">
+                                Hezekiah Ponder Williams
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="isham-williams-1823.html">
+                                Isham Williams
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="john-williams-1827.html">
+                                John Williams
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="martha-williams-1835.html">
+                                Martha Williams
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="mary-williams-1834.html">
+                                Mary Williams
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="sarah-williams-1840.html">
+                                Sarah Williams
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="william-williams-1843.html">
+                                William M. Williams
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="zilpha-williams-1825.html">
+                                Zilpha Williams
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="jane-elizabeth-booth-1845.html">
+                              Jane Elizabeth Booth
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+                <p>No military service information has been added.</p>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>Jackson S. Williams, known as Tobe, was a son of John Williams and Nancy Smith. According to Frances Vickers Wilkes's article John Williams Family of Red Bluff, published in The Douglas Enterprise on January 5, 1994, he was born in 1830 and grew up in the Red Bluff community.</p>
+
+                 <p>The article identifies his wife as Elizabeth Booth, daughter of the Reverend Irwin R. Booth, and lists eight children: Georgia Ann, Binkley, Irwin, Nancy, Charles Wesley, Margaret, Mary, and Jackson S. Jr.</p>
+
+                 <p>The article reports that Jackson served as a justice of the peace in the 1061st Militia District of Clinch County during 1852–1853. His home was on land lot 192, and his holdings included lot 193 and seventy acres of lot 174 in the seventh land district.</p>
+
+                 <p>According to the article, Jackson enlisted at Waresboro on May 10, 1862, in Company K, 26th Georgia Infantry, Confederate Army, and served three years. These details await comparison with his military service records.</p>
+
+                 <p>An Indian Wars pension index card records Jackson S. Williams serving in Captain William H. Cone's company of Georgia–Florida mounted volunteers from 1857 to 1858. Its notation of his death on February 10, 1882, in Clinch County matches the family-history article. The card names Elizabeth Fales as his widow, while the article identifies his wife as Elizabeth Booth. The surname difference remains a research question.</p>
+
+                 <p>The article reports that Jackson died at home on February 10, 1882. On April 3, 1882, his widow Elizabeth was appointed guardian of their children except the eldest, Georgia Ann. It also reports that Elizabeth received a Confederate widow's pension and that the estate lands were sold for partition in January 1906.</p>
+
+                 <p>His gravestone identifies him as J. S. Williams and records his birth as February 21, 1830, and death as February 10, 1882. The death date agrees with his Indian Wars pension index and the published family-history article.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                 <p>No additional photographs have been added.</p>
+
+
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Grave &amp; Burial</h2>
+
+            <div class="photo-gallery">
+
+
+
+                    <figure class="gallery-photo">
+
+                        <img
+                            src="https://d19qead08pko0m.cloudfront.net/photos/jackson_s_williams_grave.jpg"
+                            alt="Gravestone of J. S. Williams, born February 21, 1830, and died February 10, 1882."
+                        >
+
+
+
+                            <figcaption>
+                                Gravestone of J. S. Williams, born February 21, 1830, and died February 10, 1882.
+
+
+
+                            </figcaption>
+
+
+
+                    </figure>
+
+
+
+            </div>
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+             <ol>
+
+
+
+                    <li>
+
+                        <strong>John Williams Family of Red Bluff</strong>
+
+
+                            <br>
+                            Type: Newspaper
+
+
+
+                            <p>
+                                 Family-history article by Frances Vickers Wilkes, published January 5, 1994, on page 8-C of The Douglas Enterprise. Discusses John Williams and Nancy Smith, their ten children, settlement near Red Bluff Creek, land ownership, militia appointments, Civil War service, estate administration, and burial at Red Bluff Church cemetery. Includes descendant lists for Hezekiah Ponder Williams, Jackson S. Tobe Williams, and Elias Williams, together with family photographs and captions. This is a retrospective compiled account; individual claims require comparison with original records. Apparent printing errors include Elias's birth year as 1923 and William M. Williams's birth year as 1943. Hezekiah Ponder's birth year appears as both 1828 and 1829. Minnie Lee Doll McClelland's father is identified inconsistently as Jacob J. and Elias D. McClelland. Existing profile dates have not been changed solely to match this article. Some names and text near the lower edge are difficult to read.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Douglas, Coffee County, Georgia, United States
+                            </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1994_01_05_john_williams_family_red_bluff.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>Indian Wars Pension Index — Jackson S. Williams</strong>
+
+
+                            <br>
+                            Type: Military
+
+
+
+                            <p>
+                                 Indian Wars pension index card naming Jackson S. Williams and Elizabeth Fales, widow. Records service in Captain William H. Cone's company of Georgia–Florida mounted volunteers, with enlistment in 1857 and discharge in 1858. The remarks record his death on February 10, 1882, in Clinch County, Georgia, matching the death date reported for Jackson S. Tobe Williams in the 1994 Douglas Enterprise family-history article. The card identifies a widow's application but does not establish that a pension was awarded. Elizabeth's surname Fales differs from Booth in the newspaper article; a subsequent marriage is possible but has not been established. The filing date and application number require closer verification.
+                            </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/jackson_s_williams_indian_wars_pension_index.png" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+        </ol>
+
+
+    </section>
+
+
+
+    <section class="related-stories">
+
+        <h2>Related Family Stories</h2>
+
+        <div class="related-stories-list">
+
+            <article class="related-story-item">
+
+                <h3>
+                    <a href="../stories/family-ties-26th-georgia-infantry.html">
+                        Family Ties in the 26th Georgia Infantry — Draft - Research in Progress
+                    </a>
+                </h3>
+
+
+                <p>An ongoing account of relatives connected to the 26th Georgia Infantry, including the Herrin and Williams families, and the records documenting their individual experiences.</p>
+
+
+                <a class="related-story-link"
+                    href="../stories/family-ties-26th-georgia-infantry.html">
+                    Read Story &rarr;
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    </main>
+
+    <footer>
+        Singletary-Herrin Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
