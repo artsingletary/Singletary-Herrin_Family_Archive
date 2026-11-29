@@ -5173,5 +5173,36 @@
             "jackson_s_williams_confederate_service.jpeg"
         ],
         "description": "Jacket/index sheet for the compiled Confederate military service record of Jackson S. Williams, Company K, 26th Georgia Infantry. Records his rank as private both entering and leaving service and notes seven medical cards in the file. The supplied sheet does not provide enlistment or discharge dates, diagnoses, treatment locations, or details of his wound. The individual service and medical cards have not yet been examined."
+    },
+    {
+        "id": "william-m-herrin-confederate-service",
+        "type": "Military Record",
+        "title": "Compiled Confederate Military Service Record — William Herrin",
+        "people": [
+            "william-m-herrin-1831"
+        ],
+        "family_lines": [
+            "herrin"
+        ],
+        "documents": [
+            "william_herrin_confederate_service.pdf"
+        ],
+        "description": "Eight-page Fold3 export of William Herrin's compiled service file, Company K, 26th Georgia Infantry, private. The muster-roll card records enlistment April 20, 1862, at Waynesville under Captain McDonald, and absence without leave since August 19, 1864, on a roll dated November 5, 1864. A January 15, 1863 examination at Oglethorpe Barracks, Savannah, extended his furlough thirty days. A Danville hospital card dated May 23, 1864 records a complaint appearing to describe a gunshot wound of the hand and furlough May 25. Identity is supported by comparison with William Herring's Ware County pension file and Mary Herrin's widow's pension; the military cards themselves omit family identifiers. Source: National Archives, Record Group 109, publication M266, via Fold3. The absence notation is not by itself a formal desertion finding."
+    },
+    {
+        "id": "william-herrin-confederate-pension",
+        "type": "Confederate Pension",
+        "title": "Confederate Pension Application File — William Herring of Ware County",
+        "people": [
+            "william-m-herrin-1831"
+        ],
+        "family_lines": [
+            "herrin"
+        ],
+        "location": "Millwood, Ware County, Georgia, United States",
+        "documents": [
+            "william_herrin_pension_application.pdf"
+        ],
+        "description": "Twenty-five-page pension compilation, 1888–1904, for William Herring/Herrin of Millwood, Ware County, Company K, 26th Georgia Infantry. Includes his sworn applications and renewals, officer and witness testimony, physicians' examinations, and payment records. The 1888 application reports wounds at Manassas August 28, 1862, affecting his right eye and left hand and arm. Physicians documented impaired grasp and, in a detailed 1891 affidavit, disabling damage to his left arm. The 1890 application and examination describe total blindness of the right eye. Payments in 1890 and 1891 allowed $30 for loss of one eye. Later renewals describe right hand and arm injuries and give conflicting wound dates and battle names. The 1902 questionnaire and witness testimony describe return home because of wounds under hospital authority; these retrospective statements should be compared with the military roll's later absence notation. The 1903 and 1904 renewals give ages 72 and 73. Preserve conflicting birth, enlistment, and wound details rather than treating all forms as a single consistent account."
     }
 ]
