@@ -2940,13 +2940,21 @@
         "unit": "Company K, 26th Georgia Infantry",
         "rank": "Private",
         "start_date": null,
-        "end_date": null,
-        "notes": "Hezekiah P. Williams is identified as a private in Company K of the 26th Georgia Infantry. His compiled military service record references six medical cards. His enlistment and discharge dates, as well as the circumstances of any medical treatment, have not yet been established. Source: National Archives, M226, Roll 65."
+        "end_date": "1865-05-21",
+        "notes": "Hezekiah P. Williams's compiled military service records confirm his service as a private in Company K, 26th Georgia Infantry. He entered the Richmond hospital system on October 29, 1862, and was transferred to Howard's Grove Hospital, where a card records icterus, or jaundice. He was transferred to Chimborazo on December 11, admitted to Hospital No. 3 on December 12 with debilitas, or debility, and transferred to Hospital No. 2 on December 16. He returned to duty on December 22, 1862. His service file records his parole at Thomasville, Georgia, on May 21, 1865; the end date used here represents that parole. Frances Vickers Wilkes's 1994 newspaper article gives his enlistment date as April 20, 1862, and reports that a November 5, 1864 company roll listed him as sick and absent. Those two details have not been independently confirmed in the service pages reviewed. Several hospital cards bear the initials H. B. Williams but are filed under Hezekiah P. Williams. Pages concerning Benjamin A. Williams of Company A in the supplied PDF belong to a different soldier and are excluded."
       }
     ],
-    "biograpy": [
-      "Hezekiah Ponder Williams served as a private in Company K of the 26th Georgia Infantry during the American Civil War. His compiled Confederate military service record references six medical cards, although the circumstances of his military service and medical treatment have not yet been established.",
-      "On July 15, 1867, Hezekiah registered to vote in Clinch County, Georgia, during Reconstruction. His voter registration record includes an oath supporting the Constitution and laws of the United States."
+    "biography": [
+      "Hezekiah Ponder Williams, known as Ponder, was a son of John Williams and Nancy Smith. His profile records his birth in Georgia in 1828. Frances Vickers Wilkes's article John Williams Family of Red Bluff, published in The Douglas Enterprise on January 5, 1994, gives 1829 in its list of John and Nancy's children but 1828 in the heading of Ponder's individual sketch.",
+      "He married Charlotte Herrin, daughter of Levi Herrin. The newspaper article lists eleven children: Elizabeth, Laura, Ardelia, Florida, John Calloway, Mark, Olive, Sarah Ann, Elias, Thomas, and Charlotte. Ponder was a lifelong resident of the Red Bluff community. According to the article, his home was on land lot 194 in the seventh land district of Clinch County, an area that became part of Atkinson County in 1918.",
+      "The article reports that Ponder was elected and commissioned an ensign in the Clinch County militia's 1061st Militia District on July 6, 1861. It gives April 20, 1862, as the date he volunteered as a private in Company K, 26th Georgia Infantry, Confederate Army. His compiled military service records confirm his company, regiment, and rank, although the pages reviewed do not independently establish that enlistment date.",
+      "His military records document hospitalization in Richmond, Virginia, in 1862. On October 29, he passed through the Receiving and Wayside Hospital and was transferred to Howard's Grove Hospital. A hospital card records his illness as icterus, or jaundice. Several Howard's Grove cards carry the initials H. B. Williams but are filed among Hezekiah P. Williams's service records.",
+      "He was transferred from Howard's Grove to Chimborazo on December 11, 1862. Chimborazo Hospital No. 3 recorded his admission on December 12 with debilitas, or debility. He was transferred to Hospital No. 2 on December 16 and returned to duty on December 22. These records document illness but do not establish a battle wound.",
+      "According to the newspaper article, a company roll dated November 5, 1864, listed Ponder as sick and absent. The article states that he returned home to the Red Bluff community and was unable to rejoin his command. This later absence is separate from the Richmond hospital treatment documented in 1862.",
+      "At the close of the war, Hezekiah appeared on surrender records associated with the Confederate forces surrendered at Tallahassee, Florida. His compiled service file records his parole at Thomasville, Georgia, on May 21, 1865, corroborating the parole date reported in the newspaper article.",
+      "On July 15, 1867, Hezekiah registered to vote in Clinch County, Georgia, during Reconstruction. His voter registration record includes an oath supporting the Constitution and laws of the United States.",
+      "The newspaper article reports that Charlotte Herrin Williams died on October 12, 1876. Ponder later married Ann Jane McClelland, daughter of Elias D. McClelland. According to the article, no children were born of this marriage.",
+      "Hezekiah died in 1897 and, according to the newspaper article, was buried beside Charlotte in Red Bluff Cemetery. His profile currently records February 18 as his death date, while the article gives February 28. The exact day remains unresolved."
     ]
   },
   {
@@ -4916,15 +4924,38 @@
   "spouses": [
    "jane-elizabeth-booth-1845"
   ],
-  "biography": [
-    "Jackson S. Williams, known as Tobe, was a son of John Williams and Nancy Smith. According to Frances Vickers Wilkes's article John Williams Family of Red Bluff, published in The Douglas Enterprise on January 5, 1994, he was born in 1830 and grew up in the Red Bluff community.",
-    "The article identifies his wife as Elizabeth Booth, daughter of the Reverend Irwin R. Booth, and lists eight children: Georgia Ann, Binkley, Irwin, Nancy, Charles Wesley, Margaret, Mary, and Jackson S. Jr.",
-    "The article reports that Jackson served as a justice of the peace in the 1061st Militia District of Clinch County during 1852–1853. His home was on land lot 192, and his holdings included lot 193 and seventy acres of lot 174 in the seventh land district.",
-    "According to the article, Jackson enlisted at Waresboro on May 10, 1862, in Company K, 26th Georgia Infantry, Confederate Army, and served three years. These details await comparison with his military service records.",
-    "An Indian Wars pension index card records Jackson S. Williams serving in Captain William H. Cone's company of Georgia–Florida mounted volunteers from 1857 to 1858. Its notation of his death on February 10, 1882, in Clinch County matches the family-history article. The card names Elizabeth Fales as his widow, while the article identifies his wife as Elizabeth Booth. The surname difference remains a research question.",
-    "The article reports that Jackson died at home on February 10, 1882. On April 3, 1882, his widow Elizabeth was appointed guardian of their children except the eldest, Georgia Ann. It also reports that Elizabeth received a Confederate widow's pension and that the estate lands were sold for partition in January 1906.",
-    "His gravestone identifies him as J. S. Williams and records his birth as February 21, 1830, and death as February 10, 1882. The death date agrees with his Indian Wars pension index and the published family-history article."
-  ]
+  "military_service": [
+  {
+    "branch": "Georgia–Florida Mounted Volunteers",
+    "conflict": "Indian Wars",
+    "unit": "Captain William H. Cone's company",
+    "start_date": "1857",
+    "end_date": "1858",
+    "notes": "Jackson's Indian Wars pension index records enlistment in 1857 and discharge in 1858. Exact dates and rank have not been established."
+  },
+  {
+    "branch": "Confederate Army",
+    "conflict": "American Civil War",
+    "side": "Confederate",
+    "unit": "Company K, 26th Georgia Infantry",
+    "rank": "Private",
+    "start_date": null,
+    "end_date": null,
+    "notes": "His compiled Confederate service record jacket confirms Company K, 26th Georgia Infantry, with the rank of private entering and leaving service, and notes seven medical cards. Elizabeth's 1911 pension application and fellow soldier D. C. Carmichael's testimony report enlistment at Waresboro in August 1861; the 1994 newspaper article instead gives May 10, 1862. Pension testimony describes his return home wounded on authorized leave and inability to rejoin his command before surrender. The individual service and medical cards are needed to verify dates and medical details."
+  }
+],
+"biography": [
+  "Jackson S. Williams, known as Tobe, was born on February 21, 1830, according to his gravestone. He was a son of John Williams and Nancy Smith and grew up in the Red Bluff community, as described in Frances Vickers Wilkes's article John Williams Family of Red Bluff, published in The Douglas Enterprise on January 5, 1994.",
+  "According to the newspaper account, Jackson served as a justice of the peace in the 1061st Militia District of Clinch County during 1852–1853. His home stood on land lot 192, and his holdings included lot 193 and seventy acres of lot 174 in the seventh land district.",
+  "An Indian Wars pension index records Jackson's service in Captain William H. Cone's company of Georgia–Florida mounted volunteers, with enlistment in 1857 and discharge in 1858. His exact service dates and rank for this period have not been established.",
+  "During the Civil War, Jackson served in Company K, 26th Georgia Infantry, Confederate Army. In Elizabeth's 1911 widow's pension application, she and fellow soldier D. C. Carmichael reported that he enlisted at Waresboro in August 1861. The newspaper article instead gives May 10, 1862, and identifies him as a private. The conflicting enlistment dates remain to be checked against his military service records.",
+  "Jackson's compiled Confederate service record jacket confirms his service as a private in Company K, 26th Georgia Infantry, and notes seven medical cards in his file. The jacket does not describe his treatment or establish the date and circumstances of his wound.",
+  "The pension testimony states that Jackson returned home on authorized leave because of a wound and was unable to rejoin his command before its surrender. Carmichael testified that Jackson was at home when the command surrendered at Appomattox. The circumstances and date of his wound have not yet been established.",
+  "Jackson married Elizabeth Booth on May 8, 1866, in Ware County, Georgia, according to a sworn statement by D. C. Carmichael, who said he witnessed the marriage. The newspaper account identifies Elizabeth as a daughter of the Reverend Irwin R. Booth and lists eight children: Georgia Ann, Binkley, Irwin, Nancy, Charles Wesley, Margaret, Mary, and Jackson S. Jr. Other family records use Brinkley rather than Binkley and identify Mary as Mary Louise.",
+  "Jackson died on February 10, 1882, and was buried at Red Bluff Cemetery. His gravestone, Indian Wars pension index, and the newspaper account agree on his death date. The newspaper reports that he died at home and that Elizabeth was appointed guardian of their children, except the eldest daughter Georgia Ann, on April 3, 1882.",
+  "Elizabeth later appears under the surname Fales in both pension records and her death certificate. Her 1911 Confederate widow's pension application identifies Jackson Williams as her deceased husband, connecting the Booth and Fales names, although her later marriage history remains to be documented with an original marriage record.",
+  "The newspaper reports that Jackson's estate lands were sold for partition in January 1906. Elizabeth's pension file documents her application and confirms that she subsequently received a pension. After her death on January 13, 1929, Irwin Williams applied for pension money due to help meet expenses of her final illness and burial."
+]
 },
 {
   "id": "jane-elizabeth-booth-1845",

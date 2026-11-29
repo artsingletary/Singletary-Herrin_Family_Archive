@@ -3594,14 +3594,17 @@
         ],
         "date": "",
         "location": "Georgia",
-        "description": "Compiled Confederate military service record cover identifying Hezekiah P. Williams as a private in Company K, 26th Georgia Infantry. The cover indicates that the service file contains six medical cards. Additional service records are needed to establish the dates and circumstances of his military service.",
+        "description": "Compiled Confederate military service records identifying Hezekiah P. Williams as a private in Company K, 26th Georgia Infantry. The edited 15-page Fold3 PDF retains his service jacket, surrender and parole cards, hospital records, and source information; duplicate scans and unrelated Benjamin A. Williams papers were removed. Hospital records document admission to the Richmond hospital system on October 29, 1862, treatment at Howard's Grove for icterus (jaundice), transfer to Chimborazo in December with debility, and return to duty on December 22, 1862. A parole card records Thomasville, Georgia, May 21, 1865. Several hospital cards bear the initials H. B. Williams but are filed under Hezekiah P. Williams.",
         "supports": [
-            "Hezekiah P. Williams served as a Confederate private",
-            "Military unit identified as Company K, 26th Georgia Infantry",
-            "Compiled service file contains six medical cards"
+            "Service as a private in Company K, 26th Georgia Infantry, Confederate Army",
+            "Richmond hospital admission on October 29, 1862, with icterus recorded at Howard's Grove",
+            "Transfer to Chimborazo in December 1862 and treatment for debility",
+            "Return to duty on December 22, 1862",
+            "Parole at Thomasville, Georgia, on May 21, 1865"
         ],
         "documents": [
-            "hezekiah_ponder_williams_confederate_service.jpg"
+            "hezekiah_ponder_williams_confederate_service.jpg",
+            "hezekiah_ponder_williams_confederate_service.pdf"
         ]
     },
     {
@@ -5138,6 +5141,37 @@
     "1929_elizabeth_booth_fales_death_certificate.jpg"
   ],
   "description": "Georgia death certificate, state file number 4131, registered number 25, for Elizabeth Fales, a widow residing in Atkinson County. Records death at Axson on January 13, 1929, and burial at Williams Cemetery on January 14, 1929. The birth entry appears to read May 1844, while the recorded age is 85 years and 7 months; these details conflict with each other and with the 1845 birth year in the supplied FamilySearch screenshot. Names her father as Erwin Booth, born in Clinch County, Georgia, and her mother as Margaret Reeves, birthplace unknown. Elizabeth's birthplace is recorded as Clinch County, Georgia, and her occupation as domestic. The physician recorded the cause of death as Old Age. The spouse's given name and informant's name require closer verification. The certificate was filed February 18, 1929."
-}
-
+},
+    {
+        "id": "jackson-williams-elizabeth-fales-confederate-pension",
+        "type": "Military",
+        "title": "Confederate Widow's Pension File — Elizabeth Fales, Widow of Jackson Williams",
+        "location": "Clinch and Atkinson counties, Georgia, United States",
+        "people": [
+            "jackson-s-williams-1830",
+            "jane-elizabeth-booth-1845"
+        ],
+        "family_lines": [
+            "herrin"
+        ],
+        "documents": [
+            "jackson_williams_elizabeth_fales_confederate_pension.pdf"
+        ],
+        "description": "Seven-page compilation containing Elizabeth Fales's 1911 Confederate widow's pension application, supporting service and marriage testimony, property affidavits, and 1929 documents concerning pension money due after her death and expenses of her final illness and burial. Elizabeth and service witness D. C. Carmichael report that Jackson Williams enlisted at Waresboro in August 1861 in Company K, 26th Georgia Infantry. This differs from the May 10, 1862, enlistment date in the 1994 Douglas Enterprise article. They state that Jackson was home on authorized leave because of a wound when his command surrendered and that his wound prevented his return. A separate affidavit by Carmichael states that he witnessed Jackson Williams and Elizabeth Booth marry May 8, 1866, in Ware County. The later papers confirm Elizabeth's pensioner status and death on January 13, 1929, and include an application by Irwin Williams and itemized medical and burial expenses. These are retrospective sworn statements; the enlistment date and details of Jackson's wound should be compared with his military service records."
+    },
+    {
+        "id": "jackson-s-williams-confederate-service",
+        "type": "Military",
+        "title": "Compiled Confederate Service Record Jacket — Jackson S. Williams",
+        "people": [
+            "jackson-s-williams-1830"
+        ],
+        "family_lines": [
+            "herrin"
+        ],
+        "documents": [
+            "jackson_s_williams_confederate_service.jpeg"
+        ],
+        "description": "Jacket/index sheet for the compiled Confederate military service record of Jackson S. Williams, Company K, 26th Georgia Infantry. Records his rank as private both entering and leaving service and notes seven medical cards in the file. The supplied sheet does not provide enlistment or discharge dates, diagnoses, treatment locations, or details of his wound. The individual service and medical cards have not yet been examined."
+    }
 ]
