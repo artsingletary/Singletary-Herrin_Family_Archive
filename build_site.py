@@ -138,7 +138,7 @@ def get_sources(person_id):
     person_sources = []
 
     for source in sources:
-        if person_id in source.get("people", []):
+        if person_id in source.get("people", []) and source.get("show_on_profiles", True):
             person_sources.append(source)
 
     person_sources.sort(
@@ -665,6 +665,7 @@ for story in published_stories:
     story_data = story.copy()
     story_data["people_details"] = story_people
     story_data["source_details"] = story_sources
+    story_data["sections"] = [dict(section, source_details=[sources_by_id[source_id] for source_id in section.get("sources", []) if source_id in sources_by_id]) for section in story.get("sections", [])]
 
     # Render the individual story
     html = story_template.render(

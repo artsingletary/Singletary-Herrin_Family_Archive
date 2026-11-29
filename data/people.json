@@ -4916,7 +4916,9 @@
   "middle_name": "S.",
   "last_name": "Williams",
   "nickname": "Tobe",
-  "family_lines": ["herrin"],
+  "family_lines": [
+    "herrin"
+  ],
   "birth_date": "1830-02-21",
   "birth_year": 1830,
   "death_year": 1882,
@@ -4925,40 +4927,40 @@
   "father": "john-williams-sr-1799",
   "mother": "nancy-smith-1799",
   "spouses": [
-   "jane-elizabeth-booth-1845"
+    "jane-elizabeth-booth-1845"
   ],
   "military_service": [
-  {
-    "branch": "Georgia–Florida Mounted Volunteers",
-    "conflict": "Indian Wars",
-    "unit": "Captain William H. Cone's company",
-    "start_date": "1857",
-    "end_date": "1858",
-    "notes": "Jackson's Indian Wars pension index records enlistment in 1857 and discharge in 1858. Exact dates and rank have not been established."
-  },
-  {
-    "branch": "Confederate Army",
-    "conflict": "American Civil War",
-    "side": "Confederate",
-    "unit": "Company K, 26th Georgia Infantry",
-    "rank": "Private",
-    "start_date": null,
-    "end_date": null,
-    "notes": "His compiled Confederate service record jacket confirms Company K, 26th Georgia Infantry, with the rank of private entering and leaving service, and notes seven medical cards. Elizabeth's 1911 pension application and fellow soldier D. C. Carmichael's testimony report enlistment at Waresboro in August 1861; the 1994 newspaper article instead gives May 10, 1862. Pension testimony describes his return home wounded on authorized leave and inability to rejoin his command before surrender. The individual service and medical cards are needed to verify dates and medical details."
-  }
-],
-"biography": [
-  "Jackson S. Williams, known as Tobe, was born on February 21, 1830, according to his gravestone. He was a son of John Williams and Nancy Smith and grew up in the Red Bluff community, as described in Frances Vickers Wilkes's article John Williams Family of Red Bluff, published in The Douglas Enterprise on January 5, 1994.",
-  "According to the newspaper account, Jackson served as a justice of the peace in the 1061st Militia District of Clinch County during 1852–1853. His home stood on land lot 192, and his holdings included lot 193 and seventy acres of lot 174 in the seventh land district.",
-  "An Indian Wars pension index records Jackson's service in Captain William H. Cone's company of Georgia–Florida mounted volunteers, with enlistment in 1857 and discharge in 1858. His exact service dates and rank for this period have not been established.",
-  "During the Civil War, Jackson served in Company K, 26th Georgia Infantry, Confederate Army. In Elizabeth's 1911 widow's pension application, she and fellow soldier D. C. Carmichael reported that he enlisted at Waresboro in August 1861. The newspaper article instead gives May 10, 1862, and identifies him as a private. The conflicting enlistment dates remain to be checked against his military service records.",
-  "Jackson's compiled Confederate service record jacket confirms his service as a private in Company K, 26th Georgia Infantry, and notes seven medical cards in his file. The jacket does not describe his treatment or establish the date and circumstances of his wound.",
-  "The pension testimony states that Jackson returned home on authorized leave because of a wound and was unable to rejoin his command before its surrender. Carmichael testified that Jackson was at home when the command surrendered at Appomattox. The circumstances and date of his wound have not yet been established.",
-  "Jackson married Elizabeth Booth on May 8, 1866, in Ware County, Georgia, according to a sworn statement by D. C. Carmichael, who said he witnessed the marriage. The newspaper account identifies Elizabeth as a daughter of the Reverend Irwin R. Booth and lists eight children: Georgia Ann, Binkley, Irwin, Nancy, Charles Wesley, Margaret, Mary, and Jackson S. Jr. Other family records use Brinkley rather than Binkley and identify Mary as Mary Louise.",
-  "Jackson died on February 10, 1882, and was buried at Red Bluff Cemetery. His gravestone, Indian Wars pension index, and the newspaper account agree on his death date. The newspaper reports that he died at home and that Elizabeth was appointed guardian of their children, except the eldest daughter Georgia Ann, on April 3, 1882.",
-  "Elizabeth later appears under the surname Fales in both pension records and her death certificate. Her 1911 Confederate widow's pension application identifies Jackson Williams as her deceased husband, connecting the Booth and Fales names, although her later marriage history remains to be documented with an original marriage record.",
-  "The newspaper reports that Jackson's estate lands were sold for partition in January 1906. Elizabeth's pension file documents her application and confirms that she subsequently received a pension. After her death on January 13, 1929, Irwin Williams applied for pension money due to help meet expenses of her final illness and burial."
-]
+    {
+      "branch": "Georgia–Florida Mounted Volunteers",
+      "conflict": "Indian Wars",
+      "unit": "Captain William H. Cone's company",
+      "start_date": "1857",
+      "end_date": "1858",
+      "notes": "Jackson's Indian Wars pension index records enlistment in 1857 and discharge in 1858. Exact dates and rank have not been established."
+    },
+    {
+      "branch": "Confederate Army",
+      "conflict": "American Civil War",
+      "side": "Confederate",
+      "unit": "Company K, 26th Georgia Infantry",
+      "rank": "Private",
+      "start_date": null,
+      "end_date": "1865-05-21",
+      "notes": "Private, Company K, 26th Georgia Infantry. Company card records enlistment May 10, 1862, at Savannah; other records differ. Medical cards document illness in 1862–1863, a left-foot gunshot wound in June 1864, and thirty-day furlough July 13, 1864. Paroled Thomasville May 21, 1865 (end date represents parole). See Company K story for documents and unresolved chronology."
+    }
+  ],
+  "biography": [
+    "Jackson S. Williams, known as Tobe, was born on February 21, 1830, according to his gravestone. He was a son of John Williams and Nancy Smith and grew up in the Red Bluff community, as described in Frances Vickers Wilkes's article John Williams Family of Red Bluff, published in The Douglas Enterprise on January 5, 1994.",
+    "According to the newspaper account, Jackson served as a justice of the peace in the 1061st Militia District of Clinch County during 1852–1853. His home stood on land lot 192, and his holdings included lot 193 and seventy acres of lot 174 in the seventh land district.",
+    "An Indian Wars pension index records Jackson's service in Captain William H. Cone's company of Georgia–Florida mounted volunteers, with enlistment in 1857 and discharge in 1858. His exact service dates and rank for this period have not been established.",
+    "Jackson served as a private in Company K, 26th Georgia Infantry. A company muster-roll card records enlistment May 10, 1862, at Savannah. A hospital card gives another 1862 date, while Elizabeth's pension testimony reports Waresboro in August 1861 and the newspaper gives May 10, 1862, at Waresboro. These discrepancies remain unresolved.",
+    "His medical cards document fever treatment at Winchester in September 1862, convalescence at Farmville in October, and return to duty November 3. Chimborazo Hospital No. 2 treated him for debility from May 2 to May 30, 1863.",
+    "Stuart Hospital admitted him with a gunshot wound June 2, 1864, and transferred him to Jackson Hospital June 7. Jackson Hospital records identify a left-foot wound and grant thirty days' furlough on July 13, 1864. A company roll later lists him as absent wounded. These records support the pension testimony concerning wounds and authorized leave but do not establish the battle, exact wound date, or a leave extension through surrender. A service card records parole at Thomasville, Georgia, on May 21, 1865. His military documents and fuller service account appear in the Company K story.",
+    "Jackson married Elizabeth Booth on May 8, 1866, in Ware County, Georgia, according to a sworn statement by D. C. Carmichael, who said he witnessed the marriage. The newspaper account identifies Elizabeth as a daughter of the Reverend Irwin R. Booth and lists eight children: Georgia Ann, Binkley, Irwin, Nancy, Charles Wesley, Margaret, Mary, and Jackson S. Jr. Other family records use Brinkley rather than Binkley and identify Mary as Mary Louise.",
+    "Jackson died on February 10, 1882, and was buried at Red Bluff Cemetery. His gravestone, Indian Wars pension index, and the newspaper account agree on his death date. The newspaper reports that he died at home and that Elizabeth was appointed guardian of their children, except the eldest daughter Georgia Ann, on April 3, 1882.",
+    "Elizabeth later appears under the surname Fales in both pension records and her death certificate. Her 1911 Confederate widow's pension application identifies Jackson Williams as her deceased husband, connecting the Booth and Fales names, although her later marriage history remains to be documented with an original marriage record.",
+    "The newspaper reports that Jackson's estate lands were sold for partition in January 1906. Elizabeth's pension file documents her application and confirms that she subsequently received a pension. After her death on January 13, 1929, Irwin Williams applied for pension money due to help meet expenses of her final illness and burial."
+  ]
 },
 {
   "id": "jane-elizabeth-booth-1845",
