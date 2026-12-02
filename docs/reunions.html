@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="static/css/style.css">
+    <script src="static/js/reunions.js" defer></script>
+
+    <title>Family Reunions | Singletary-Herrin Family Archive</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="family-tree.html">Family Tree</a>
+        <a href="photos.html">Photos</a>
+        <a href="stories.html">Stories</a>
+        <a href="documents.html">Documents</a>
+        <a href="cemeteries.html">Cemeteries</a>
+        <a href="reunions.html" aria-current="page">Reunions</a>
+    </nav>
+
+    <main>
+
+        <h1>Family Reunions</h1>
+
+        <p>
+            Celebrating our shared heritage, strengthening family
+            connections, and preserving traditions for future generations.
+        </p>
+
+
+
+
+        <article class="reunion-page" id="sullivan-herrin-family-reunion">
+
+            <!-- Reunion Introduction -->
+
+            <h2>Sullivan-Herrin Family Reunion</h2>
+
+            <p>The Sullivan-Herrin Family Reunion brings family members together each year to celebrate our shared heritage, reconnect with relatives, share memories, and preserve our family traditions for future generations.</p>
+
+
+            <!-- Upcoming Reunion -->
+
+            <section class="reunion-event-card">
+
+                <h3>Next Annual Family Reunion</h3>
+
+                <p class="reunion-event-date"
+                   data-reunion-date="2027-05-01">
+                    May 1, 2027
+                </p>
+
+                <p>
+                    Usual annual schedule:
+                    First Saturday in May
+                </p>
+
+                <p class="reunion-future-details" hidden>
+                    <em>
+                        Expected reunion date based on our annual tradition.
+                        Details pending confirmation.
+                    </em>
+                </p>
+
+                <div class="reunion-countdown"
+                     data-month="5"
+                     data-weekday="Saturday"
+                     data-occurrence="1"
+                     data-timezone="America/New_York">
+
+                    <span class="reunion-countdown-days">--</span>
+                    <span>Days Until Our Next Reunion</span>
+
+                </div>
+
+                <p>
+                    Steinhatchee Community Center<br>
+                    Steinhatchee,
+                    Florida
+                </p>
+
+            </section>
+
+
+            <!-- Location and Directions -->
+
+
+
+            <section class="person-section cemetery-location">
+
+                <h3>Location &amp; Directions</h3>
+
+                <p>
+                    <strong>Steinhatchee Community Center</strong><br>
+                    1013 South Riverside Drive<br>
+                    Steinhatchee,
+                    Florida 32359
+                </p>
+
+
+                <p class="reunion-year-details">
+                    <em>
+                        Annual reunion location.
+                        Upcoming venue reservation pending confirmation.
+                    </em>
+                </p>
+
+
+                <p class="reunion-future-details" hidden>
+                    <em>
+                        Traditional annual reunion location.
+                        Future venue reservation pending confirmation.
+                    </em>
+                </p>
+
+
+
+
+
+
+
+
+                <iframe
+                    title="Map showing Steinhatchee Community Center"
+                    src="https://www.google.com/maps?q=Steinhatchee%20Community%20Center%2C%201013%20South%20Riverside%20Drive%2C%20Steinhatchee%2C%20Florida%2032359&amp;z=15&amp;output=embed"
+                    width="100%"
+                    height="350"
+                    style="border:0; border-radius:8px;"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+
+                <p>
+                    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Steinhatchee%20Community%20Center%2C%201013%20South%20Riverside%20Drive%2C%20Steinhatchee%2C%20Florida%2032359"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Get Directions in Google Maps
+                    </a>
+                </p>
+
+            </section>
+
+
+            <!-- Reunion Schedule -->
+
+            <section class="person-section">
+
+                <h3>Reunion Schedule</h3>
+
+                <div class = "reunion-year-details">
+
+
+
+
+
+
+
+
+
+
+                <p>
+                    Additional reunion details will be announced
+                    as they become available.
+                </p>
+
+
+                </div>
+
+                <p class="reunion-future-details" hidden>
+                    The schedule for the next annual reunion
+                    will be announced as details become available.
+                </p>
+
+            </section>
+
+
+            <!-- Announcements -->
+
+            <section class="person-section">
+
+                <h3>Reunion Announcements</h3>
+
+                <div class="reunion-year-details">
+
+
+
+                <p>
+                    Check back for the latest reunion announcements
+                    and updates.
+                </p>
+
+
+
+                </div>
+
+                <p class="reunion-future-details" hidden>
+                    Check back for announcements and updates
+                    about our next annual reunion.
+                </p>
+
+            </section>
+
+
+            <!-- Reunion History -->
+
+            <section class="person-section">
+
+                <h3>Our Reunion History</h3>
+
+
+
+                <p>
+                    We are working to document the history of the
+                    Sullivan-Herrin Family Reunion, including photographs,
+                    stories, and memories from previous gatherings.
+                </p>
+
+                <p>
+                    Family members are encouraged to contribute
+                    information and photographs to help preserve
+                    this important family tradition.
+                </p>
+
+
+
+            </section>
+
+
+            <!-- Stay Connected -->
+
+            <section class="person-section">
+
+                <h3>Stay Connected</h3>
+
+
+
+                <p>
+                    Connect with family members through our
+                    existing Facebook group.
+                </p>
+
+                <p>
+                    <a href="https://www.facebook.com/groups/320661455111014"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Sullivan-Herrin Family Reunion Facebook Group
+                    </a>
+                </p>
+
+
+
+                <p>
+                    Have reunion photographs, historical information,
+                    questions, or announcements to share?
+                </p>
+
+                <a class="contact-link"
+                   href="mailto:artsingletary@gmail.com?subject=Family%20Reunion">
+                    Contact the Site Administrator
+                </a>
+
+            </section>
+
+        </article>
+
+
+
+
+    </main>
+
+    <footer>
+
+        <p>Singletary-Herrin Family Archive</p>
+
+        <p>
+            Maintained by Art Singletary |
+            <a href="mailto:artsingletary@gmail.com?subject=Singletary-Herrin%20Family%20History">
+                Contact
+            </a>
+            |
+            <a href="privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+</html>

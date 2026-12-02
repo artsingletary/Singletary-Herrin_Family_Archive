@@ -1,0 +1,41 @@
+[
+  {
+    "id": "sullivan-herrin-family-reunion",
+    "name": "Sullivan-Herrin Family Reunion",
+    "family_lines": [
+      "herrin"
+    ],
+    "active": true,
+    "description": "The Sullivan-Herrin Family Reunion brings family members together each year to celebrate our shared heritage, reconnect with relatives, share memories, and preserve our family traditions for future generations.",
+    "annual_schedule": {
+      "month": 5,
+      "weekday": "Saturday",
+      "occurrence": 1,
+      "description": "First Saturday in May",
+      "timezone": "America/New_York"
+    },
+    "location": {
+      "name": "Steinhatchee Community Center",
+      "address": "1013 South Riverside Drive",
+      "city": "Steinhatchee",
+      "county": "Taylor County",
+      "state": "Florida",
+      "zip": "32359",
+      "latitude": null,
+      "longitude": null
+    },
+    "upcoming_reunion": {
+      "year": 2027,
+      "date": "2027-05-01",
+      "start_time": null,
+      "end_time": null,
+      "meal_time": null,
+      "venue_confirmed": false,
+      "details": []
+    },
+    "announcements": [],
+    "history": [],
+    "facebook_url": "https://www.facebook.com/groups/320661455111014",
+    "previous_reunions": []
+  }
+]

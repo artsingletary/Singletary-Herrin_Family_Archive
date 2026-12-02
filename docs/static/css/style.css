@@ -858,3 +858,114 @@ footer {
     margin-top: 0.25rem;
 }
 
+/* --------------------------------------------------
+   Family Reunions Page
+-------------------------------------------------- */
+
+.reunion-page {
+    margin: 30px 0 45px;
+}
+
+.reunion-page > h2 {
+    margin-bottom: 10px;
+}
+
+.reunion-event-card {
+    background-color: #3f4a3c;
+    color: white;
+    border-radius: 10px;
+    padding: 30px 25px;
+    margin: 25px 0 30px;
+    text-align: center;
+}
+
+.reunion-event-card h3 {
+    color: white;
+    margin: 0 0 15px;
+    font-size: 1.3rem;
+}
+
+.reunion-event-date {
+    font-size: 1.8rem;
+    font-weight: bold;
+    line-height: 1.4;
+    margin: 15px 0 5px;
+}
+
+.reunion-countdown {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    max-width: 280px;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: #f5f2eb;
+    color: #3f4a3c;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.reunion-countdown-days {
+    font-size: 3.5rem;
+    font-weight: bold;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+}
+
+.reunion-countdown span:last-child {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.reunion-page .person-section h3 {
+    margin-top: 0;
+}
+
+.reunion-page .person-section h4 {
+    color: #3f4a3c;
+    margin-bottom: 5px;
+}
+
+.reunion-page .cemetery-location iframe {
+    width: 100%;
+    max-width: 100%;
+    border: 0;
+    border-radius: 8px;
+}
+
+.reunion-page [hidden] {
+    display: none !important;
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .reunion-event-card {
+        padding: 25px 15px;
+    }
+
+    .reunion-event-date {
+        font-size: 1.4rem;
+    }
+
+    .reunion-countdown {
+        max-width: 240px;
+        padding: 15px;
+    }
+
+    .reunion-countdown-days {
+        font-size: 2.8rem;
+    }
+
+    .reunion-page .person-section {
+        padding: 15px;
+    }
+
+    .reunion-page .cemetery-location iframe {
+        height: 280px;
+    }
+
+}

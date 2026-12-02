@@ -1678,5 +1678,135 @@
       "findagrave_url": "https://www.findagrave.com/memorial/12190623/lonnie_sapp"
     }
   ]
+},
+{
+    "id": "mount-pleasant-cemetery",
+    "name": "Mount Pleasant Cemetery",
+    "city": "Chattahoochee",
+    "county": "Gadsden County",
+    "state": "Florida",
+    "address": "U.S. Highway 90 East, Chattahoochee, FL",
+    "latitude": 30.69390,
+    "longitude": -84.75900,
+    "description": "Mount Pleasant Cemetery is located along U.S. Highway 90 East in Chattahoochee, Gadsden County, Florida.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/72311/mount-pleasant-cemetery",
+    "burials": [
+        {
+            "person_id": "honorine-virginia-mathis-1932",
+            "name": "Honorine Virginia Mathis Grimsley",
+            "last_name": "Grimsley",
+            "years": "1932–2005",
+            "note": "1st Cousin 2x Removed",
+            "findagrave_url": "https://www.findagrave.com/memorial/140580505/honorine_virginia_grimsley"
+        },
+        {
+            "person_id": "frank-mathis-1907",
+            "name": "Frank Mathis",
+            "last_name": "Mathis",
+            "years": "1907–1969",
+            "note": "Great Granduncle",
+            "findagrave_url": "https://www.findagrave.com/memorial/117461802/frank_mathis"
+        },
+        {
+            "person_id": "minnie-ola-redman",
+            "name": "Minnie Ola Redman Mathis",
+            "last_name": "Mathis",
+            "years": "1908–1986",
+            "note": "Wife of Great Granduncle",
+            "findagrave_url": "https://www.findagrave.com/memorial/117461804/minnie_ola_mathis"
+        },
+        {
+            "name": "Melva Virginia Lawson Parramore",
+            "last_name": "Parramore",
+            "years": "1947–2005",
+            "note": "2nd Cousin 1x Removed",
+            "findagrave_url": "https://www.findagrave.com/memorial/98689866/melva_virginia_parramore"
+        }
+    ]
+},
+{
+    "id": "bethany-cemetery",
+    "name": "Bethany Cemetery",
+    "city": "Mayo",
+    "county": "Lafayette County",
+    "state": "Florida",
+    "address": "SW County Road 534, Mayo, FL 32066",
+    "latitude": 30.0858002,
+    "longitude": -83.2611008,
+    "description": "Bethany Cemetery is located in Lafayette County, Florida. The cemetery contains burials associated with the Singletary and Ducksworth families.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/71774/bethany-cemetery",
+    "burials": [
+        {
+            "name": "Anita Ducksworth Davis",
+            "last_name": "Davis",
+            "years": "1960–2004",
+            "note": "1st Cousin 1x Removed",
+            "findagrave_url": "https://www.findagrave.com/memorial/95568306/anita_davis"
+        },
+        {
+            "person_id": "margaret-singletary-1940",
+            "name": "Margaret Singletary Ducksworth",
+            "last_name": "Ducksworth",
+            "years": "1940–2021",
+            "note": "Grandaunt",
+            "findagrave_url": "https://www.findagrave.com/memorial/130633201/margaret_ducksworth"
+        },
+        {
+            "name": "Willard Roland Ducksworth",
+            "last_name": "Ducksworth",
+            "years": "1931–2008",
+            "note": "Husband of Grandaunt",
+            "findagrave_url": "https://www.findagrave.com/memorial/24291053/willard_roland_ducksworth"
+        }
+    ]
+},
+{
+    "id": "day-cemetery",
+    "name": "Day Cemetery",
+    "city": "Day",
+    "county": "Lafayette County",
+    "state": "Florida",
+    "address": null,
+    "latitude": 30.193433,
+    "longitude": -83.288183,
+    "description": "Day Cemetery is located in Day, Lafayette County, Florida. The cemetery includes members of the Bell, Shiver, and Singletary families.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/1864188/day-cemetery",
+    "burials": [
+        {
+            "name": "Oliver Bell",
+            "last_name": "Bell",
+            "years": "1915–1984",
+            "note": "2nd Cousin 2x Removed",
+            "findagrave_url": "https://www.findagrave.com/memorial/53755257/oliver-bell"
+        },
+        {
+            "name": "Annie Lucille Nichols Shiver",
+            "last_name": "Shiver",
+            "years": "1926–2010",
+            "note": "2nd Great Grandaunt",
+            "findagrave_url": "https://www.findagrave.com/memorial/49034989/lucille_shiver"
+        },
+        {
+            "name": "Willard E. Shiver",
+            "last_name": "Shiver",
+            "years": "1919–2001",
+            "note": "Husband of 1st Cousin 2x Removed",
+            "findagrave_url": "https://www.findagrave.com/memorial/38135766/willard_e_shiver"
+        },
+        {
+            "name": "Oliver Seaborn Singletary",
+            "last_name": "Singletary",
+            "years": "1869–1920",
+            "note": "4th Cousin 3x Removed",
+            "findagrave_url": "https://www.findagrave.com/memorial/44520485/oliver_singletary"
+        },
+        {
+            "name": "Oscar Seaborn Singletary",
+            "last_name": "Singletary",
+            "years": "1894–1922",
+            "note": "5th Cousin 2x Removed",
+            "findagrave_url": "https://www.findagrave.com/memorial/44520486/oscar-singletary"
+        }
+    ]
 }
 ]

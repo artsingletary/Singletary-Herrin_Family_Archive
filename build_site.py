@@ -13,6 +13,7 @@ DATA_FILE = BASE_DIR / "data" / "people.json"
 SOURCES_FILE = BASE_DIR / "data" / "sources.json"
 PHOTOS_FILE = BASE_DIR/ "data"/ "photos.json"
 STORIES_FILE = BASE_DIR / "data" / "stories.json"
+REUNIONS_FILE = BASE_DIR / "data" / "reunions.json"
 
 TEMPLATE_DIR = BASE_DIR / "templates"
 # Create output folders
@@ -45,6 +46,8 @@ with open(PHOTOS_FILE, encoding="utf-8") as file:
     photos = json.load(file)
 with open(STORIES_FILE, "r", encoding="utf-8") as file:
     stories = json.load(file)
+with open(REUNIONS_FILE, "r", encoding="utf-8") as file:
+    reunions = json.load(file)
 
 # --------------------------------------------------
 # Helper functions
@@ -306,6 +309,7 @@ gallery_template = environment.get_template("photos.html")
 documents_template = environment.get_template("documents.html")
 stories_template = environment.get_template("stories.html")
 story_template = environment.get_template("story.html")
+reunions_template = environment.get_template("reunions.html")
 
 # --------------------------------------------------
 # Create output folders
@@ -595,6 +599,19 @@ html = privacy_template.render()
 privacy_file = OUTPUT_DIR / "privacy.html"
 
 with open(privacy_file, "w", encoding="utf-8") as file:
+    file.write(html)
+
+# --------------------------------------------------
+# Generate Family Reunions Page
+# --------------------------------------------------
+
+html = reunions_template.render(
+    reunions=reunions
+)
+
+reunions_file = OUTPUT_DIR / "reunions.html"
+
+with open(reunions_file, "w", encoding="utf-8") as file:
     file.write(html)
 
 

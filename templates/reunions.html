@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    {% include "google-analytics.html" %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="static/css/style.css">
+    <script src="static/js/reunions.js" defer></script>
+
+    <title>Family Reunions | Singletary-Herrin Family Archive</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="family-tree.html">Family Tree</a>
+        <a href="photos.html">Photos</a>
+        <a href="stories.html">Stories</a>
+        <a href="documents.html">Documents</a>
+        <a href="cemeteries.html">Cemeteries</a>
+        <a href="reunions.html" aria-current="page">Reunions</a>
+    </nav>
+
+    <main>
+
+        <h1>Family Reunions</h1>
+
+        <p>
+            Celebrating our shared heritage, strengthening family
+            connections, and preserving traditions for future generations.
+        </p>
+
+        {% for reunion in reunions %}
+        {% if reunion.active %}
+
+        <article class="reunion-page" id="{{ reunion.id }}">
+
+            <!-- Reunion Introduction -->
+
+            <h2>{{ reunion.name }}</h2>
+
+            <p>{{ reunion.description }}</p>
+
+
+            <!-- Upcoming Reunion -->
+
+            <section class="reunion-event-card">
+
+                <h3>Next Annual Family Reunion</h3>
+
+                <p class="reunion-event-date"
+                   data-reunion-date="{{ reunion.upcoming_reunion.date }}">
+                    {{ reunion.upcoming_reunion.date | format_date }}
+                </p>
+
+                <p>
+                    Usual annual schedule:
+                    {{ reunion.annual_schedule.description }}
+                </p>
+
+                <p class="reunion-future-details" hidden>
+                    <em>
+                        Expected reunion date based on our annual tradition.
+                        Details pending confirmation.
+                    </em>
+                </p>
+
+                <div class="reunion-countdown"
+                     data-month="{{ reunion.annual_schedule.month }}"
+                     data-weekday="{{ reunion.annual_schedule.weekday }}"
+                     data-occurrence="{{ reunion.annual_schedule.occurrence }}"
+                     data-timezone="{{ reunion.annual_schedule.timezone }}">
+
+                    <span class="reunion-countdown-days">--</span>
+                    <span>Days Until Our Next Reunion</span>
+
+                </div>
+
+                <p>
+                    {{ reunion.location.name }}<br>
+                    {{ reunion.location.city }},
+                    {{ reunion.location.state }}
+                </p>
+
+            </section>
+
+
+            <!-- Location and Directions -->
+
+            {% set location = reunion.location %}
+
+            <section class="person-section cemetery-location">
+
+                <h3>Location &amp; Directions</h3>
+
+                <p>
+                    <strong>{{ location.name }}</strong><br>
+                    {{ location.address }}<br>
+                    {{ location.city }},
+                    {{ location.state }} {{ location.zip }}
+                </p>
+
+                {% if not reunion.upcoming_reunion.venue_confirmed %}
+                <p class="reunion-year-details">
+                    <em>
+                        Annual reunion location.
+                        Upcoming venue reservation pending confirmation.
+                    </em>
+                </p>
+                {% endif %}
+
+                <p class="reunion-future-details" hidden>
+                    <em>
+                        Traditional annual reunion location.
+                        Future venue reservation pending confirmation.
+                    </em>
+                </p>
+
+
+                {% if location.latitude is not none
+                      and location.longitude is not none %}
+
+                    {% set destination = location.latitude ~ "," ~ location.longitude %}
+
+                {% else %}
+
+                    {% set destination = location.name ~ ", " ~
+                        location.address ~ ", " ~ location.city ~ ", " ~
+                        location.state ~ " " ~ location.zip %}
+
+                {% endif %}
+
+                <iframe
+                    title="Map showing {{ location.name }}"
+                    src="https://www.google.com/maps?q={{ destination | urlencode }}&amp;z=15&amp;output=embed"
+                    width="100%"
+                    height="350"
+                    style="border:0; border-radius:8px;"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+
+                <p>
+                    <a href="https://www.google.com/maps/dir/?api=1&amp;destination={{ destination | urlencode }}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Get Directions in Google Maps
+                    </a>
+                </p>
+
+            </section>
+
+
+            <!-- Reunion Schedule -->
+
+            <section class="person-section">
+
+                <h3>Reunion Schedule</h3>
+
+                <div class = "reunion-year-details">
+
+                {% if reunion.upcoming_reunion.start_time %}
+                <p>
+                    <strong>Start Time:</strong>
+                    {{ reunion.upcoming_reunion.start_time }}
+                </p>
+                {% endif %}
+
+                {% if reunion.upcoming_reunion.meal_time %}
+                <p>
+                    <strong>Meal Time:</strong>
+                    {{ reunion.upcoming_reunion.meal_time }}
+                </p>
+                {% endif %}
+
+                {% if reunion.upcoming_reunion.end_time %}
+                <p>
+                    <strong>End Time:</strong>
+                    {{ reunion.upcoming_reunion.end_time }}
+                </p>
+                {% endif %}
+
+                {% for detail in reunion.upcoming_reunion.details %}
+                <p>{{ detail }}</p>
+                {% endfor %}
+
+                {% if not reunion.upcoming_reunion.start_time
+                      and not reunion.upcoming_reunion.meal_time
+                      and not reunion.upcoming_reunion.end_time
+                      and not reunion.upcoming_reunion.details %}
+                <p>
+                    Additional reunion details will be announced
+                    as they become available.
+                </p>
+                {% endif %}
+
+                </div>
+
+                <p class="reunion-future-details" hidden>
+                    The schedule for the next annual reunion
+                    will be announced as details become available.
+                </p>
+
+            </section>
+
+
+            <!-- Announcements -->
+
+            <section class="person-section">
+
+                <h3>Reunion Announcements</h3>
+
+                <div class="reunion-year-details">
+
+                {% for announcement in reunion.announcements %}
+
+                <h4>{{ announcement.title }}</h4>
+
+                {% if announcement.date %}
+                <p>
+                    <small>{{ announcement.date | format_date }}</small>
+                </p>
+                {% endif %}
+
+                <p>{{ announcement.description }}</p>
+
+                {% else %}
+
+                <p>
+                    Check back for the latest reunion announcements
+                    and updates.
+                </p>
+
+                {% endfor %}
+
+                </div>
+
+                <p class="reunion-future-details" hidden>
+                    Check back for announcements and updates
+                    about our next annual reunion.
+                </p>
+
+            </section>
+
+
+            <!-- Reunion History -->
+
+            <section class="person-section">
+
+                <h3>Our Reunion History</h3>
+
+                {% for paragraph in reunion.history %}
+
+                <p>{{ paragraph }}</p>
+
+                {% else %}
+
+                <p>
+                    We are working to document the history of the
+                    {{ reunion.name }}, including photographs,
+                    stories, and memories from previous gatherings.
+                </p>
+
+                <p>
+                    Family members are encouraged to contribute
+                    information and photographs to help preserve
+                    this important family tradition.
+                </p>
+
+                {% endfor %}
+
+            </section>
+
+
+            <!-- Stay Connected -->
+
+            <section class="person-section">
+
+                <h3>Stay Connected</h3>
+
+                {% if reunion.facebook_url %}
+
+                <p>
+                    Connect with family members through our
+                    existing Facebook group.
+                </p>
+
+                <p>
+                    <a href="{{ reunion.facebook_url }}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        {{ reunion.name }} Facebook Group
+                    </a>
+                </p>
+
+                {% endif %}
+
+                <p>
+                    Have reunion photographs, historical information,
+                    questions, or announcements to share?
+                </p>
+
+                <a class="contact-link"
+                   href="mailto:artsingletary@gmail.com?subject=Family%20Reunion">
+                    Contact the Site Administrator
+                </a>
+
+            </section>
+
+        </article>
+
+        {% endif %}
+        {% endfor %}
+
+    </main>
+
+    <footer>
+
+        <p>Singletary-Herrin Family Archive</p>
+
+        <p>
+            Maintained by Art Singletary |
+            <a href="mailto:artsingletary@gmail.com?subject=Singletary-Herrin%20Family%20History">
+                Contact
+            </a>
+            |
+            <a href="privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+</html>
