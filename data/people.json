@@ -1270,19 +1270,25 @@
     ]
   },
   {
-    "id": "annie-mathis-1883",
-    "first_name": "Annie",
-    "last_name": "Mathis",
-    "family_lines": [
-      "singletary"
-    ],
-    "birth_year": 1883,
-    "father": "malachi-m-matthews",
-    "mother": "mary-williams",
-    "biography": [
-      "Annie Mathis appears in the 1885 Florida State Census in Madison County, Florida, at age two. She was living with her parents, Malachi and Mary Mathis, and her siblings. Her birth year is estimated from the census."
-    ]
-  },
+  "id": "annie-mathis-1883",
+  "first_name": "Annie",
+  "middle_name": "E.",
+  "last_name": "Mathis",
+  "family_lines": [
+    "singletary"
+  ],
+  "birth_year": 1882,
+  "birth_place": "Florida, United States",
+  "father": "malachi-m-matthews",
+  "mother": "mary-williams",
+  "biography": [
+    "Annie E. Mathis was born in Florida, reportedly in September 1882, according to the 1900 United States Census. She appears in the 1885 Florida State Census in Madison County, Florida, at age two, living with her parents, Malachi and Mary Mathis, and her siblings.",
+    "On July 9, 1899, Annie married Dr. J. B. Wilcher in Madison County, Florida. Their marriage is documented by an original Florida marriage license issued on July 7, 1899, and a marriage certificate recording the ceremony two days later. Annie was approximately sixteen years old at the time of her marriage.",
+    "By 1900, Annie was again living in her father's household in Winquepin, Madison County, Florida. The United States Census recorded her as Annie Mathews, age eighteen, and identified her marital status as widowed. This suggests that her first husband died less than a year after their marriage, although his exact death date and burial location have not been established.",
+    "On February 2, 1903, Annie married Silas Truluck in Madison County, Florida. The original marriage license and certificate identify her as Mrs. Annie E. Wilcher, further connecting her to her first marriage. The marriage license was issued and the ceremony performed on the same day by County Judge James P. Martin. Annie was approximately twenty years old at the time of her second marriage.",
+    "By January 1920, Annie was living in Valdosta, Lowndes County, Georgia, and was recorded in the United States Census as the wife of Charlie Weatherford, identified in family research as William Charlie Weatherford. Charlie was employed as a grocery merchant. The household also included Charlie's son Luther Weatherford, age twenty, and his stepson Jessie Truluck, age fourteen. Jessie was likely Annie's son from her earlier marriage to Silas Truluck. The circumstances surrounding the end of Annie's second marriage and the date of her marriage to Weatherford have not yet been established."
+  ]
+},
   {
     "id": "claude-mathis-1900",
     "first_name": "Claude",

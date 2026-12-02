@@ -5212,5 +5212,77 @@
       ],
       "description": "Twenty-five-page pension compilation, 1888–1904, for William Herring/Herrin of Millwood, Ware County, Company K, 26th Georgia Infantry. Includes his sworn applications and renewals, officer and witness testimony, physicians' examinations, and payment records. The 1888 application reports wounds at Manassas August 28, 1862, affecting his right eye and left hand and arm. Physicians documented impaired grasp and, in a detailed 1891 affidavit, disabling damage to his left arm. The 1890 application and examination describe total blindness of the right eye. Payments in 1890 and 1891 allowed $30 for loss of one eye. Later renewals describe right hand and arm injuries and give conflicting wound dates and battle names. The 1902 questionnaire and witness testimony describe return home because of wounds under hospital authority; these retrospective statements should be compared with the military roll's later absence notation. The 1903 and 1904 renewals give ages 72 and 73. Preserve conflicting birth, enlistment, and wound details rather than treating all forms as a single consistent account.",
       "show_on_profiles": false
-    }
+    },
+    {
+  "id": "1918-maggie-lee-hill-death-certificate",
+  "title": "Florida Death Certificate — Maggie Lee Hill Matthews",
+  "type": "death_certificate",
+  "date": "1918-08-29",
+  "location": "Madison County, Florida",
+  "description": "Florida State Board of Health, Bureau of Vital Statistics, death certificate number 7885 for Maggie Lee Hill Matthews. Records her death on August 29, 1918, at the age of 31 years, 1 month, and 29 days. Identifies her birthplace as Madison, Florida, her father's surname as Hill, his birthplace as Georgia, and her mother's maiden name as Pollie Woods. The informant is identified as J. H. Hill. The recorded cause of death appears to be general dropsy. Burial took place at Mount Olive Cemetery on August 30, 1918. The handwritten birth date is difficult to interpret and the reported age conflicts with the birth information recorded in the 1900 census.",
+  "supports": [
+    "Birthplace",
+    "Parentage",
+    "Death",
+    "Cause of death",
+    "Burial"
+  ],
+  "people": [
+    "maggie-lee-hill-1887"
+  ],
+  "file": "1918_maggie_lee_hill_death_certificate.jpg"
+},
+{
+  "id": "1899-j-b-wilcher-annie-mathis-marriage",
+  "title": "Florida Marriage Record — J. B. Wilcher and Annie E. Mathis",
+  "type": "marriage",
+  "date": "1899-07-09",
+  "location": "Madison County, Florida",
+  "description": "Original Florida marriage license and certificate documenting the marriage of Dr. J. B. Wilcher and Miss Annie E. Mathis in Madison County, Florida. The marriage license was issued on July 7, 1899, by County Judge James P. Martin. The marriage was solemnized on July 9, 1899, by a notary public whose signature appears to read A. F. Peek. The record identifies Annie's middle initial as E. and records the groom with the title Dr.",
+  "supports": [
+    "Marriage",
+    "Spouse",
+    "Name"
+  ],
+  "people": [
+    "annie-mathis-1883"
+  ],
+  "file": "1899_marriage_j_b_wilcher_annie_mathis.jpg"
+},
+{
+  "id": "1903-silas-truluck-annie-mathis-marriage",
+  "title": "Florida Marriage Record — Silas Truluck and Annie E. Wilcher",
+  "type": "marriage",
+  "date": "1903-02-02",
+  "location": "Madison County, Florida",
+  "description": "Original Florida marriage license and certificate, recorded on page 305, documenting the marriage of Silas Truluck and Mrs. Annie E. Wilcher in Madison County, Florida. The marriage license was issued and the marriage solemnized on February 2, 1903, by County Judge James P. Martin. The bride's recorded married surname of Wilcher connects this marriage to Annie E. Mathis's earlier marriage to Dr. J. B. Wilcher in 1899.",
+  "supports": [
+    "Marriage",
+    "Spouse",
+    "Name"
+  ],
+  "people": [
+    "annie-mathis-1883"
+  ],
+  "file": "1903_marriage_silas_truluck_annie_mathis.jpg"
+},
+{
+  "id": "1920-census-charlie-weatherford-family",
+  "title": "1920 United States Census — Charlie Weatherford Family",
+  "type": "census",
+  "date": "1920-01-02",
+  "location": "Valdosta, Lowndes County, Georgia",
+  "description": "1920 United States Census, enumeration district 124, sheet 1A, household and family number 13, lines 42–45. The household includes Charlie Weatherford, age 40, a grocery merchant; his wife Annie Weatherford, age 36; his son Luther Weatherford, age 20; and his stepson Jessie Truluck, age 14. Annie was born in Florida. The presence of Jessie Truluck in the household provides evidence connecting Annie Weatherford to Annie E. Mathis and her earlier marriage to Silas Truluck in 1903.",
+  "supports": [
+    "Residence",
+    "Marriage",
+    "Family relationships",
+    "Birthplace",
+    "Occupation"
+  ],
+  "people": [
+    "annie-mathis-1883"
+  ],
+  "file": "1920_census_charlie_weatherford_family.jpg"
+}
 ]

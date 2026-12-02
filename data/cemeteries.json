@@ -1553,6 +1553,7 @@
   "findagrave_url": "https://www.findagrave.com/cemetery/72305/mount-olive-cemetery",
   "burials": [
     {
+      "person_id": "mary-jane-mathis-1873",
       "name": "Mary Jane Matthews Barker",
       "last_name": "Barker",
       "years": "1873–1946",
@@ -1566,6 +1567,14 @@
       "years": "1841–1924",
       "findagrave_url": "https://www.findagrave.com/memorial/244950157/malachi-matthews",
       "note": "3rd Great Grandfather"
+    },
+    {
+      "person_id": "maggie-lee-hill-1887",
+      "name": "Maggie Lee Hill Matthews",
+      "last_name": "Matthews",
+      "years": "1887–1918",
+      "note": "Wife of 2nd Great Granduncle",
+      "findagrave_url": "https://www.findagrave.com/memorial/328320440/maggie-lee-matthews"
     }
   ]
 },
