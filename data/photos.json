@@ -1750,6 +1750,17 @@
   "people": ["jane-elizabeth-booth-1845"],
   "caption": "Portrait identified by Art Singletary as Jane Elizabeth Booth Williams Fales. Date unknown.",
   "family_lines": ["herrin"]
+},
+{
+  "id": "annie-evaline-singletary-grave",
+  "file": "annie_evaline_singletary_grave.jpg",
+  "title": "Gravestone of Annie Evaline Singletary Sapp",
+  "type": "grave",
+  "location": "Mount Gilead Baptist Church Cemetery, Falmouth, Suwannee County, Florida",
+  "description": "Gravestone of Annie Evaline Singletary Sapp (1893–1951). The inscription reads 'Annie Evenlin Singletary Sapp, Wife of Lonnie.' The spelling of her middle name differs from Evaline as recorded on her death certificate. The gravestone does not display birth or death dates.",
+  "people": [
+    "annie-singletary-1893"
+  ]
 }
 
 

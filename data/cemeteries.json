@@ -1651,6 +1651,32 @@
       "note": "4th Great Granduncle"
     }
   ]
+},
+{
+  "id": "mount-gilead-baptist-church-cemetery",
+  "name": "Mount Gilead Baptist Church Cemetery",
+  "city": "Falmouth",
+  "county": "Suwannee County",
+  "state": "Florida",
+  "latitude": 30.34852,
+  "longitude": -83.12788,
+  "findagrave_url": "https://www.findagrave.com/cemetery/269826/mount-gilead-baptist-church-cemetery",
+  "burials": [
+    {
+      "person_id": "annie-singletary-1893",
+      "name": "Annie Evaline Singletary Sapp",
+      "last_name": "Sapp",
+      "years": "1893–1951",
+      "note": "Great Grandaunt",
+      "findagrave_url": "https://www.findagrave.com/memorial/12192471/annie_evaline_sapp"
+    },
+    {
+      "name": "Lonnie Sapp",
+      "last_name": "Sapp",
+      "years": "1900–1973",
+      "note": "Husband of Great Grandaunt",
+      "findagrave_url": "https://www.findagrave.com/memorial/12190623/lonnie_sapp"
+    }
+  ]
 }
-
 ]

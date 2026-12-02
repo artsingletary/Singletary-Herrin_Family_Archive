@@ -2149,23 +2149,33 @@
     ]
   },
   {
-    "id": "annie-singletary-1893",
-    "first_name": "Annie",
-    "middle_name": "Evaline",
-    "last_name": "Singletary",
-    "display_name": "Annie Singletary",
-    "family_lines": [
-      "singletary"
-    ],
-    "birth_year": 1893,
-    "father": "john-vershal-singletary-1851",
-    "mother": "mary-bryant-1875",
-    "spouses": [],
-    "biography": [
-      "Annie Singletary was born in May 1893 in Florida, according to the 1900 United States Federal Census. She was the daughter of John V. Singletary and Mary Bryant Singletary.",
-      "In 1900, Annie was living with her parents and siblings in Lafayette County, Florida."
-    ]
-  },
+  "id": "annie-singletary-1893",
+  "first_name": "Annie",
+  "middle_name": "Evaline",
+  "last_name": "Singletary",
+  "display_name": "Annie Evaline Singletary",
+  "family_lines": [
+    "singletary"
+  ],
+  "birth_date": "1893-11-15",
+  "birth_year": 1893,
+  "birth_place": "Florida, United States",
+  "death_date": "1951-10-14",
+  "death_year": 1951,
+  "death_place": "Live Oak, Suwannee County, Florida, United States",
+  "father": "john-vershal-singletary-1851",
+  "mother": "mary-bryant-1875",
+  "spouses": [],
+  "biography": [
+    "Annie Evaline Singletary was born in Florida, reportedly on November 15, 1893, according to her Florida death certificate. She was the daughter of John Vershal Singletary and Mary Bryant. The 1900 United States Federal Census records her birth as May 1893, creating a discrepancy with the birth date recorded on her death certificate.",
+    "In 1900, Annie was living with her parents and siblings in Lafayette County, Florida.",
+    "On December 18, 1910, Annie married Lonnie Sapp in Suwannee County, Florida. Their marriage is documented by an original Florida marriage license and certificate recorded on page 192 and filed for record on December 21, 1910. Annie was approximately seventeen years old at the time of her marriage.",
+    "In January 1920, Annie and her husband, Lonnie Sapp, were living in the Dowling Park community of Suwannee County, Florida. The United States Federal Census recorded both Annie and Lonnie as twenty-four years old. Lonnie worked as a farmer on his own account, and the couple rented their home. No children were listed in their household. Annie's reported age in this census differs from her previously documented birth year of 1893.",
+    "Annie spent much of her adult life in the Live Oak area of Suwannee County, Florida. Her death certificate records that she had resided in the area for forty-one years and identifies her occupation as a housewife.",
+    "Annie died at 7:30 a.m. on October 14, 1951, at her residence in rural Live Oak, Suwannee County, Florida, at the age of fifty-seven. Her death certificate records hypertensive heart disease with chronic passive congestion as the cause of death and confirms the names of her parents as John Singletary and Mary Bryant.",
+    "She was buried on October 16, 1951, at Mount Gilead Baptist Church Cemetery in Falmouth, Suwannee County, Florida. Her gravestone identifies her as Annie Evenlin Singletary Sapp, wife of Lonnie. The spelling of her middle name on the gravestone differs from Evaline, as recorded on her death certificate."
+  ]
+},
   {
     "id": "arthur-singletary-1941",
     "first_name": "Arthur",

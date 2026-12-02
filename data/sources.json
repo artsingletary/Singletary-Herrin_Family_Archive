@@ -5284,5 +5284,64 @@
     "annie-mathis-1883"
   ],
   "file": "1920_census_charlie_weatherford_family.jpg"
+},
+{
+  "id": "1951-annie-evaline-singletary-death-certificate",
+  "title": "Florida Death Certificate — Annie Evaline Singletary Sapp",
+  "type": "death_certificate",
+  "date": "1951-10-14",
+  "location": "Live Oak, Suwannee County, Florida",
+  "description": "Florida death certificate, state file number 23926 and registrar's number 164, documenting the death of Annie Evaline Sapp on October 14, 1951, at age 57 in rural Live Oak, Suwannee County, Florida. The certificate records her birth as November 15, 1893, in Florida and identifies her parents as John Singletary and Mary Bryant. She was married and occupied as a housewife. The recorded cause of death was hypertensive heart disease with chronic passive congestion. Burial took place on October 16, 1951, at the cemetery recorded as Mt. Giliard, near Live Oak.",
+  "supports": [
+    "Name",
+    "Birth",
+    "Birthplace",
+    "Death",
+    "Parents",
+    "Residence",
+    "Occupation",
+    "Cause of death",
+    "Burial"
+  ],
+  "people": [
+    "annie-singletary-1893"
+  ],
+  "file": "1951_annie_evaline_singletary_death_certificate.jpg"
+},
+{
+  "id": "1910-lonnie-sapp-annie-singletary-marriage",
+  "title": "Florida Marriage Record — Lonnie Sapp and Annie Singletary",
+  "type": "marriage",
+  "date": "1910-12-18",
+  "location": "Suwannee County, Florida",
+  "description": "Original Florida marriage license and certificate, recorded on page 192, documenting the marriage of Lonnie Sapp and Miss Annie Singletary in Suwannee County, Florida, on December 18, 1910. The marriage certificate was filed for record on December 21, 1910. Annie was approximately seventeen years old at the time of her marriage.",
+  "supports": [
+    "Marriage",
+    "Spouse",
+    "Name"
+  ],
+  "people": [
+    "annie-singletary-1893"
+  ],
+  "file": "1910_marriage_lonnie_sapp_annie_singletary.jpg"
+},
+{
+  "id": "1920-census-lonnie-sapp-family",
+  "title": "1920 United States Census — Lonnie Sapp Family",
+  "type": "census",
+  "date": "1920-01-16",
+  "location": "Dowling Park, Suwannee County, Florida",
+  "description": "1920 United States Federal Census, precinct 8, enumeration district 154, dwelling and family number 5, lines 20–21. The household consists of Lonnie Sapp, age 24, and his wife Annie Sapp, age 24. Both were born in Florida. Lonnie was employed as a farmer working on his own account, and the couple rented their home. No children were recorded in the household. Annie's reported age suggests a birth year later than the 1893 birth year recorded in the 1900 census and on her death certificate.",
+  "supports": [
+    "Residence",
+    "Marriage",
+    "Spouse",
+    "Birthplace",
+    "Occupation"
+  ],
+  "people": [
+    "annie-singletary-1893"
+  ],
+  "file": "1920_census_lonnie_sapp_family.jpg"
 }
 ]
