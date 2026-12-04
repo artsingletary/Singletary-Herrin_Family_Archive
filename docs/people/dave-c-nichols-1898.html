@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dave C. Nichols | Singletary-Herrin Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="../reunions.html">Reunions</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Dave C. Nichols</h1>
+
+
+            <p><strong>1898–1936</strong></p>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        April 16, 1898
+
+
+
+                        — Morgan County, Kentucky, United States
+
+                </p>
+
+
+
+
+                 <p>
+                    <strong>Died:</strong>
+                    October 3, 1936
+
+
+                        — Alton Precinct, Lafayette County, Florida, United States
+
+                 </p>
+
+
+
+                <p>
+                    <strong>Buried:</strong>
+                    <a href="../cemeteries/orange-baptist-church-cemetery.html">
+                        Orange Baptist Church Cemetery
+                    </a>
+                    — Live Oak,
+                    Suwannee County County,
+                    Florida
+                </p>
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+
+
+
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="viola-singletary-1908.html">
+                              Viola Singletary
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+                <h3>Children</h3>
+
+                <ul>
+
+
+
+                        <li>
+                            <a href="william-wallace-nichols-1932.html">
+                                William Wallace Nichols
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+                <p>No military service information has been added.</p>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>Dave C. Nichols, also known as D.C. Nichols, was apparently born on April 16, 1898. His death certificate records his birth month and day but omits the year. The estimated birth year of 1898 is derived from his reported age of 38 at the time of his death.</p>
+
+                 <p>His birthplace is believed to have been Morgan County, Kentucky, based on the 1932 death certificate of his infant son, William Wallace Nichols, for which Dave himself served as the informant. His own 1936 death certificate lists Florida as his birthplace. This discrepancy remains unresolved, and his parents have not been identified.</p>
+
+                 <p>On December 26, 1923, Dave married Viola Singletary, the daughter of John Vershal Singletary and Mary Bryant, in Taylor County, Florida. Their marriage is documented in the county marriage records.</p>
+
+                 <p>By October 1932, Dave and Viola were residing in Live Oak, Suwannee County, Florida. Their son, William Wallace Nichols, was born prematurely on September 30, 1932, and died on October 2, 1932. William was buried the following day at a location recorded as Orange Cemetery.</p>
+
+                 <p>By 1936, Dave was residing in Mayo, Lafayette County, Florida, and working as a clerk. He died of pulmonary tuberculosis on October 3, 1936, in Alton Precinct, Lafayette County, Florida, at the age of 38. His death certificate identifies Viola Nichols as his wife.</p>
+
+                 <p>Dave was buried on October 5, 1936. Although the burial location recorded on his death certificate is difficult to read, it appears to refer to Orange Cemetery. Orange Baptist Church Cemetery near Live Oak, Suwannee County, Florida, is believed to be the burial location of both Dave and his infant son William. The cemetery identification and individual grave locations remain unverified. An on-site cemetery visit is planned for spring 2027.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                 <p>No additional photographs have been added.</p>
+
+
+
+        </section>
+
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+             <ol>
+
+
+
+                    <li>
+
+                        <strong>1923 Florida Marriage Record — Dave Nichols and Viola Singletary</strong>
+
+
+                            <br>
+                            Type: Marriage
+
+
+
+                            <p>
+                                 Taylor County, Florida, marriage records document the marriage of Dave Nichols and Viola Singletary on December 26, 1923. The marriage license was issued in Perry, Florida, on December 26, 1923, and the accompanying marriage certification confirms that the marriage was performed on the same date by the county judge. The marriage was recorded on December 26, 1923, on page 189 of the county marriage records. The document does not provide the ages, birthplaces, or parents of either individual.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Taylor County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Identification of the groom as Dave Nichols, Identification of the bride as Viola Singletary, Marriage license issued on December 26, 1923, Marriage on December 26, 1923, Marriage location in Taylor County, Florida, Marriage performed by the county judge, Marriage recorded on December 26, 1923, Use of Viola's maiden surname Singletary
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1923_marriage_dave_nichols_viola_singletary.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1932 Florida Death Certificate — William Wallace Nichols</strong>
+
+
+                            <br>
+                            Type: Death
+
+
+
+                            <p>
+                                 Florida death certificate number 16018 records the death of William Wallace Nichols on October 2, 1932, in Live Oak, Suwannee County, Florida. He was born on September 30, 1932, in Live Oak, and his age at death was recorded as three days. His father was identified as Dave C. Nichols, born in Morgan County, Kentucky, and his mother as Viola Singletary, born in Lafayette County, Florida. Dave C. Nichols was the informant and gave his residence as Live Oak. The cause of death was premature birth at approximately seven months of gestation. Burial took place on October 3, 1932, at a location that appears to be recorded as Orange Cemetery. Orange Baptist Church Cemetery in Suwannee County is the probable burial location, although the cemetery identification and individual grave location remain unverified. The father's reported birthplace in Kentucky conflicts with the Florida birthplace recorded on his own 1936 death certificate.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Live Oak, Suwannee County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Birth on September 30, 1932, Birthplace in Live Oak, Suwannee County, Florida, Death on October 2, 1932, Death location in Live Oak, Suwannee County, Florida, Reported age at death of three days, Identification of Dave C. Nichols as his father, Identification of Viola Singletary as his mother, Reported paternal birthplace in Morgan County, Kentucky, Reported maternal birthplace in Lafayette County, Florida, Family residence in Live Oak in 1932, Premature birth as the cause of death, Burial on October 3, 1932, Probable burial at Orange Baptist Church Cemetery
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1932_death_certificate_william_wallace_nichols.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1936 Florida Death Certificate — Dave C. Nichols</strong>
+
+
+                            <br>
+                            Type: Death
+
+
+
+                            <p>
+                                 Florida death certificate number 18255 records the death of D. C. Nichols on October 3, 1936, in Alton Precinct, Lafayette County, Florida. He was 38 years old and resided in Mayo, Florida. His birth date was recorded as April 16, without a birth year, suggesting a birth year of 1898 based on his reported age. His birthplace was listed as Florida, which conflicts with Morgan County, Kentucky, as reported by Dave himself on his son's 1932 death certificate. The certificate identifies his wife as Viola Nichols and records his occupation as a clerk. His parents' names and birthplaces were unknown. Pulmonary tuberculosis was recorded as the principal cause of death. Burial took place on October 5, 1936. The handwritten burial location is difficult to decipher but appears to refer to Orange Cemetery. His infant son, William Wallace Nichols, was also buried at a location recorded as Orange Cemetery in 1932. Orange Baptist Church Cemetery in Suwannee County, Florida, is the probable burial location of both individuals, although further verification is needed.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Alton Precinct, Lafayette County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Use of the name D. C. Nichols, Reported birth month and day of April 16, Estimated birth year of 1898 based on reported age, Reported birthplace in Florida, conflicting with the 1932 record, Death on October 3, 1936, Death location in Alton Precinct, Lafayette County, Florida, Age at death of 38 years, Residence in Mayo, Lafayette County, Florida, Identification of Viola Nichols as his wife, Occupation as a clerk, Pulmonary tuberculosis as the cause of death, Burial on October 5, 1936, Possible identification of the recorded burial location as Orange Cemetery
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1936_death_certificate_dave_c_nichols.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+        </ol>
+
+
+    </section>
+
+
+
+
+    </main>
+
+    <footer>
+        Singletary-Herrin Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

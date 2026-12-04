@@ -1808,5 +1808,35 @@
             "findagrave_url": "https://www.findagrave.com/memorial/44520486/oscar-singletary"
         }
     ]
+},
+{
+    "id": "orange-baptist-church-cemetery",
+    "name": "Orange Baptist Church Cemetery",
+    "city": "Live Oak",
+    "county": "Suwannee County",
+    "state": "Florida",
+    "address": "18962 96th Street, Live Oak, FL 32060",
+    "latitude": 30.27571,
+    "longitude": -83.14321,
+    "description": "Orange Baptist Church Cemetery is located near Live Oak, Suwannee County, Florida. Historical death certificates suggest that Dave C. Nichols and his infant son, William Wallace Nichols, were buried at this cemetery in 1936 and 1932, respectively. Both certificates appear to reference Orange Cemetery. The cemetery identification and individual grave locations remain unverified. An on-site investigation is planned for spring 2027.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/2152670/orange-baptist-church-cemetery",
+    "burials": [
+        {
+            "person_id": "dave-c-nichols-1898",
+            "name": "Dave C. Nichols",
+            "last_name": "Nichols",
+            "years": "1898–1936",
+            "note": "Husband of Great Grandaunt. Probable burial location based on his 1936 death certificate. Grave location unverified.",
+            "findagrave_url": null
+        },
+        {
+            "person_id": "william-wallace-nichols-1932",
+            "name": "William Wallace Nichols",
+            "last_name": "Nichols",
+            "years": "1932–1932",
+            "note": "1st Cousin 2x Removed. Probable burial location based on his 1932 death certificate. Grave location unverified.",
+            "findagrave_url": null
+        }
+    ]
 }
 ]

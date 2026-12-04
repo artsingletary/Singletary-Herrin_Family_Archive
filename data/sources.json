@@ -5343,5 +5343,122 @@
     "annie-singletary-1893"
   ],
   "file": "1920_census_lonnie_sapp_family.jpg"
+},
+{
+    "id": "1987-death-certificate-viola-singletary-sullivan",
+    "type": "Death",
+    "title": "1987 Florida Death Certificate — Viola Singletary Sullivan",
+    "people": [
+        "viola-singletary-1908",
+        "john-vershal-singletary-1851",
+        "mary-bryant-1875"
+    ],
+    "date": "1987-04-13",
+    "location": "Perry, Taylor County, Florida",
+    "description": "Florida death certificate number 87-045551 records the death of Viola Sullivan on April 13, 1987, at Doctors Memorial Hospital in Perry, Taylor County, Florida. Her date of birth was reported as January 1, 1906, in Florida, and her age at death was 81. She was a widowed homemaker residing in Salem, Taylor County, Florida. The certificate identifies her father as John Singletary and her mother's maiden name as Mary Bryan. Lucille Shiver was the informant. Burial was recorded at Airline Cemetery, with the cemetery location listed as Mayo, Florida. Funeral arrangements were handled by Joe P. Burns Funeral Home in Perry. The reported birth date differs from the approximate birth year of 1908 indicated by the 1910 United States Federal Census. The certified copy was issued on October 18, 2022.",
+    "supports": [
+        "Reported birth date of January 1, 1906",
+        "Birthplace in Florida",
+        "Death on April 13, 1987",
+        "Death at Doctors Memorial Hospital in Perry, Taylor County, Florida",
+        "Age at death of 81 years",
+        "Residence in Salem, Taylor County, Florida",
+        "Occupation as a homemaker",
+        "Widowed marital status",
+        "Identification of John Singletary as her father",
+        "Identification of Mary Bryan as her mother",
+        "Burial at Airline Cemetery",
+        "Identification of Lucille Shiver as the informant",
+        "Use of the married surname Sullivan at the time of death"
+    ],
+    "documents": [
+        "1987_death_certificate_viola_singletary_sullivan.jpg"
+    ]
+},
+{
+    "id": "1936-death-certificate-dave-c-nichols",
+    "type": "Death",
+    "title": "1936 Florida Death Certificate — Dave C. Nichols",
+    "people": [
+        "dave-c-nichols-1898",
+        "viola-singletary-1908"
+    ],
+    "date": "1936-10-03",
+    "location": "Alton Precinct, Lafayette County, Florida",
+    "description": "Florida death certificate number 18255 records the death of D. C. Nichols on October 3, 1936, in Alton Precinct, Lafayette County, Florida. He was 38 years old and resided in Mayo, Florida. His birth date was recorded as April 16, without a birth year, suggesting a birth year of 1898 based on his reported age. His birthplace was listed as Florida, which conflicts with Morgan County, Kentucky, as reported by Dave himself on his son's 1932 death certificate. The certificate identifies his wife as Viola Nichols and records his occupation as a clerk. His parents' names and birthplaces were unknown. Pulmonary tuberculosis was recorded as the principal cause of death. Burial took place on October 5, 1936. The handwritten burial location is difficult to decipher but appears to refer to Orange Cemetery. His infant son, William Wallace Nichols, was also buried at a location recorded as Orange Cemetery in 1932. Orange Baptist Church Cemetery in Suwannee County, Florida, is the probable burial location of both individuals, although further verification is needed.",
+    "supports": [
+        "Use of the name D. C. Nichols",
+        "Reported birth month and day of April 16",
+        "Estimated birth year of 1898 based on reported age",
+        "Reported birthplace in Florida, conflicting with the 1932 record",
+        "Death on October 3, 1936",
+        "Death location in Alton Precinct, Lafayette County, Florida",
+        "Age at death of 38 years",
+        "Residence in Mayo, Lafayette County, Florida",
+        "Identification of Viola Nichols as his wife",
+        "Occupation as a clerk",
+        "Pulmonary tuberculosis as the cause of death",
+        "Burial on October 5, 1936",
+        "Possible identification of the recorded burial location as Orange Cemetery"
+    ],
+    "documents": [
+        "1936_death_certificate_dave_c_nichols.jpg"
+    ]
+},
+{
+    "id": "1932-death-certificate-william-wallace-nichols",
+    "type": "Death",
+    "title": "1932 Florida Death Certificate — William Wallace Nichols",
+    "people": [
+        "william-wallace-nichols-1932",
+        "dave-c-nichols-1898",
+        "viola-singletary-1908"
+    ],
+    "date": "1932-10-02",
+    "location": "Live Oak, Suwannee County, Florida",
+    "description": "Florida death certificate number 16018 records the death of William Wallace Nichols on October 2, 1932, in Live Oak, Suwannee County, Florida. He was born on September 30, 1932, in Live Oak, and his age at death was recorded as three days. His father was identified as Dave C. Nichols, born in Morgan County, Kentucky, and his mother as Viola Singletary, born in Lafayette County, Florida. Dave C. Nichols was the informant and gave his residence as Live Oak. The cause of death was premature birth at approximately seven months of gestation. Burial took place on October 3, 1932, at a location that appears to be recorded as Orange Cemetery. Orange Baptist Church Cemetery in Suwannee County is the probable burial location, although the cemetery identification and individual grave location remain unverified. The father's reported birthplace in Kentucky conflicts with the Florida birthplace recorded on his own 1936 death certificate.",
+    "supports": [
+        "Birth on September 30, 1932",
+        "Birthplace in Live Oak, Suwannee County, Florida",
+        "Death on October 2, 1932",
+        "Death location in Live Oak, Suwannee County, Florida",
+        "Reported age at death of three days",
+        "Identification of Dave C. Nichols as his father",
+        "Identification of Viola Singletary as his mother",
+        "Reported paternal birthplace in Morgan County, Kentucky",
+        "Reported maternal birthplace in Lafayette County, Florida",
+        "Family residence in Live Oak in 1932",
+        "Premature birth as the cause of death",
+        "Burial on October 3, 1932",
+        "Probable burial at Orange Baptist Church Cemetery"
+    ],
+    "documents": [
+        "1932_death_certificate_william_wallace_nichols.jpg"
+    ]
+},
+{
+    "id": "1923-marriage-dave-nichols-viola-singletary",
+    "type": "Marriage",
+    "title": "1923 Florida Marriage Record — Dave Nichols and Viola Singletary",
+    "people": [
+        "dave-c-nichols-1898",
+        "viola-singletary-1908"
+    ],
+    "date": "1923-12-26",
+    "location": "Taylor County, Florida",
+    "description": "Taylor County, Florida, marriage records document the marriage of Dave Nichols and Viola Singletary on December 26, 1923. The marriage license was issued in Perry, Florida, on December 26, 1923, and the accompanying marriage certification confirms that the marriage was performed on the same date by the county judge. The marriage was recorded on December 26, 1923, on page 189 of the county marriage records. The document does not provide the ages, birthplaces, or parents of either individual.",
+    "supports": [
+        "Identification of the groom as Dave Nichols",
+        "Identification of the bride as Viola Singletary",
+        "Marriage license issued on December 26, 1923",
+        "Marriage on December 26, 1923",
+        "Marriage location in Taylor County, Florida",
+        "Marriage performed by the county judge",
+        "Marriage recorded on December 26, 1923",
+        "Use of Viola's maiden surname Singletary"
+    ],
+    "documents": [
+        "1923_marriage_dave_nichols_viola_singletary.jpg"
+    ]
 }
 ]

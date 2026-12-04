@@ -2723,23 +2723,6 @@
     ]
   },
   {
-    "id": "viola-singletary-1908",
-    "first_name": "Viola",
-    "last_name": "Singletary",
-    "display_name": "Viola Singletary",
-    "family_lines": [
-      "singletary"
-    ],
-    "birth_year": 1908,
-    "father": "john-vershal-singletary-1851",
-    "mother": "mary-bryant-1875",
-    "spouses": [],
-    "biography": [
-      "Viola Singletary was born around 1908 in Florida. She was the daughter of John V. Singletary and Mary Bryant Singletary.",
-      "The 1910 United States Federal Census lists Viola, approximately two years old, living with her parents and siblings in Lafayette County, Florida."
-    ]
-  },
-  {
     "id": "william-robert-singletary-1894",
     "first_name": "William",
     "middle_name": "Robert",
@@ -5000,6 +4983,90 @@
     "Jackson's Indian Wars pension index identifies his widow as Elizabeth Fales. Her death certificate also uses the surname Fales and records her as widowed. Her later marriage history remains to be documented with original records.",
     "Elizabeth died on January 13, 1929, in Axson, Atkinson County, Georgia, and was buried at Red Bluff Cemetery. Her death certificate records burial the following day at a cemetery named Williams Cemetery. Whether Williams Cemetery was an earlier or alternate name for Red Bluff remains to be confirmed."
   ]
+},
+{
+    "id": "dave-c-nichols-1898",
+    "first_name": "Dave",
+    "middle_name": "C.",
+    "last_name": "Nichols",
+    "display_name": "Dave C. \"D.C.\" Nichols",
+    "family_lines": [
+        "singletary"
+    ],
+    "birth_date": "1898-04-16",
+    "birth_year": 1898,
+    "birth_place": "Morgan County, Kentucky, United States",
+    "death_date": "1936-10-03",
+    "death_year": 1936,
+    "death_place": "Alton Precinct, Lafayette County, Florida, United States",
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "viola-singletary-1908"
+    ],
+    "biography": [
+        "Dave C. Nichols, also known as D.C. Nichols, was apparently born on April 16, 1898. His death certificate records his birth month and day but omits the year. The estimated birth year of 1898 is derived from his reported age of 38 at the time of his death.",
+        "His birthplace is believed to have been Morgan County, Kentucky, based on the 1932 death certificate of his infant son, William Wallace Nichols, for which Dave himself served as the informant. His own 1936 death certificate lists Florida as his birthplace. This discrepancy remains unresolved, and his parents have not been identified.",
+        "On December 26, 1923, Dave married Viola Singletary, the daughter of John Vershal Singletary and Mary Bryant, in Taylor County, Florida. Their marriage is documented in the county marriage records.",
+        "By October 1932, Dave and Viola were residing in Live Oak, Suwannee County, Florida. Their son, William Wallace Nichols, was born prematurely on September 30, 1932, and died on October 2, 1932. William was buried the following day at a location recorded as Orange Cemetery.",
+        "By 1936, Dave was residing in Mayo, Lafayette County, Florida, and working as a clerk. He died of pulmonary tuberculosis on October 3, 1936, in Alton Precinct, Lafayette County, Florida, at the age of 38. His death certificate identifies Viola Nichols as his wife.",
+        "Dave was buried on October 5, 1936. Although the burial location recorded on his death certificate is difficult to read, it appears to refer to Orange Cemetery. Orange Baptist Church Cemetery near Live Oak, Suwannee County, Florida, is believed to be the burial location of both Dave and his infant son William. The cemetery identification and individual grave locations remain unverified. An on-site cemetery visit is planned for spring 2027."
+    ]
+},
+{
+    "id": "viola-singletary-1908",
+    "first_name": "Viola",
+    "last_name": "Singletary",
+    "display_name": "Viola Singletary",
+    "family_lines": [
+        "singletary"
+    ],
+    "birth_date": "1906-01-01",
+    "birth_year": 1906,
+    "birth_place": "Lafayette County, Florida, United States",
+    "death_date": "1987-04-13",
+    "death_year": 1987,
+    "death_place": "Perry, Taylor County, Florida, United States",
+    "father": "john-vershal-singletary-1851",
+    "mother": "mary-bryant-1875",
+    "spouses": [
+        "dave-c-nichols-1898"
+    ],
+    "biography": [
+        "Viola Singletary was born in Florida to John Vershal Singletary and Mary Bryant. Her death certificate records her birth date as January 1, 1906, although the 1910 United States Federal Census suggests a birth year of approximately 1908. The 1932 death certificate of her son William identifies Lafayette County, Florida, as her birthplace.",
+        "The 1910 United States Federal Census lists Viola, approximately two years old, living with her parents and siblings in Lafayette County, Florida.",
+        "On December 26, 1923, Viola married Dave C. Nichols, also known as D.C. Nichols, in Taylor County, Florida. Their marriage is documented in the county marriage records.",
+        "By October 1932, Viola and Dave were residing in Live Oak, Suwannee County, Florida. Their son, William Wallace Nichols, was born prematurely on September 30, 1932, and died on October 2, 1932. He was buried the following day, probably at Orange Baptist Church Cemetery in Suwannee County.",
+        "By 1936, the family was residing in Mayo, Lafayette County, Florida. Dave died of pulmonary tuberculosis on October 3, 1936, at the age of 38, leaving Viola a widow after nearly thirteen years of marriage. He is believed to have been buried in the same cemetery as their infant son, although the burial locations remain unverified.",
+        "Viola later became known by the married surname Sullivan. At the time of her death, she was a widowed homemaker residing in Salem, Taylor County, Florida.",
+        "Viola died on April 13, 1987, at Doctors Memorial Hospital in Perry, Taylor County, Florida, at the reported age of 81. Her death certificate identifies her parents as John Singletary and Mary Bryan and lists Lucille Shiver as the informant.",
+        "She was buried at Airline Cemetery. Funeral arrangements were handled by Joe P. Burns Funeral Home in Perry, Florida."
+    ]
+},
+{
+    "id": "william-wallace-nichols-1932",
+    "first_name": "William",
+    "middle_name": "Wallace",
+    "last_name": "Nichols",
+    "display_name": "William Wallace Nichols",
+    "family_lines": [
+        "singletary"
+    ],
+    "birth_date": "1932-09-30",
+    "birth_year": 1932,
+    "birth_place": "Live Oak, Suwannee County, Florida, United States",
+    "death_date": "1932-10-02",
+    "death_year": 1932,
+    "death_place": "Live Oak, Suwannee County, Florida, United States",
+    "father": "dave-c-nichols-1898",
+    "mother": "viola-singletary-1908",
+    "spouses": [],
+    "biography": [
+        "William Wallace Nichols was born on September 30, 1932, in Live Oak, Suwannee County, Florida. He was the son of Dave C. Nichols and Viola Singletary, who were married on December 26, 1923, in Taylor County, Florida.",
+        "William was born prematurely at approximately seven months of gestation and died on October 2, 1932. His death certificate records his age as three days. His father, Dave C. Nichols, served as the informant.",
+        "William was buried on October 3, 1932, at a location recorded on his death certificate that appears to read Orange Cemetery. Orange Baptist Church Cemetery in Suwannee County, Florida, is believed to be his burial location. His father may have been buried in the same cemetery four years later.",
+        "The cemetery identification and individual grave location remain unverified. An on-site cemetery visit is planned for spring 2027."
+    ]
 }
 
 
