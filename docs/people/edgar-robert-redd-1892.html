@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edgar Robert Redd Sr. | Singletary-Herrin Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="../reunions.html">Reunions</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Edgar Robert Redd Sr.</h1>
+
+
+            <p><strong>1892–1939</strong></p>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        1892
+
+
+
+                </p>
+
+
+
+
+                 <p>
+                    <strong>Died:</strong>
+                    January 8, 1939
+
+
+                        — Mayo, Lafayette County, Florida, United States
+
+                 </p>
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+
+
+
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="viola-singletary-1908.html">
+                              Viola Singletary
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+                <p>No military service information has been added.</p>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>Edgar Robert Redd Sr. was born around 1891 or 1892. His exact birth date and birthplace remain uncertain. His 1938 marriage license application identifies Georgia as his birthplace, while his death certificate records Florida. His parents have not yet been identified.</p>
+
+                 <p>On November 19, 1938, Edgar and Viola Singletary Nichols applied for a marriage license in Lafayette County, Florida. Both were residing in Mayo. Edgar reported that he had previously been married and divorced and was employed as a logger. Viola was a widow following the death of her first husband, Dave C. Nichols, in 1936.</p>
+
+                 <p>Edgar worked as a lumberman in the pine woods. According to his death certificate, he had worked in that occupation for twelve years and last worked in December 1938.</p>
+
+                 <p>Edgar died on January 8, 1939, in Mayo, Lafayette County, Florida, at the reported age of 48. His death certificate identifies Viola Redd as his wife and the informant. His death occurred only fifty days after their marriage license application.</p>
+
+                 <p>Edgar and Viola had a son, Edgar Robert Redd Jr., who later appeared in the 1950 United States Federal Census in the household of Viola and her third husband, Gordon William Sullivan.</p>
+
+                 <p>Edgar was buried on January 9, 1939. His death certificate appears to identify the burial location as Bethel, near Mayo, Florida. The precise cemetery and grave location remain unverified.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                 <p>No additional photographs have been added.</p>
+
+
+
+        </section>
+
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+             <ol>
+
+
+
+                    <li>
+
+                        <strong>1938 Florida Marriage License Application — E. R. Redd and Viola Nichols</strong>
+
+
+                            <br>
+                            Type: Marriage
+
+
+
+                            <p>
+                                 Marriage license application number 238, dated November 19, 1938, documents the application of E. R. Redd and Viola Nichols in Lafayette County, Florida. E. R. Redd was 47 years old, born in Georgia, and residing in Mayo, Florida. He was employed as a logger and reported having previously been married and divorced. Viola Nichols was 30 years old, born in Lafayette County, Florida, and residing in Mayo. She reported having previously been married, with her former husband deceased. Her occupation was recorded as WPA, apparently referring to employment through the Works Progress Administration. Both applicants signed the sworn application. Viola's reported age suggests a birth year of approximately 1907–1908, conflicting with the 1906 birth year recorded on her death certificate. The application establishes their intention to marry but does not independently establish the date of the marriage ceremony.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Lafayette County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Marriage license application dated November 19, 1938, Identification of the prospective groom as E. R. Redd, Identification of the prospective bride as Viola Nichols, Reported age of 47 for E. R. Redd, Georgia birthplace of E. R. Redd, Employment of E. R. Redd as a logger, Previous marriage and divorce of E. R. Redd, Reported age of 30 for Viola Nichols, Estimated birth year of 1907–1908 for Viola Nichols, Lafayette County birthplace of Viola Nichols, Widowed status of Viola Nichols, Reported WPA employment of Viola Nichols, Residence of both applicants in Mayo, Florida
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1938_marriage_application_edgar_robert_redd_viola_nichols.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1939 Florida Death Certificate — Edgar Robert Redd Sr.</strong>
+
+
+                            <br>
+                            Type: Death
+
+
+
+                            <p>
+                                 Florida death certificate number 2183 documents the death of Edgar R. Redd on January 8, 1939, in Mayo, Lafayette County, Florida, at the reported age of 48. He was married to Viola Redd, who also served as the informant. His occupation was recorded as lumberman in the pine woods, where he had worked for twelve years. He last worked in December 1938. His birthplace was recorded as Florida, conflicting with the Georgia birthplace reported on his 1938 marriage license application. His exact birth date was not recorded, and the names of both parents were reported as unknown. The medical entry appears to indicate bronchopneumonia associated with influenza. He was buried on January 9, 1939, at a location that appears to be recorded as Bethel, Mayo. The precise cemetery and grave location remain unverified. The certificate corroborates Edgar's marriage to Viola and establishes the date of her second husband's death.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Mayo, Lafayette County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Identification of the deceased as Edgar R. Redd, Death date of January 8, 1939, Death place of Mayo, Lafayette County, Florida, Reported age at death of 48, Estimated birth year of 1890–1891, Reported Florida birthplace, Marriage relationship between Edgar and Viola Redd, Identification of Viola Redd as the informant, Residence in Mayo, Florida, Occupation as a lumberman in the pine woods, Twelve years of employment in his occupation, Last employment in December 1938, Unknown identities of both parents, Burial date of January 9, 1939, Possible burial location at Bethel near Mayo, Widowhood of Viola Redd beginning January 8, 1939
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1939_death_certificate_edgar_robert_redd_sr.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+        </ol>
+
+
+    </section>
+
+
+
+
+    </main>
+
+    <footer>
+        Singletary-Herrin Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

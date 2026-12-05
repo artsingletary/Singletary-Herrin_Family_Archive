@@ -1761,8 +1761,38 @@
   "people": [
     "annie-singletary-1893"
   ]
-}
+},
 
+{
+    "id": "viola-singletary-gordon-william-sullivan-grave",
+    "file": "viola_singletary_gordon_william_sullivan_grave.jpg",
+    "type": "grave",
+    "caption": "Shared grave marker of Viola Singletary Sullivan and Gordon William Sullivan. Photograph taken by Art Singletary in spring 2026.",
+    "people": [
+        "viola-singletary-1908"
+    ],
+    "location": "Airline Cemetery, Madison County, Florida"
+},
+{
+    "id": "cherald-sullivan-grave",
+    "file": "cherald_sullivan_grave.jpg",
+    "type": "grave",
+    "caption": "Grave marker of Cherald L. \"Cheryl\" Sullivan (1945–1989). The marker bears the name Cheryl and identifies her as the daughter of Gordon and Viola Sullivan.",
+    "people": [
+        "cherald-sullivan-1945"
+    ],
+    "location": "Airline Cemetery, Florida"
+},
+
+{
+    "id": "viola-singletary-nichols-family",
+    "file": "viola_singletary_nichols_family.jpg",
+    "type": "photo",
+    "caption": "Family photograph of Viola Singletary Sullivan with Marsha Nichols, Sharon Nichols, and Lois Nichols.",
+    "people": [
+        "viola-singletary-1908"
+    ]
+}
 
 
 

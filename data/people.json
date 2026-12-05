@@ -5021,6 +5021,7 @@
     "family_lines": [
         "singletary"
     ],
+    "profile_photo": "viola_singletary.jpg",
     "birth_date": "1906-01-01",
     "birth_year": 1906,
     "birth_place": "Lafayette County, Florida, United States",
@@ -5030,18 +5031,25 @@
     "father": "john-vershal-singletary-1851",
     "mother": "mary-bryant-1875",
     "spouses": [
-        "dave-c-nichols-1898"
+        "dave-c-nichols-1898",
+        "edgar-robert-redd-1892"
     ],
     "biography": [
-        "Viola Singletary was born in Florida to John Vershal Singletary and Mary Bryant. Her death certificate records her birth date as January 1, 1906, although the 1910 United States Federal Census suggests a birth year of approximately 1908. The 1932 death certificate of her son William identifies Lafayette County, Florida, as her birthplace.",
-        "The 1910 United States Federal Census lists Viola, approximately two years old, living with her parents and siblings in Lafayette County, Florida.",
-        "On December 26, 1923, Viola married Dave C. Nichols, also known as D.C. Nichols, in Taylor County, Florida. Their marriage is documented in the county marriage records.",
-        "By October 1932, Viola and Dave were residing in Live Oak, Suwannee County, Florida. Their son, William Wallace Nichols, was born prematurely on September 30, 1932, and died on October 2, 1932. He was buried the following day, probably at Orange Baptist Church Cemetery in Suwannee County.",
-        "By 1936, the family was residing in Mayo, Lafayette County, Florida. Dave died of pulmonary tuberculosis on October 3, 1936, at the age of 38, leaving Viola a widow after nearly thirteen years of marriage. He is believed to have been buried in the same cemetery as their infant son, although the burial locations remain unverified.",
-        "Viola later became known by the married surname Sullivan. At the time of her death, she was a widowed homemaker residing in Salem, Taylor County, Florida.",
-        "Viola died on April 13, 1987, at Doctors Memorial Hospital in Perry, Taylor County, Florida, at the reported age of 81. Her death certificate identifies her parents as John Singletary and Mary Bryan and lists Lucille Shiver as the informant.",
-        "She was buried at Airline Cemetery. Funeral arrangements were handled by Joe P. Burns Funeral Home in Perry, Florida."
-    ]
+    "Viola Singletary was born in Lafayette County, Florida, to John Vershal Singletary and Mary Bryant. Her death certificate records her birth date as January 1, 1906, although several census and marriage records suggest a birth year of approximately 1908. Her exact birth date remains a subject of further research.",
+    "The 1910 United States Federal Census lists Viola, approximately two years old, living with her parents and siblings in Lafayette County, Florida.",
+    "On December 26, 1923, Viola married Dave C. Nichols, also known as D.C. Nichols, in Taylor County, Florida. They had four children: Annie Lucille, Festes Charles, William Wallace, and Howard Nichols.",
+    "The 1930 United States Federal Census records Dave and Viola living in Alton Precinct No. 3, Lafayette County, Florida, with their children Annie and Festus. Dave worked as a public work laborer, and the family rented their home.",
+    "By October 1932, Viola and Dave were residing in Live Oak, Suwannee County, Florida. Their son, William Wallace Nichols, was born prematurely on September 30, 1932, and died on October 2, 1932. He was buried the following day, probably at Orange Baptist Church Cemetery in Suwannee County.",
+    "By 1936, the family was residing in Mayo, Lafayette County, Florida. Dave died of pulmonary tuberculosis on October 3, 1936, leaving Viola a widow after nearly thirteen years of marriage. He is believed to have been buried in the same cemetery as their infant son, although their burial locations remain unverified.",
+    "On November 19, 1938, Viola and Edgar Robert Redd Sr. applied for a marriage license in Lafayette County, Florida. Both were residing in Mayo. Viola reported employment with the WPA, apparently referring to the Works Progress Administration, while Edgar worked as a logger.",
+    "Edgar died on January 8, 1939, in Mayo, Florida. His death certificate identifies Viola as his wife and the informant, corroborating their marriage. Viola and Edgar had one known child together, Edgar Robert Redd Jr.",
+    "The 1940 United States Federal Census records Viola Redd as a widowed head of household in Mayo, Lafayette County, Florida. Among the children recorded in her household were Lucille and Festus Nichols. The family rented its home for five dollars per month.",
+    "On November 15, 1941, Viola married Gordon William Sullivan in Live Oak, Suwannee County, Florida. The ceremony was performed by Reverend S. B. McGuire. Their marriage produced two children, Clem Vasti Sullivan and Cherald L. Sullivan, also known as Cheryl.",
+    "The 1950 United States Federal Census records Gordon and Viola Sullivan living in Lafayette County, Florida, with their children Clem and Cheryl Sullivan, along with Viola's sons Howard Nichols and Edgar Redd. Gordon worked measuring pulpwood, while Howard was employed as a grocery delivery boy.",
+    "Gordon died in 1972, leaving Viola widowed for the third time. She later resided in Salem, Taylor County, Florida, where she was a homemaker.",
+    "Viola died on April 13, 1987, at Doctors Memorial Hospital in Perry, Taylor County, Florida, at the reported age of 81. Her death certificate identifies her parents as John Singletary and Mary Bryan and lists Lucille Shiver as the informant.",
+    "She was buried at Airline Cemetery, where she shares a grave marker with her third husband, Gordon William Sullivan. Funeral arrangements were handled by Joe P. Burns Funeral Home in Perry, Florida."
+  ]
 },
 {
     "id": "william-wallace-nichols-1932",
@@ -5066,6 +5074,64 @@
         "William was born prematurely at approximately seven months of gestation and died on October 2, 1932. His death certificate records his age as three days. His father, Dave C. Nichols, served as the informant.",
         "William was buried on October 3, 1932, at a location recorded on his death certificate that appears to read Orange Cemetery. Orange Baptist Church Cemetery in Suwannee County, Florida, is believed to be his burial location. His father may have been buried in the same cemetery four years later.",
         "The cemetery identification and individual grave location remain unverified. An on-site cemetery visit is planned for spring 2027."
+    ]
+},
+{
+    "id": "cherald-sullivan-1945",
+    "first_name": "Cherald",
+    "middle_name": "L.",
+    "last_name": "Sullivan",
+    "display_name": "Cherald L. \"Cheryl\" Sullivan",
+    "family_lines": [
+        "singletary"
+    ],
+    "birth_date": "1945-08-17",
+    "birth_year": 1945,
+    "birth_place": "Mayo, Lafayette County, Florida, United States",
+    "death_date": "1989-09-04",
+    "death_year": 1989,
+    "death_place": "Waycross, Ware County, Georgia, United States",
+    "father": null,
+    "mother": "viola-singletary-1908",
+    "spouses": [],
+    "biography": [
+        "Cherald L. Sullivan, also known as Cheryl, was born on August 17, 1945, in Mayo, Lafayette County, Florida, to Gordon William Sullivan and Viola Singletary. She was the younger of two children born to their marriage.",
+        "The 1950 United States Federal Census records Cheryl, age four, living with her parents in Lafayette County, Florida. The household also included her older brother, Clem Vasti Sullivan, and her maternal half-brothers, Howard Nichols and Edgar Redd.",
+        "Although she was identified as Cheryl in the 1950 census and on her grave marker, her marriage record and obituary identify her as Cherald.",
+        "The Florida Marriage Index documents a marriage involving Cherald L. Sullivan on July 3, 1978, in Pinellas County, Florida. Her obituary indicates an earlier association with the married surname Wright and identifies Melvin D. Davis as her surviving husband. The details of her marriages remain under investigation.",
+        "Cherald was a homemaker and formerly resided in Tarpon Springs, Pinellas County, Florida, before residing in Waycross, Ware County, Georgia. She had two daughters, Pamela Cone and Len Wright.",
+        "Cherald died on September 4, 1989, in Waycross, Georgia, at the age of 44. Her obituary, published on September 6, 1989, identifies her surviving husband, two daughters, two grandchildren, her sister Lucille, and her brothers Clem Sullivan, Edgar Redd, Howard Nichols, and Festus Nichols. Her funeral arrangements were handled by Vinson Funeral Home in Tarpon Springs, Florida.",
+        "She was buried at Airline Baptist Church Cemetery. Her grave marker bears the name Cheryl and identifies her as the daughter of Gordon and Viola Sullivan."
+    ]
+},
+{
+    "id": "edgar-robert-redd-1892",
+    "first_name": "Edgar",
+    "middle_name": "Robert",
+    "last_name": "Redd",
+    "suffix": "Sr.",
+    "display_name": "Edgar Robert Redd Sr.",
+    "family_lines": [
+        "singletary"
+    ],
+    "birth_date": null,
+    "birth_year": 1892,
+    "birth_place": null,
+    "death_date": "1939-01-08",
+    "death_year": 1939,
+    "death_place": "Mayo, Lafayette County, Florida, United States",
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "viola-singletary-1908"
+    ],
+    "biography": [
+        "Edgar Robert Redd Sr. was born around 1891 or 1892. His exact birth date and birthplace remain uncertain. His 1938 marriage license application identifies Georgia as his birthplace, while his death certificate records Florida. His parents have not yet been identified.",
+        "On November 19, 1938, Edgar and Viola Singletary Nichols applied for a marriage license in Lafayette County, Florida. Both were residing in Mayo. Edgar reported that he had previously been married and divorced and was employed as a logger. Viola was a widow following the death of her first husband, Dave C. Nichols, in 1936.",
+        "Edgar worked as a lumberman in the pine woods. According to his death certificate, he had worked in that occupation for twelve years and last worked in December 1938.",
+        "Edgar died on January 8, 1939, in Mayo, Lafayette County, Florida, at the reported age of 48. His death certificate identifies Viola Redd as his wife and the informant. His death occurred only fifty days after their marriage license application.",
+        "Edgar and Viola had a son, Edgar Robert Redd Jr., who later appeared in the 1950 United States Federal Census in the household of Viola and her third husband, Gordon William Sullivan.",
+        "Edgar was buried on January 9, 1939. His death certificate appears to identify the burial location as Bethel, near Mayo, Florida. The precise cemetery and grave location remain unverified."
     ]
 }
 
