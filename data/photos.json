@@ -962,20 +962,6 @@
   "date": null
 },
 {
-  "id": "1974-roy-eugene-mathis-family-graves",
-  "file": "roy_eugene_mathis_family_grave.jpg",
-  "title": "Roy Eugene Mathis Family Graves",
-  "caption": "Family burial plot at Airline Cemetery, Mayo, Lafayette County, Florida. The granite-bordered plot contains the graves of Roy Eugene Mathis (1909–1974), his wife Dolly Z. Combass Mathis, and two children believed to be their daughters, Maple Jane Mathis (1947) and Mary Jane Mathis (1948). The arrangement of the graves was personally observed and photographed by a family descendant. The children's parentage has not yet been independently confirmed.",
-  "type": "grave",
-  "people": [
-    "roy-eugene-mathis-1909"
-  ],
-  "family_lines": [
-    "singletary"
-  ],
-  "date": null
-},
-{
   "id": "susan-nipper-everett-darling-portrait",
   "file": "susan_nipper_everett_darling.jpg",
   "title": "Susan Nipper Darling and Everett Darling",
@@ -1145,22 +1131,24 @@
 },
 
 {
-  "id": "1918-john-mattie-mathis-gravestone",
-  "title": "Gravestone — John and Mattie W. Mathis",
-  "type": "grave",
-  "date": "1918-07-15",
-  "location": "Cemetery location to be verified",
-  "caption": "Photograph of the shared gravestone of John Mathis and Mattie W. Mathis. John's inscription gives October 29, 1880, to July 15, 1918. Mattie's inscription gives March 25, 1882, to December 23, 1969. The gravestone's death date for John differs from the apparent date on his Florida death certificate.",
-  "supports": [
-    "John Mathis born October 29, 1880",
-    "John Mathis died July 15, 1918, according to gravestone",
-    "Mattie W. Mathis born March 25, 1882",
-    "Mattie W. Mathis died December 23, 1969"
-  ],
-  "people": [
-    "john-mathis-1879"
-  ],
-  "file": "john_mattie_mathis_gravestone.jpg"
+    "id": "1918-john-mattie-mathis-gravestone",
+    "title": "Gravestone — John and Mattie W. Mathis",
+    "type": "grave",
+    "date": null,
+    "location": "Pleasant Grove Cemetery, Lafayette County, Florida, United States",
+    "caption": "Shared gravestone of John Mathis and Mattie Mae Virginia Anderson, identified on the marker as Mattie W. Mathis. John's inscription gives October 29, 1880, to July 15, 1918. Mattie's inscription gives March 25, 1882, to December 23, 1969. John's inscribed birth and death dates differ from those supported by census records and his Florida death certificate.",
+    "supports": [
+        "John Mathis born October 29, 1880, according to gravestone",
+        "John Mathis died July 15, 1918, according to gravestone",
+        "Mattie W. Mathis born March 25, 1882",
+        "Mattie W. Mathis died December 23, 1969",
+        "Shared gravestone at Pleasant Grove Cemetery"
+    ],
+    "people": [
+        "john-mathis-1879",
+        "mattie-mae-virginia-anderson-1882"
+    ],
+    "file": "john_mattie_mathis_gravestone.jpg"
 },
 
 {
@@ -1792,6 +1780,45 @@
     "people": [
         "viola-singletary-1908"
     ]
+},
+{
+    "id": "charles-alton-miller-sr-military",
+    "file": "charles_alton_miller_sr.jpeg",
+    "type": "photo",
+    "caption": "Charles Alton Miller Sr. in military uniform standing outside Service Club No. 1. The military installation and date of the photograph have not yet been established.",
+    "people": [
+        "charles-alton-miller-sr"
+    ],
+    "date": null,
+    "location": null,
+    "photographer": null
+},
+
+{
+    "id": "nina-mae-phillips-portrait",
+    "file": "nina_mae_phillips.jpg",
+    "type": "photo",
+    "title": "Nina Mae Phillips Singletary",
+    "description": "Portrait of Nina Mae Phillips Singletary (1927–2016), wife of Loyd McCoy Singletary.",
+    "people": [
+        "nina-mae-phillips"
+    ],
+    "date": null,
+    "location": null,
+    "photographer": null
+},
+{
+    "id": "nina-mae-phillips-grave",
+    "file": "nina_mae_phillips_grave.jpg",
+    "type": "grave",
+    "title": "Nina Mae Phillips Singletary Grave Marker",
+    "description": "Grave marker of Nina Mae Phillips Singletary at Airline Baptist Church Cemetery. The inscription reads Nina Mae Singletary, Beloved Wife Mother and Grandmother, June 9 1927. No death date appears on the marker.",
+    "people": [
+        "nina-mae-phillips"
+    ],
+    "date": null,
+    "location": "Airline Baptist Church Cemetery, Mayo, Lafayette County, Florida, United States",
+    "photographer": null
 }
 
 

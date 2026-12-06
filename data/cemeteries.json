@@ -20,6 +20,7 @@
         "note": "2nd Great Grandfather"
       },
       {
+        "person_id": "dolly-z-combass-1913",
         "name": "Dolly Z. Combass Mathis",
         "last_name": "Mathis",
         "years": "1913–1990",
@@ -42,6 +43,7 @@
         "note": "Great Granduncle"
       },
       {
+        "person_id": "maple-jane-mathis-1947",
         "name": "Maple Jane Mathis",
         "last_name": "Mathis",
         "years": "1947–1947",
@@ -57,7 +59,7 @@
         "note": "2nd Great Grandmother"
       },
       {
-        "person_id": "mary-jane-mathis",
+        "person_id": "mary-jane-mathis-1948",
         "name": "Mary Jane Mathis",
         "last_name": "Mathis",
         "years": "1948–1948",
@@ -152,6 +154,7 @@
         "note": "Granduncle"
       },
       {
+        "person_id": "nina-mae-phillips",
         "name": "Nina Mae Phillips Singletary",
         "last_name": "Singletary",
         "years": "1927–2016",
@@ -644,7 +647,7 @@
         "note": "Great Granduncle"
       },
       {
-        "person_id": "henry-otis-palmer-1915",
+        "person_id": "henry-ottis-palmer-1915",
         "name": "Henry Ottis Palmer",
         "last_name": "Palmer",
         "years": "1915–1989",
@@ -1557,7 +1560,7 @@
       "person_id": "mary-jane-mathis-1873",
       "name": "Mary Jane Matthews Barker",
       "last_name": "Barker",
-      "years": "1873–1946",
+      "years": "1873–1933",
       "findagrave_url": "https://www.findagrave.com/memorial/86335700/mary_jane_barker",
       "note": "2nd Great Grandaunt"
     },
@@ -1839,5 +1842,114 @@
             "findagrave_url": null
         }
     ]
+},
+{
+    "id": "philadelphia-cemetery",
+    "name": "Philadelphia Baptist Church Cemetery",
+    "city": "McAlpin",
+    "county": "Suwannee",
+    "state": "Florida",
+    "address": "15833 169th Rd, McAlpin, Florida 32062",
+    "latitude": 30.16157,
+    "longitude": -83.09861,
+    "findagrave_url": "https://www.findagrave.com/cemetery/2150563/philadelphia-baptist-church-cemetery",
+    "burials": [
+        {
+            "person_id": "martha-darling-1882",
+            "name": "Martha Darling Simpson",
+            "last_name": "Simpson",
+            "years": "1882–1950",
+            "findagrave_url": "https://www.findagrave.com/memorial/273682302/martha-simpson",
+            "note": "2nd Great Grandaunt"
+        },
+        {
+            "name": "Iris Virginia Ross Singletary",
+            "last_name": "Singletary",
+            "years": "1924–2018",
+            "findagrave_url": "https://www.findagrave.com/memorial/192953081/iris_singletary",
+            "note": "Wife of Granduncle"
+        },
+        {
+            "name": "Joel \"Bud\" Wadsworth",
+            "last_name": "Wadsworth",
+            "years": "1915–1977",
+            "findagrave_url": "https://www.findagrave.com/memorial/11750149/joel-wadsworth",
+            "note": "2nd Cousin 3x Removed"
+        },
+        {
+            "name": "Richard E. Wadsworth",
+            "last_name": "Wadsworth",
+            "years": "1913–1985",
+            "findagrave_url": "https://www.findagrave.com/memorial/11833665/richard-e-wadsworth",
+            "note": "2nd Cousin 3x Removed"
+        },
+        {
+            "name": "Roxie Gamble Wadsworth",
+            "last_name": "Wadsworth",
+            "years": "1895–1984",
+            "findagrave_url": "https://www.findagrave.com/memorial/11833644/roxey-wadsworth",
+            "note": "Wife of 1st Cousin 4x Removed"
+        }
+    ]
+},
+{
+    "id": "carlton-cemetery",
+    "name": "Carlton Cemetery",
+    "city": "Perry",
+    "county": "Taylor",
+    "state": "Florida",
+    "address": null,
+    "latitude": 30.06060,
+    "longitude": -83.58220,
+    "findagrave_url": "https://www.findagrave.com/cemetery/71824/carlton-cemetery",
+    "burials": [
+        {
+            "person_id": "charles-alton-miller-sr",
+            "name": "Charles Alton Miller Sr.",
+            "last_name": "Miller",
+            "years": "1929–2015",
+            "findagrave_url": "https://www.findagrave.com/memorial/148599277/charles_alton-miller",
+            "note": "Husband of Grandaunt"
+        },
+        {
+            "name": "Lamar Lee Stephens",
+            "last_name": "Stephens",
+            "years": "1927–2009",
+            "findagrave_url": "https://www.findagrave.com/memorial/53950207/lamar_lee_stephens",
+            "note": "Husband of Grandaunt"
+        }
+    ]
+},
+
+{
+    "id": "pleasant-grove-cemetery",
+    "name": "Pleasant Grove Baptist Church Cemetery",
+    "address": null,
+    "city": null,
+    "county": "Lafayette",
+    "state": "Florida",
+    "country": "United States",
+    "latitude": 30.10431,
+    "longitude": -83.27492,
+    "findagrave_url": "https://www.findagrave.com/cemetery/2210316/pleasant-grove-baptist-church-cemetery",
+    "burials": [
+        {
+            "person_id": "john-mathis-1879",
+            "name": "John Mathis",
+            "last_name": "Mathis",
+            "years": "1879–1919",
+            "findagrave_url": "https://www.findagrave.com/memorial/155516859/john-mathis",
+            "note": "2nd Great Granduncle"
+        },
+        {
+            "person_id": "mattie-mae-virginia-anderson-1882",
+            "name": "Mattie Mae Virginia Anderson Mathis Webb",
+            "last_name": "Webb",
+            "years": "1882–1969",
+            "findagrave_url": "https://www.findagrave.com/memorial/155516991/mattie_mae_virginia-mathis_webb",
+            "note": "Wife of 2nd Great Granduncle"
+        }
+    ]
 }
+
 ]

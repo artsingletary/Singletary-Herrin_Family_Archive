@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Esther Ann Robinson | Singletary-Herrin Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="../reunions.html">Reunions</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Esther Ann Robinson</h1>
+
+
+            <p><strong>1760–1840</strong></p>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        1760
+
+
+
+                </p>
+
+
+
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+
+
+
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="lewis-sanders-nobles-1760.html">
+                              Lewis Sanders Nobles
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+                <p>No military service information has been added.</p>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>Esther Ann Robinson, commonly called Easter, was reportedly born around 1760. FamilySearch family tree records identify her parents as Thomas Robinson Sr. (1735–1809) and Mary Hawes (1730–1818), although this parentage has not yet been independently verified.</p>
+
+                 <p>According to Folks Huxford's Pioneers of Wiregrass Georgia, Esther married Lewis Sanders Nobles following the American Revolutionary War, and the couple subsequently moved to Georgia. FamilySearch reports a marriage around 1783 in Laurens County, Georgia. However, Laurens County was not established until 1807, and the original marriage date and location remain unverified.</p>
+
+                 <p>Esther and Lewis had thirteen children according to Pioneers of Wiregrass Georgia: William, James, Matilda, Rebecca, Lewis S. Jr., Levicy, Leonard, Calvin, Easter, Jesse, Mary, Levi, and Watkins. The published history notes that their birth order is approximate.</p>
+
+                 <p>Their daughter Matilda married Joshua Sharp; Rebecca married William Jones; Lewis Jr. married Margaret Patterson on August 2, 1812; Levicy married David Sears on April 19, 1810; and Leonard married a woman named Susan, whose maiden surname is unknown.</p>
+
+                 <p>Their daughter Easter married John Tucker on October 29, 1816; Jesse married Nancy Fountain on April 24, 1823; Mary married James Parmer on June 25, 1823; and Levi married Lucinda Spires on May 11, 1828. The spouses of William, James, Calvin, and Watkins were not identified in the published history.</p>
+
+                 <p>The published history identifies Watkins, born in 1808, as their youngest child and reports that he moved to Texas, participated in the Texas War of Independence, and received land for his military service.</p>
+
+                 <p>Esther and Lewis lived for several years in Montgomery and Laurens counties, Georgia. According to land records cited in Pioneers of Wiregrass Georgia, they conveyed two tracts totaling 400 acres to Seaborn Jones on October 25, 1813, in Laurens County.</p>
+
+                 <p>According to Pioneers of Wiregrass Georgia, Esther died around 1840 in Montgomery County, Georgia. Lewis spent his remaining years living among his children and died in 1856.</p>
+
+                 <p>Esther's exact birth and death dates, birthplace, parentage, marriage location, and burial place remain subjects of further research. Her FamilySearch family tree identifier is G4Y1-XT8. Discrepancies between the published family history and FamilySearch require comparison with original historical records.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                 <p>No additional photographs have been added.</p>
+
+
+
+        </section>
+
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+             <ol>
+
+
+
+                    <li>
+
+                        <strong>Lewis Sanders Nobles — Pioneers of Wiregrass Georgia, Volume 1, pages 210–211</strong>
+
+
+                            <br>
+                            Type: Book
+
+
+
+                            <p>
+                                 Biographical sketch of Lewis Sanders Nobles (1760–1856) in Folks Huxford's Pioneers of Wiregrass Georgia, volume 1, pages 210–211. Reports his birth in South Carolina, residence in Edgefield District, Revolutionary War service, marriage to Esther Robinson, commonly called Easter, and subsequent relocation to Georgia. Identifies thirteen children: William, James, Matilda, Rebecca, Lewis S. Jr., Levicy, Leonard, Calvin, Easter, Jesse, Mary, Levi, and Watkins. Provides approximate birth years and marriage information for several children. Reports that Lewis and Esther lived in Montgomery and Laurens counties and that Esther died around 1840 in Montgomery County. Cites an October 25, 1813, deed from Lewis and Esther to Seaborn Jones conveying two tracts totaling 400 acres (Laurens County Deed Book D, page 7), and a November 3, 1814, deed involving Lewis and his sons William, James, and Sanders Nobles conveying the same property (Deed Book D, page 222). Reports Lewis's residence with David Sears and family in 1850, his subsequent residence with his granddaughter Mrs. Juniper Griffis, and his death at her home on November 1, 1856, in Clinch County. Identifies his burial at Guest Millpond Cemetery and the marking of his grave in 1950 by the John Floyd Chapter of the Daughters of the American Revolution. Also reports an April 8, 1785, payment by South Carolina for a mare lost during the Revolutionary War, militia service in 1778, land lottery awards in 1827 and 1838, and his rejected November 14, 1854, pension application. Identifies Ellen Louise Sumner of Pearson, Georgia, DAR National Number 378460, as the first person accepted into the DAR through descent from Lewis. Census references include 1790 in Edgefield District, South Carolina, and 1850 in Ware County, Georgia. The images were digitized by Google from the University of Georgia collection. This is a compiled secondary source, and its genealogical, military, and land record claims require comparison with original historical records.
+                            </p>
+
+
+
+
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Reported birth of Lewis Sanders Nobles in South Carolina in 1760, Marriage of Lewis Sanders Nobles and Esther Robinson following the Revolutionary War, Esther Robinson also known as Easter Robinson, Identification of thirteen children of Lewis and Esther Nobles, Marriage of Levicy Nobles and David Sears on April 19, 1810, Family residence in Montgomery and Laurens counties, Georgia, Reported death of Esther around 1840 in Montgomery County, 1813 land transaction involving Lewis and Esther, Laurens County Deed Book D, page 7, 1814 land transaction involving Lewis and three sons, Laurens County Deed Book D, page 222, Reported Revolutionary War service and land awards, Rejected Revolutionary War pension application dated November 14, 1854, Reported death of Lewis on November 1, 1856, in Clinch County, Burial at Guest Millpond Cemetery, Grave marking in 1950 by the John Floyd Chapter of the DAR, DAR membership research lead for Ellen Louise Sumner, National Number 378460
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+
+
+                                    <a href="https://d19qead08pko0m.cloudfront.net/documents/lewis_sanders_nobles_pioneers_wiregrass_georgia_v1_p210.jpg" target="_blank">
+                                        View Page 1
+                                    </a>
+
+
+                                        |
+
+
+
+
+                                    <a href="https://d19qead08pko0m.cloudfront.net/documents/lewis_sanders_nobles_pioneers_wiregrass_georgia_v1_p211.jpg" target="_blank">
+                                        View Page 2
+                                    </a>
+
+
+
+
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+        </ol>
+
+
+    </section>
+
+
+
+
+    </main>
+
+    <footer>
+        Singletary-Herrin Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

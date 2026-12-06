@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nina Mae Phillips | Singletary-Herrin Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="../reunions.html">Reunions</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Nina Mae Phillips</h1>
+
+
+            <p><strong>1927–2016</strong></p>
+
+
+
+
+            <div class="profile-photo">
+
+                <img
+                    src="https://d19qead08pko0m.cloudfront.net/photos/nina_mae_phillips.jpg"
+                     alt="Nina Mae Phillips"
+                 >
+
+            </div>
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        June 9, 1927
+
+
+
+                        — Mayo, Lafayette County, Florida, United States
+
+                </p>
+
+
+
+
+                 <p>
+                    <strong>Died:</strong>
+                    September 20, 2016
+
+
+                        — Florida, United States
+
+                 </p>
+
+
+
+                <p>
+                    <strong>Buried:</strong>
+                    <a href="../cemeteries/airline-cemetery.html">
+                        Airline Cemetery
+                    </a>
+                    — Mayo,
+                    Lafayette County,
+                    Florida
+                </p>
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+
+
+
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="loyd-mccoy-singletary-1924.html">
+                              Loyd McCoy Singletary
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+                <p>No military service information has been added.</p>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>Nina Mae Phillips was born on June 9, 1927, in Mayo, Lafayette County, Florida. Her birth date is recorded on her grave marker, and her birthplace is identified in her obituary.</p>
+
+                 <p>Nina married Loyd McCoy Singletary on February 10, 1946, in Echols County, Georgia, according to existing family research. Nina was eighteen years old at the time of their marriage, which took place less than three months after Loyd's discharge from the United States Navy following his World War II service.</p>
+
+                 <p>Nina and Loyd had four children: Paul, Faye, Derenda, and Joe Singletary.</p>
+
+                 <p>The family settled in Jacksonville, Duval County, Florida, where Loyd worked as a milkman for Sealtest, a dairy company.</p>
+
+                 <p>The 1958 Jacksonville city directory lists Nina M. Singletary as a representative for Avon Home Products, residing at 3503 Penton Street. This address corresponds with the residence recorded on her husband's death certificate.</p>
+
+                 <p>Nina was widowed on January 17, 1958, when Loyd died of lung cancer at Duval Medical Center in Jacksonville at the age of 33. Nina was thirty years old at the time of his death.</p>
+
+                 <p>Loyd's obituary, published in The Florida Times-Union on January 19, 1958, identifies his surviving wife as Nina Mae Phillips Singletary and names their four children.</p>
+
+                 <p>Nina lived with her children during her later years. She died on September 20, 2016, in Florida, at the age of 89.</p>
+
+                 <p>Her obituary, published in The Florida Times-Union on September 22, 2016, identifies her surviving children as Paul (Brenda), Faye (Allan), Derenda (Jim), and Joe (Pam). She was also survived by ten grandchildren, six great-grandchildren, and her sister Gladys Hart. Her husband Loyd, six sisters, and one brother predeceased her.</p>
+
+                 <p>Funeral services were scheduled for September 23, 2016, at Burns Funeral Home in Mayo, Florida. Nina was buried at Airline Baptist Church Cemetery, where her husband was also buried.</p>
+
+                 <p>Her grave marker bears the inscription Nina Mae Singletary, Beloved Wife Mother and Grandmother, and records her birth date of June 9, 1927.</p>
+
+                 <p>Further research is needed to identify Nina's parents and other siblings, locate her original marriage record, and establish additional details of her early life.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                <div class="photo-gallery">
+
+
+
+                        <figure class="gallery-photo">
+
+                        <img
+                            src="https://d19qead08pko0m.cloudfront.net/photos/nina_mae_phillips.jpg"
+                            alt=""
+                        >
+
+
+
+                        </figure>
+
+
+
+                </div>
+
+
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Grave &amp; Burial</h2>
+
+            <div class="photo-gallery">
+
+
+
+                    <figure class="gallery-photo">
+
+                        <img
+                            src="https://d19qead08pko0m.cloudfront.net/photos/nina_mae_phillips_grave.jpg"
+                            alt=""
+                        >
+
+
+
+                    </figure>
+
+
+
+            </div>
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+             <ol>
+
+
+
+                    <li>
+
+                        <strong>1958 Jacksonville City Directory — Nina Mae Singletary</strong>
+
+
+                            <br>
+                            Type: city_directory
+
+
+
+                            <p>
+                                 The 1958 Jacksonville, Florida, city directory, page 833, lists Nina M. Singletary as a representative for Avon Home Products, residing at 3503 Penton Street. The address matches the residence recorded for her husband, Loyd McCoy Singletary, on his January 17, 1958, death certificate. The directory provides additional evidence of the family's residence in Jacksonville and documents Nina's employment with Avon Home Products in 1958.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Jacksonville, Duval County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Nina Mae Singletary residing in Jacksonville in 1958, Family residence at 3503 Penton Street, Nina's employment as a representative for Avon Home Products, Corroboration of the family residence recorded on Loyd's death certificate
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1958_loyd_and_nina_mae_singletary_jacksonville_city_directory.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>2016 Obituary of Nina Mae Phillips Singletary</strong>
+
+
+                            <br>
+                            Type: Obituary
+
+
+
+                            <p>
+                                 Obituary published in The Florida Times-Union on September 22, 2016, announcing the death of Nina Mae Singletary at age 89. The obituary identifies her birthplace as Mayo, Florida, and states that she had lived with her children in recent years. She was predeceased by her husband Loyd, six sisters, and one brother. Surviving family members included her four children, Paul (Brenda), Faye (Allan), Derenda (Jim), and Joe (Pam), ten grandchildren, six great-grandchildren, and her sister Gladys Hart. Funeral services were scheduled for noon on September 23, 2016, at Burns Funeral Home in Mayo, Florida, with visitation beginning at 11 a.m. Memorial donations were requested for Kindred At Home Hospice.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Jacksonville, Duval County, Florida, United States
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Married name, Birthplace in Mayo, Florida, Age at death of 89, Marriage to Loyd Singletary, Identification of four children and their spouses, Identification of surviving sister Gladys Hart, Six sisters and one brother predeceased Nina, Ten grandchildren and six great-grandchildren, Residence with her children during her later years, Funeral service date and location
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/2016_nina_mae_singletary_obituary.png" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+        </ol>
+
+
+    </section>
+
+
+
+
+    </main>
+
+    <footer>
+        Singletary-Herrin Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

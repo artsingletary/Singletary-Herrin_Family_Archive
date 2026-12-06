@@ -324,6 +324,32 @@
     "biography": []
   },
   {
+    "id": "george-riley-simpson",
+    "first_name": "George",
+    "middle_name": "Riley",
+    "last_name": "Simpson",
+    "family_lines": [
+        "singletary"
+    ],
+    "birth_date": null,
+    "birth_year": 1876,
+    "birth_place": null,
+    "death_date": null,
+    "death_year": null,
+    "death_place": null,
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "martha-darling-1882"
+    ],
+    "biography": [
+        "George Riley Simpson was born in December 1876, according to the 1900 United States Census. His middle name remains subject to verification through additional historical records.",
+        "George married Martha Darling, the daughter of Everett Darling and Sarah Lusindy Wadsworth. The couple was residing in Madison County, Florida, when the census was enumerated on June 23, 1900. George was recorded as 23 years old.",
+        "Martha's Florida death certificate identifies her as widowed at the time of her death on December 18, 1950, suggesting that George died before that date.",
+        "George's exact birth date, birthplace, parents, marriage date, death date, and burial location remain subjects of further research."
+    ]
+},
+  {
     "id": "mary-frances-darling",
     "first_name": "Mary",
     "middle_name": "Frances",
@@ -733,12 +759,16 @@
       "ann-d-unknown-1774"
     ],
     "biography": [
-      "Heron Herrin was born around 1770 in North Carolina. Family research identifies him by the nickname Mack, although contemporary documentation confirming this name has not yet been located.",
-      "In September 1799, a land warrant was issued for 400 acres in Glynn County, Georgia, to a man recorded as Heron Herron. A corresponding land grant was issued in 1800. These records are consistent with the account preserved in family research.",
-      "According to research compiled by Arthur Singletary Sr., Heron moved to Camden County, Georgia, around 1811 and worked as a farm overseer for Burwell Atkinson. The research states that Atkinson killed Heron during an argument in 1817 and was subsequently tried for murder. The original court proceedings have not yet been examined.",
-      "Heron and his wife Ann reportedly had seven children: Olive, John, Nancy, James, Levi, William, and Daniel Herrin.",
-      "Family research suggests that Heron may have been the son of Enoch Herin, but this relationship remains unverified."
-    ]
+    "Heron Herrin was born around 1770 in North Carolina. Family research identifies him by the nickname Mack, although contemporary documentation confirming this nickname has not yet been located. His name appears in historical records under variations including Heron Herron and Herron Herron.",
+    "In September 1799, a land warrant was issued for 400 acres in Glynn County, Georgia, to a man recorded as Heron Herron. A corresponding land grant was issued in 1800. These records are consistent with the account preserved in family research.",
+    "According to research compiled by Arthur Singletary Sr., Heron moved to Camden County, Georgia, around 1811 and worked as a farm overseer for Burwell Atkinson. The research states that Atkinson killed Heron during an argument in 1817 and was subsequently tried for murder. The original court proceedings have not yet been examined.",
+    "Heron and his wife Ann reportedly had seven children: Olive, John, Nancy, James, Levi, William, and Daniel Herrin.",
+    "The 1821 Georgia Land Lottery Register identifies Herron Herron's orphans in Slaughters District, Wayne County, Georgia, as fortunate drawers of Lot 175 in the 10th Land District of Houston County on November 28, 1821. This contemporary record supports the family account that Heron died before 1821, although the individual children are not named.",
+    "In Pioneers of Wiregrass Georgia, volume 1, pages 127–128, Folks Huxford identifies Levi Herrin's father as Matthew (or Mack) Herrin, who reportedly moved from North Carolina to Georgia following the Revolutionary War, worked as a farm overseer in Wayne County, and died around 1825.",
+    "The similarities in nickname, occupation, migration history, and reported relationship to Levi suggest that Huxford may have been describing Heron Herrin. However, the given name Matthew and the reported death around 1825 conflict with existing family research and the apparent evidence of the 1821 land lottery record. The printed name of Levi's father has also been crossed out by hand in the digitized copy of Huxford's book, for reasons that are unknown.",
+    "Huxford also attributes Revolutionary War service to Levi's father. If Heron's approximate birth year of 1770 is correct, he would have been only about thirteen years old when the war ended in 1783. This reported military service requires further investigation and has not been attributed to Heron as an established fact.",
+    "Family research suggests that Heron may have been the son of Enoch Herin, but this relationship remains unverified."
+  ]
   },
   {
     "id": "ida-mae-herrin-1922",
@@ -862,7 +892,7 @@
     "profile_photo": "levi_herrin.jpg",
     "birth_year": 1804,
     "birth_date": "1804-07-08",
-    "birth_place": "Clinch, Georgia, United States",
+    "birth_place": "Georgia, United States",
     "death_year": 1890,
     "death_date": "1890-09-29",
     "death_place": "Millwood, Clinch, Georgia, United States",
@@ -882,12 +912,21 @@
       }
     ],
     "biography": [
-      "Levi Herrin was born on July 8, 1804, in Georgia. He was the son of Herron Herrin and Ann D., according to the family records currently collected.",
-      "Levi married Charity Sears, who was born on October 28, 1812. Together, they raised a family in southern Georgia during a period of significant settlement and development.",
-      "Among their children were William M. Herrin and Charlotte Herrin. These two children established separate branches of the family that would eventually reconnect through the marriage of their descendants.",
-      "William M. Herrin's grandson, William Levi Herrin (1892–1975), married Charlotte Herrin's granddaughter, Laura Etta Palmer (1898–1959), in April 1916 in Clinch County, Georgia. They were third cousins through their common ancestors, Levi Herrin and Charity Sears.",
-      "Family records identify possible Confederate military service during the American Civil War as a private in Company I, 50th Georgia Infantry. This service has not yet been independently verified.",
-      "Levi died on September 29, 1890, in Millwood, Clinch County, Georgia, at the age of 86."
+    "Levi Herrin was born on July 8, 1804, in Georgia, according to existing family research. He is identified in family records as the son of Heron \"Mack\" Herrin and Ann D. His precise birthplace remains unverified, and Clinch County, previously identified as his birthplace, was not established until 1850.",
+    "Folks Huxford's Pioneers of Wiregrass Georgia, volume 1, pages 127–128, identifies Levi's father as Matthew (or Mack) Herrin. Similarities in nickname, occupation, and migration history suggest that Huxford may have been describing Heron Herrin. However, the reported given name and death year differ from existing family research. The printed name of Levi's father has also been crossed out by hand in the digitized copy of the book. His parentage remains a subject of further research.",
+    "According to Huxford, Levi grew up in Wayne County, Georgia, and moved around 1828 to Ware County, where he worked as a farm hand in the 586th Militia District.",
+    "Levi married Charity Sears in January 1830, according to Pioneers of Wiregrass Georgia. Charity was born on October 28, 1812, the daughter of David Sears (1791–1879) and Levicy Nobles (1792–1868).",
+    "According to Huxford, Levi and Charity had thirteen children: William (1831), Hiram (1833), Martha (1835), Charlotte (1837), Richmond (1839), Mathew, also known as Mack (1842), David (1844), Jackson (1846), Olive (1847), Mildred (1850), Mary (1852), Charity (1853), and Henry (1860). These reported birth years require comparison with original historical records.",
+    "Their son William married Mary Hargraves; Hiram married Martha Williams; Martha married Ephriam McLendon; Charlotte married Hezekiah P. Williams; and Mathew married Eliza Hargraves. Richmond reportedly never married and was killed during Confederate military service.",
+    "David reportedly married a woman surnamed Trowell and later Calista Davis in 1883. Jackson married Mary Jane White; Olive married Freeman S. Walker; Mildred married Benjamin O'Steen; Mary married J. M. Jeffords and later Manning Cowart; and Charity married Elias O'Quinn. Henry reportedly died young.",
+    "The family became residents of Coffee County when it was established in 1854, living in territory now within the Axson District of Atkinson County. In 1866, Levi reportedly sold his farm and moved to Clinch County, where he purchased land lots 265, 285, and 286 in the 7th District.",
+    "Huxford identifies Levi in the 1830, 1840, and 1850 federal censuses of Ware County, the 1860 census of Coffee County, and the 1870 census of Clinch County. These references provide leads for further research into the family's residences, household composition, and agricultural activities.",
+    "Two of Levi and Charity's children, William M. Herrin and Charlotte Herrin, established separate branches of the family that would eventually reconnect through the marriage of their descendants.",
+    "William M. Herrin's grandson, William Levi Herrin (1892–1975), married Charlotte Herrin's granddaughter, Laura Etta Palmer (1898–1959), in April 1916 in Clinch County, Georgia. They were third cousins through their common ancestors, Levi Herrin and Charity Sears.",
+    "Family records identify possible Confederate military service during the American Civil War as a private in Company I, 50th Georgia Infantry. This service has not yet been independently verified.",
+    "Levi reportedly died on September 29, 1890, in Millwood, Clinch County, Georgia, at the age of 86. Huxford gives his death as occurring around 1890 and identifies his burial place as Axson Cemetery.",
+    "Charity survived Levi and died on May 28, 1898. According to Huxford, she was also buried at Axson Cemetery and left a will naming their son Jackson Herrin as executor, which was probated in the Clinch County Court of Ordinary.",
+    "Further research is needed to verify Levi's parentage, precise birthplace, military service, marriage documentation, census records, land transactions, and burial information."
     ]
   },
   {
@@ -912,20 +951,22 @@
     "father": "william-levi-herrin-1892",
     "mother": "lauretta-palmer-1898",
     "spouses": [
-      "gordon-edward-bell",
+      "jordan-edward-bell",
       "charles-alton-miller-sr",
       "howard-mathis"
     ],
+
     "biography": [
-      "Mary Lou Herrin was born May 8, 1927, in Pearson, Atkinson County, Georgia, the daughter of William Levi Herrin (1892–1975) and Laura Etta Palmer (1898–1959). She grew up as part of the large Herrin family, whose roots extended through southern Georgia and northern Florida.",
-      "On August 3, 1947, at age 20, Mary Lou married Gordon Edward Bell in Brooks County, Georgia. Their marriage was performed by Frank H. McElroy, a minister. An unusual family connection occurred that same day when Mary Lou's sister Gladys Lucille Herrin married Lamar Lee Stephens, also in Brooks County, with the same minister officiating. The sisters' marriage records appear together on the same page of the county marriage register. Although it is not known whether they participated in a joint wedding ceremony, the two sisters shared the same wedding date and minister.",
-      "In 1952, Mary Lou married Charles Alton Miller Sr. (1929–2015) in Taylor County, Florida. The Florida Department of Health marriage record identifies her as Mary Lou Bell, reflecting her surname from her previous marriage. Their marriage was recorded under certificate number 15947, volume 1387.",
-      "Mary Lou and Charles had two children, Robbie and Linda Miller. A family photograph shows Mary Lou seated with her children in front of a Christmas tree, preserving a glimpse of their family life. Linda is believed to be the Linda T. Miller identified as the informant on Mary Lou's death certificate, although that connection has not yet been independently verified.",
-      "Mary Lou and Charles Miller divorced in June 1967 in Taylor County, Florida. Their divorce is documented in Florida records under certificate number 13840. Charles later died January 18, 2015, in Florida, at age 85.",
-      "Following her divorce, Mary Lou married Howard Mathis. Howard was the brother of Freddy Ray Mathis, who married Mary Lou's sister Evelyn Herrin. As a result, two Herrin sisters married two Mathis brothers, creating an additional family connection between the Herrin and Mathis families. The exact date and location of Mary Lou's marriage to Howard have not yet been established.",
-      "Mary Lou spent part of her life in Taylor County, Florida, where several members of the Herrin family had settled. Her death certificate identifies her occupation as homemaker and records Howard Mathis as her surviving husband.",
-      "Mary Lou died December 16, 1972, in Orlando, Orange County, Florida, at the age of 45. Her death certificate identifies Miss Linda T. Miller as the informant. She was buried December 19, 1972, at Woodlawn Cemetery in Perry, Taylor County, Florida, where several members of the Herrin family are also buried."
-    ]
+    "Mary Lou Herrin was born May 8, 1927, in Pearson, Atkinson County, Georgia, the daughter of William Levi Herrin (1892–1975) and Laura Etta Palmer (1898–1959). She grew up as part of the large Herrin family, whose roots extended through southern Georgia and northern Florida.",
+    "On August 3, 1947, at age 20, Mary Lou married Jordan Edward Bell in Brooks County, Georgia. Their marriage was performed by Frank H. McElroy, a minister. An unusual family connection occurred that same day when Mary Lou's sister Gladys Lucille Herrin married Lamar Lee Stephens, also in Brooks County, with the same minister officiating. The sisters' marriage records appear together on the same page of the county marriage register. Although it is not known whether they participated in a joint wedding ceremony, the two sisters shared the same wedding date and minister.",
+    "Mary Lou and Jordan divorced in 1949 in Suwannee County, Florida. Their divorce is documented in the Florida Divorce Index under certificate number 1172, which identifies her husband as Jorden Edward Bell.",
+    "On July 19, 1952, at age 25, Mary Lou married Charles Alton Miller Sr. (1929–2015) in Perry, Taylor County, Florida. She was recorded as Mary Lou Bell, reflecting her surname from her previous marriage to Jordan Edward Bell. The marriage was performed by County Judge Byron Butler and witnessed by D. L. Frith Jr. and Elam Sapp. The marriage license was issued and the completed certificate returned on the same day. Their marriage was recorded in Taylor County Marriage Book 14, page 505, under County Judge number 25385-W.",
+    "Mary Lou and Charles had two children, Robbie and Linda Miller. A family photograph shows Mary Lou seated with her children in front of a Christmas tree, preserving a glimpse of their family life. Linda is believed to be the Linda T. Miller identified as the informant on Mary Lou's death certificate, although that connection has not yet been independently verified.",
+    "Mary Lou and Charles Miller divorced in June 1967 in Taylor County, Florida. Their divorce is documented in Florida records under certificate number 13840. Charles later died January 18, 2015, in Florida, at age 85.",
+    "Following her divorce, Mary Lou married Howard Mathis. Howard was the brother of Freddy Ray Mathis, who married Mary Lou's sister Evelyn Herrin. As a result, two Herrin sisters married two Mathis brothers, creating an additional family connection between the Herrin and Mathis families. The exact date and location of Mary Lou's marriage to Howard have not yet been established.",
+    "Mary Lou spent part of her life in Taylor County, Florida, where several members of the Herrin family had settled. Her death certificate identifies her occupation as homemaker and records Howard Mathis as her surviving husband.",
+    "Mary Lou died December 16, 1972, in Orlando, Orange County, Florida, at the age of 45. Her death certificate identifies Miss Linda T. Miller as the informant. She was buried December 19, 1972, at Woodlawn Cemetery in Perry, Taylor County, Florida, where several members of the Herrin family are also buried."
+  ]
   },
   {
     "id": "nancy-herrin-1798",
@@ -1179,10 +1220,10 @@
       "herrin"
     ],
     "birth_date": null,
-    "birth_year": null,
+    "birth_year": 1930,
     "birth_place": null,
-    "death_date": null,
-    "death_year": null,
+    "death_date": "2012-01-31",
+    "death_year": 2012,
     "death_place": null,
     "father": null,
     "mother": null,
@@ -1190,7 +1231,8 @@
       "james-talmage-herrin-1919"
     ],
     "biography": [
-      "Myrtis Irene Hurst, also identified as Myrtis I. Jackson in her obituary, died on January 31, 2012, at age 81. She was a resident of Holiday, Florida. Her obituary noted that she was preceded in death by her son James T. Herrin and survived by four children: William, Diana, Patricia, and Janet, as well as numerous grandchildren and great-grandchildren. Funeral services were arranged through Sylvan Abbey Memorial Park & Funeral Home in Clearwater, Florida, for February 3, 2012. Source: Tampa Bay Times, February 2, 2012."
+    "Myrtis Irene Hurst was born about 1930, the daughter of Melvin Enoch Hurst (1895–1977) and Lula Mae Pearson (1906–1997). Her parents were married on October 23, 1922, according to their shared grave marker.",
+    "Myrtis Irene Hurst, also identified as Myrtis I. Jackson in her obituary, died on January 31, 2012, at age 81. She was a resident of Holiday, Florida. Her obituary noted that she was preceded in death by her son James T. Herrin and survived by four children: William, Diana, Patricia, and Janet, as well as numerous grandchildren and great-grandchildren. Funeral services were arranged through Sylvan Abbey Memorial Park & Funeral Home in Clearwater, Florida, for February 3, 2012. Source: Tampa Bay Times, February 2, 2012."
     ]
   },
   {
@@ -1411,13 +1453,16 @@
       "evelyn-herrin-1934"
     ],
     "biography": [
-      "Freddy Ray Mathis was born on January 16, 1938.",
-      "In January 1956, at approximately 18 years of age, Freddy was serving as a private in the United States Marine Corps. Marine Corps muster rolls identify him as a recruit assigned to the 2nd Recruit Training Battalion at Marine Corps Recruit Depot Parris Island, South Carolina.",
-      "A 1956 Perry, Florida, city directory lists Freddy, under the name Freddie R. Mathis, as a member of the United States Marine Corps residing at 801 East Quail Street.",
-      "Freddy lived on the same street as Dewey and Ollie Singletary, who resided at 601 East Quail Street. Ollie was the older sister of Freddy's wife, Evelyn Herrin.",
-      "According to a family recollection, Freddy played basketball with a Arthur Singletary Sr., the son of Dewey and Ollie Singletary. Whether they played together on a school basketball team or recreationally in their neighborhood has not yet been established.",
-      "Freddy married Evelyn Herrin (1934–2011), daughter of William Levi Herrin and Laura Etta Palmer. They had two sons, Connie Ray Mathis and Richard Mathis, known as Ricky.",
-      "Freddy died on December 19, 1967, at the age of 29. His obituary appeared in The Florida Times-Union on December 21, 1967. He was buried at Woodlawn Cemetery in Perry, Taylor County, Florida."
+    "Freddy Ray Mathis was born on January 16, 1938.",
+    "Freddy was the son of Mr. and Mrs. E. R. Mathis of Perry, Taylor County, Florida, as identified in his December 1967 obituary. His parents' full names have not yet been established.",
+    "Freddy's obituary identifies five surviving brothers: Howard Mathis of Tallahassee and James, Richard, Jerry, and Elmer Mathis of Perry. It also identifies five surviving sisters: Mrs. O. C. Crews of Perry, Mrs. Roamona Ellison of Brooksville, Mrs. Opal Kent of Perry, Mrs. Linda Cannon of Madison, and Shely Mathis of Perry.",
+    "In January 1956, at approximately 18 years of age, Freddy was serving as a private in the United States Marine Corps. Marine Corps muster rolls identify him as a recruit assigned to the 2nd Recruit Training Battalion at Marine Corps Recruit Depot Parris Island, South Carolina.",
+    "A 1956 Perry, Florida, city directory lists Freddy, under the name Freddie R. Mathis, as a member of the United States Marine Corps residing at 801 East Quail Street.",
+    "Freddy lived on the same street as Dewey and Ollie Singletary, who resided at 601 East Quail Street. Ollie was the older sister of Freddy's wife, Evelyn Herrin.",
+    "According to a family recollection, Freddy played basketball with Arthur Singletary Sr., the son of Dewey and Ollie Singletary. Whether they played together on a school basketball team or recreationally in their neighborhood has not yet been established.",
+    "Freddy married Evelyn Herrin (1934–2011), daughter of William Levi Herrin and Laura Etta Palmer. They had two sons, Connie Ray Mathis and Richard Mathis, known as Ricky. Freddy's obituary also identifies Debra George as his stepdaughter.",
+    "Freddy's brother Howard married Mary Lou Herrin, the sister of Evelyn Herrin. As a result, two Mathis brothers married two Herrin sisters, creating an additional family connection between the Mathis and Herrin families.",
+    "Freddy died on December 19, 1967, at the age of 29. His obituary appeared in The Florida Times-Union on December 21, 1967. Funeral services were scheduled for 10:30 a.m. that Thursday at the Church of God, with burial at Woodlawn Cemetery in Perry, Taylor County, Florida. Burns Funeral Home handled the funeral arrangements."
     ]
   },
   {
@@ -1561,23 +1606,33 @@
     "Lela's life was closely connected to the rural communities of Madison and Lafayette counties. From her childhood in the Mathis household to her marriage to George Singletary and the raising of their nine documented children, her story reflects the interconnected families of North Florida during the first half of the twentieth century. Her descendants continued those family connections across Florida and beyond."
   ]
 },
-  {
+{
     "id": "mary-jane-mathis-1873",
     "first_name": "Mary",
     "middle_name": "Jane",
     "last_name": "Matthews",
     "display_name": "Mary Jane Matthews Barker",
     "family_lines": [
-      "singletary"
+        "singletary"
     ],
+    "birth_date": "1873-05-23",
     "birth_year": 1873,
-    "death_year": 1846,
+    "birth_place": "Madison County, Florida, United States",
+    "death_date": "1933-11-19",
+    "death_year": 1933,
+    "death_place": "Norton Creek, Madison County, Florida, United States",
     "father": "malachi-m-matthews",
     "mother": "mary-williams",
+    "spouses": [],
     "biography": [
-      "Mary Jane Mathis was a daughter of Mack Mathis and Mary Williams. She appears in the 1880 United States Census in Madison County, Florida, at age seven, living with her parents and brothers Daniel and John. Her birth year is estimated from her age in that census."
+        "Mary Jane Matthews, also recorded under the surname Mathis, was born on May 23, 1873, in Madison County, Florida, the daughter of Malachi (Mack) Matthews and Mary Williams. Her birth date is derived from the inscription on her grave marker.",
+        "She appears in the 1880 United States Census in Madison County, Florida, at age seven, living with her parents and brothers Daniel and John. Her recorded age is consistent with the birth date inscribed on her grave marker.",
+        "Mary Jane married John M. Barker and worked as a housewife. She continued to reside in Madison County, Florida.",
+        "Mary Jane died on November 19, 1933, in the Norton Creek precinct of Madison County, Florida, at age 60. Her death certificate reports her age as approximately 58, suggesting a birth year around 1875. However, both her grave marker and the 1880 census support a birth year of 1873. The reported cause of death was heart dropsy, with no physician attending.",
+        "Her death certificate identifies her father as Mack Matthews but does not identify her mother. J. M. Matthews of Lee, Florida, supplied the personal information.",
+        "Mary Jane was buried on November 20, 1933, at Mount Olive Cemetery near Lee, Madison County, Florida. Her grave marker appears to record her birth date as May 23, 1873, and her death date as November 19, 1933. The death date agrees with her Florida death certificate."
     ]
-  },
+},
   {
     "id": "richard-mathis",
     "first_name": "Richard",
@@ -1603,25 +1658,105 @@
       "Ricky is the brother of Connie Ray Mathis."
     ]
   },
-  {
+
+{
     "id": "roy-eugene-mathis-1909",
     "first_name": "Roy",
     "middle_name": "Eugene",
     "last_name": "Mathis",
     "family_lines": [
-      "singletary"
+        "singletary"
     ],
+    "birth_date": "1909-12-03",
     "birth_year": 1909,
+    "birth_place": "Madison County, Florida, United States",
+    "death_date": "1974-02-23",
     "death_year": 1974,
+    "death_place": "Live Oak, Suwannee County, Florida, United States",
     "father": "daniel-m-mathis",
     "mother": "mary-frances-darling",
+    "spouses": [
+        "dolly-z-combass-1913"
+    ],
     "biography": [
-      "Roy Eugene Mathis was born on December 3, 1909, in Madison County, Florida, according to his World War II draft registration. His parents were Daniel Mathis and Mary Frances, whose maiden name has not yet been established.",
-      "Roy married Dolly, whose maiden surname appears as Cumbass on his 1940 draft registration and Combass on his death certificate. At the time of his draft registration on October 16, 1940, Roy was living in Mayo, Lafayette County, Florida, and working on a Works Progress Administration (WPA) project in Tallahassee.",
-      "Roy later worked as a farmer and continued to reside in the Mayo area. He died on February 23, 1974, at Suwannee County Hospital in Live Oak, Florida, at the age of 64.",
-      "Roy was buried at Airline Cemetery in Mayo, Lafayette County, Florida. His gravestone shares a family marker with Dolly Mathis. Two smaller markers nearby commemorate Maple Jane Mathis (1947) and Mary Jane Mathis (1948), although their relationship to Roy and Dolly has not yet been independently established."
+        "Roy Eugene Mathis was born on December 3, 1909, in Madison County, Florida, according to his World War II draft registration. His parents were Daniel M. Mathis and Mary Frances Darling.",
+        "Roy married Dolly Z. Combass, whose maiden surname appears as Cumbass on his 1940 draft registration and Combass on his death certificate. At the time of his draft registration on October 16, 1940, Roy was living in Mayo, Lafayette County, Florida, and working on a Works Progress Administration (WPA) project in Tallahassee.",
+        "According to family research, Roy and Dolly were the parents of Maple Jane Mathis (1947–1947) and Mary Jane Mathis (1948–1948). Both daughters died in infancy.",
+        "Roy later worked as a farmer and continued to reside in the Mayo area. He died on February 23, 1974, at Suwannee County Hospital in Live Oak, Florida, at the age of 64.",
+        "Roy was buried at Airline Cemetery in Mayo, Florida. He shares a family grave marker with his wife, Dolly. Two smaller markers nearby commemorate their daughters, Maple Jane Mathis and Mary Jane Mathis."
     ]
-  },
+},
+{
+    "id": "dolly-z-combass-1913",
+    "first_name": "Dolly",
+    "middle_name": "Z.",
+    "last_name": "Combass",
+    "family_lines": [
+        "singletary"
+    ],
+    "birth_date": null,
+    "birth_year": 1913,
+    "birth_place": null,
+    "death_date": null,
+    "death_year": 1990,
+    "death_place": null,
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "roy-eugene-mathis-1909"
+    ],
+    "biography": [
+        "Dolly Z. Combass was born in 1913. Her maiden surname appears as Cumbass on her husband's 1940 World War II draft registration and Combass on his 1974 death certificate.",
+        "Dolly married Roy Eugene Mathis, the son of Daniel M. Mathis and Mary Frances Darling. Their children included Maple Jane Mathis (1947–1947) and Mary Jane Mathis (1948–1948), according to family research.",
+        "Dolly died in 1990 and was buried alongside her husband at Airline Cemetery in Mayo, Florida."
+    ]
+},
+{
+    "id": "maple-jane-mathis-1947",
+    "first_name": "Maple",
+    "middle_name": "Jane",
+    "last_name": "Mathis",
+    "family_lines": [
+        "singletary"
+    ],
+    "birth_date": null,
+    "birth_year": 1947,
+    "birth_place": null,
+    "death_date": null,
+    "death_year": 1947,
+    "death_place": null,
+    "father": "roy-eugene-mathis-1909",
+    "mother": "dolly-z-combass-1913",
+    "spouses": [],
+    "biography": [
+        "Maple Jane Mathis was born in 1947, the daughter of Roy Eugene Mathis and Dolly Z. Combass, according to family research. She was a granddaughter of Daniel M. Mathis and Mary Frances Darling.",
+        "Maple died in infancy in 1947 and was buried at Airline Cemetery in Mayo, Florida. Her grave marker is located near those of her parents and her younger sister, Mary Jane Mathis, who died in infancy in 1948."
+    ]
+},
+{
+    "id": "mary-jane-mathis-1948",
+    "first_name": "Mary",
+    "middle_name": "Jane",
+    "last_name": "Mathis",
+    "family_lines": [
+        "singletary"
+    ],
+    "birth_date": null,
+    "birth_year": 1948,
+    "birth_place": null,
+    "death_date": null,
+    "death_year": 1948,
+    "death_place": null,
+    "father": "roy-eugene-mathis-1909",
+    "mother": "dolly-z-combass-1913",
+    "spouses": [],
+    "biography": [
+        "Mary Jane Mathis was born in 1948, the daughter of Roy Eugene Mathis and Dolly Z. Combass, according to family research. She was a granddaughter of Daniel M. Mathis and Mary Frances Darling.",
+        "Mary Jane died in infancy in 1948 and was buried at Airline Cemetery in Mayo, Florida. Her grave marker is located near those of her parents and her older sister, Maple Jane Mathis, who died in infancy in 1947."
+    ]
+},
+
+
 {
   "id": "rubin-ellis-mathis-1904",
   "first_name": "Rubin",
@@ -1998,7 +2133,15 @@
       "levi-herrin-1804"
     ],
     "biography": [
-      "Charity Sears ]was born on October 28, 1812, in Georgia. She was the daughter of David Sears (1791–1879) and Levicy Nobles (1792–1868)."
+    "Charity Sears was born on October 28, 1812, in Georgia. She was the daughter of David Sears (1791–1879) and Levicy Nobles (1792–1868), and the maternal granddaughter of Lewis Sanders Nobles and Esther Robinson.",
+    "According to Folks Huxford's Pioneers of Wiregrass Georgia, volume 1, pages 248–249, Charity was one of thirteen children born to David and Levicy Sears. Her family moved around 1825 to territory then within Ware County, Georgia, and later incorporated into Clinch, Coffee, and Atkinson counties.",
+    "Charity married Levi Herrin in January 1830, according to Huxford's biographical sketch of Levi Herrin in volume 1, pages 127–128. Huxford reports that Charity was sixteen years old at the time of her marriage, although her recorded birth date would make her seventeen.",
+    "Levi and Charity reportedly had thirteen children: William (1831), Hiram (1833), Martha (1835), Charlotte (1837), Richmond (1839), Mathew, also known as Mack (1842), David (1844), Jackson (1846), Olive (1847), Mildred (1850), Mary (1852), Charity (1853), and Henry (1860).",
+    "The family lived in Ware County and became residents of Coffee County when it was established in 1854. Their home was in territory now within the Axson District of Atkinson County. In 1866, Levi reportedly sold their farm and relocated the family to Clinch County.",
+    "Through their children William M. Herrin and Charlotte Herrin, Levi and Charity became the common ancestors of two family branches that reunited when William Levi Herrin married Laura Etta Palmer in April 1916.",
+    "Charity survived her husband, who reportedly died on September 29, 1890. She died on May 28, 1898, at the age of 85.",
+    "According to Huxford, Charity left a will naming her son Jackson Herrin as executor. The will was probated in the Clinch County Court of Ordinary. Both Charity and Levi were reportedly buried in Axson Cemetery.",
+    "Further research is needed to locate Charity's original marriage record, federal census records, last will and testament, probate proceedings, and burial documentation."
     ]
   },
   {
@@ -5133,10 +5276,264 @@
         "Edgar and Viola had a son, Edgar Robert Redd Jr., who later appeared in the 1950 United States Federal Census in the household of Viola and her third husband, Gordon William Sullivan.",
         "Edgar was buried on January 9, 1939. His death certificate appears to identify the burial location as Bethel, near Mayo, Florida. The precise cemetery and grave location remain unverified."
     ]
+},
+{
+    "id": "billy-franklin-odom",
+    "first_name": "Billy",
+    "middle_name": "Franklin",
+    "last_name": "Odom",
+    "family_lines": [
+        "herrin"
+    ],
+    "birth_date": null,
+    "birth_year": null,
+    "birth_place": null,
+    "death_date": null,
+    "death_year": null,
+    "death_place": null,
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "debra-renee-george-1956"
+    ],
+    "biography": [
+        "Billy Franklin Odom married Debra Renee George on January 31, 1981, in Taylor County, Florida, according to marriage information previously recorded from Florida Department of Health records, certificate number 014688.",
+        "His birth information, parents, subsequent marital history, and other biographical details remain subjects of further research."
+    ]
+},
+{
+    "id": "jordan-edward-bell",
+    "first_name": "Jordan",
+    "middle_name": "Edward",
+    "last_name": "Bell",
+    "alternate_names": [
+        "Jorden Edward Bell"
+    ],
+    "family_lines": [
+        "herrin"
+    ],
+    "birth_date": "1926-04-07",
+    "birth_year": 1926,
+    "birth_place": "Lafayette County, Florida, United States",
+    "death_date": null,
+    "death_year": null,
+    "death_place": null,
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "mary-lou-herrin-1927"
+    ],
+    "biography": [
+    "Jordan Edward Bell was born April 7, 1926, in Lafayette County, Florida, as documented by his original World War II Selective Service registration card.",
+    "Jordan registered for the draft on his eighteenth birthday, April 7, 1944, with Local Board No. 1 in Mayo, Lafayette County, Florida. At the time, he resided on Route 1 in Mayo. He identified Hattie Bell as both his employer and the person who would always know his address. Her relationship to Jordan has not yet been established.",
+    "His draft registration describes him as five feet four inches tall, weighing 153 pounds, with brown hair, blue eyes, and a ruddy complexion. The original registration card includes his signature and confirms the spelling of his first name as Jordan.",
+    "On August 3, 1947, Jordan married Mary Lou Herrin in Brooks County, Georgia. Their marriage was performed by Frank H. McElroy, the same minister who officiated at the marriage of Mary Lou's sister Gladys Lucille Herrin to Lamar Lee Stephens on that date.",
+    "Jordan and Mary Lou divorced in 1949 in Suwannee County, Florida. Their divorce is documented in the Florida Divorce Index under certificate number 1172, which records his name as Jorden Edward Bell.",
+    "Jordan's parents, military service history, subsequent marital history, later life, death information, and burial location remain subjects of further research."
+    ]
+},
+
+{
+    "id": "charles-alton-miller-sr",
+    "first_name": "Charles",
+    "middle_name": "Alton",
+    "last_name": "Miller",
+    "suffix": "Sr.",
+    "family_lines": [
+        "herrin"
+    ],
+    "profile_photo": "charles_alton_miller_sr.jpeg",
+    "birth_date": "1929-07-25",
+    "birth_year": 1929,
+    "birth_place": null,
+    "death_date": "2015-01-18",
+    "death_year": 2015,
+    "death_place": null,
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "mary-lou-herrin-1927"
+    ],
+    "biography": [
+        "Charles Alton Miller Sr. was born July 25, 1929. He was a military veteran. A surviving photograph shows him in military uniform standing outside a building identified as Service Club No. 1. His branch of service, rank, military installation, and dates of military service have not yet been conclusively established.",
+        "On July 19, 1952, at age 22, Charles married Mary Lou Herrin in Perry, Taylor County, Florida. Mary Lou was 25 years old and was recorded under the surname Bell from her previous marriage to Jordan Edward Bell. The marriage was performed by County Judge Byron Butler and witnessed by D. L. Frith Jr. and Elam Sapp. The marriage license was issued and the completed certificate returned on the same day. Their marriage was recorded in Taylor County Marriage Book 14, page 505, under County Judge number 25385-W.",
+        "Charles and Mary Lou had two children, Robert B. (Robbie) Miller and Linda Miller. Charles also had a son, Charles Miller Jr., who was identified as Mary Lou's stepson in her 1972 obituary.",
+        "Charles and Mary Lou divorced in June 1967 in Taylor County, Florida. Their divorce was recorded under certificate number 13840.",
+        "A July 1973 newspaper announcement of his daughter Linda's marriage to Jeffrey Phillip Smith identifies Charles A. Miller as a resident of Perry, Florida.",
+        "Charles died January 18, 2015, at the age of 85. He was buried at Carlton Cemetery in Perry, Taylor County, Florida."
+    ]
+},
+
+{
+    "id": "howard-mathis",
+    "first_name": "Howard",
+    "middle_name": "",
+    "last_name": "Mathis",
+    "family_lines": [
+        "herrin"
+    ],
+    "birth_date": null,
+    "birth_year": null,
+    "birth_place": null,
+    "death_date": null,
+    "death_year": null,
+    "death_place": null,
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "mary-lou-herrin-1927"
+    ],
+    "biography": [
+        "Howard Mathis was a brother of Freddy Ray Mathis (1938–1967). Freddy's December 1967 obituary identifies Howard as a surviving brother residing in Tallahassee, Florida. The obituary identifies Freddy's parents as Mr. and Mrs. E. R. Mathis of Perry, Taylor County, Florida.",
+        "Howard married Mary Lou Herrin (1927–1972), daughter of William Levi Herrin and Laura Etta Palmer. Mary Lou had previously been married to Jordan Edward Bell and Charles Alton Miller Sr. Her marriage to Charles ended in divorce in June 1967. The exact date and location of Howard and Mary Lou's marriage have not yet been established.",
+        "Howard's brother Freddy Ray Mathis married Evelyn Herrin, the younger sister of Mary Lou. As a result, two Mathis brothers married two Herrin sisters, creating an additional family connection between the Mathis and Herrin families.",
+        "Mary Lou died on December 16, 1972, in Orlando, Orange County, Florida. Her death certificate identifies Howard Mathis as her surviving husband.",
+        "Howard's birth information, full parental identities, later life, death information, and burial location remain subjects of further research."
+    ]
+},
+
+{
+    "id": "jeffrey-phillip-smith",
+    "first_name": "Jeffrey",
+    "middle_name": "Phillip",
+    "last_name": "Smith",
+    "family_lines": [
+        "herrin"
+    ],
+    "birth_date": null,
+    "birth_year": null,
+    "birth_place": null,
+    "death_date": null,
+    "death_year": null,
+    "death_place": null,
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "linda-miller-1953"
+    ],
+    "biography": [
+        "Jeffrey Phillip Smith was identified as the son of Mr. and Mrs. Phillip A. Smith in a marriage announcement published in The Miami Herald on July 30, 1973. His mother's full name has not yet been established.",
+        "Jeffrey married Linda Miller (1953–2020), daughter of Charles Alton Miller Sr. and Mary Lou Herrin, at Sierra-Norwood Baptist Church in 1973. The Florida marriage index records their marriage on July 29, 1973, in Miami-Dade County, Florida, under certificate number 043837, volume 3399.",
+        "A separate marriage index entry identifying the bride as Linda Louise Miller records the marriage date as August 5, 1973. The newspaper announcement published on July 30 supports the earlier date, although the discrepancy has not yet been conclusively resolved.",
+        "Jeffrey and Linda divorced on October 30, 1989, in Broward County, Florida.",
+        "Jeffrey's birth information, additional family background, subsequent marital history, and later life remain subjects of further research."
+    ]
+},
+
+{
+    "id": "mattie-mae-virginia-anderson-1882",
+    "first_name": "Mattie",
+    "middle_name": "Mae Virginia",
+    "last_name": "Anderson",
+    "alternate_names": [
+        "Mattie Mae Virginia Mathis",
+        "Mattie W. Mathis",
+        "Mattie Mae Virginia Webb"
+    ],
+    "family_lines": [
+        "singletary"
+    ],
+    "birth_date": "1882-03-25",
+    "birth_year": 1882,
+    "birth_place": null,
+    "death_date": "1969-12-23",
+    "death_year": 1969,
+    "death_place": "Madison, Madison County, Florida, United States",
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "john-mathis-1879"
+    ],
+    "biography": [
+        "Mattie Mae Virginia Anderson was born on March 25, 1882, according to her gravestone at Pleasant Grove Baptist Church Cemetery in Lafayette County, Florida. She was reportedly the daughter of James Anderson (1854–1917) and Mary E. Ladorah Dora Moye (1860–1919), according to FamilySearch family tree records. Her parents reportedly married around 1877 and had nine children.",
+        "Mattie married John Mathis (1879–1919), son of Malachi \"Mack\" Mathis Matthews and Mary Williams, on September 7, 1904, in Madison County, Florida, according to FamilySearch family tree records.",
+        "Mattie and John reportedly had five children: Willie James Mathis (1907–1970), Calvin M. Mathis (1909–1983), John Henry Mathis (1910–1994), Cecil Edward Mathis (1913–1946), and Leona Mathis (1917–2015). Four of these children were identified among Mattie's survivors in her 1969 obituary. Cecil reportedly preceded his mother in death.",
+        "John died on June 9, 1919, according to his Florida death certificate, leaving Mattie a widow. His death certificate appears to identify his wife as Mattie.",
+        "Following John's death, Mattie reportedly married Jeptha P. Webb (1877–1966) on August 19, 1919, in Lafayette County, Florida, according to FamilySearch family tree records.",
+        "FamilySearch identifies four children of Mattie and Jeptha: Jeptha P. Webb Jr. (1921–1922), Harley Cleveland Webb (1923–1930), Olie Wade Webb (1925–1985), and Evelyn Agnes Webb (1927–1970). Her obituary also identifies Jody Webb, Alvin Webb, Luther Webb, Roxie Brown, and Rose Wells among her surviving children, although their precise biological or stepfamily relationships have not yet been established.",
+        "Mattie reportedly became a widow for the second time in 1966 following Jeptha's death. According to her obituary, she was a lifelong resident of Madison County, Florida, and a member of Midway Baptist Church.",
+        "Mattie died on December 23, 1969, in Madison, Florida, at the age of 87. Her obituary was published in the Tallahassee Democrat on December 25, 1969, page 2, under the title 'Mrs. Mattie Webb.'",
+        "At the time of her death, her surviving sons were Willie Mathis and John Henry Mathis of Madison, Calvin Mathis of Monticello, Olie Webb and Jody Webb of St. Petersburg, Alvin Webb of Crestview, and Luther Webb of Toledo, Ohio. Her surviving daughters were Leona Bass and Evelyn McLeod of Madison, Roxie Brown of Largo, and Rose Wells of Diboll, Texas.",
+        "Her obituary also identified a surviving brother, D. A. Henderson of Madison, and a sister, Birtie Nobles of Jacksonville. Their precise relationships within the Anderson family require further research. Mattie was survived by 51 grandchildren.",
+        "Funeral arrangements were handled by T. J. Beggs Jr., and Sons Funeral Home. Mattie was buried at Pleasant Grove Baptist Church Cemetery in Lafayette County, Florida, where a shared gravestone commemorates her and her first husband, John Mathis. Her name appears on the marker as Mattie W. Mathis.",
+        "Mattie's birthplace, original marriage records, and additional family relationships remain subjects of further research. Her gravestone and obituary provide evidence of her vital dates and later life, while family relationships and marriage dates reported in FamilySearch require independent verification through historical records."
+    ]
+},
+
+{
+    "id": "esther-robinson",
+    "first_name": "Esther",
+    "middle_name": "Ann",
+    "last_name": "Robinson",
+    "alternate_names": [
+        "Easter Robinson",
+        "Esther Ann Nobles"
+    ],
+    "family_lines": [
+        "herrin"
+    ],
+    "birth_date": null,
+    "birth_year": 1760,
+    "birth_place": null,
+    "death_date": null,
+    "death_year": 1840,
+    "death_place": "Montgomery County, Georgia, United States",
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "lewis-sanders-nobles-1760"
+    ],
+    "biography": [
+        "Esther Ann Robinson, commonly called Easter, was reportedly born around 1760. FamilySearch family tree records identify her parents as Thomas Robinson Sr. (1735–1809) and Mary Hawes (1730–1818), although this parentage has not yet been independently verified.",
+        "According to Folks Huxford's Pioneers of Wiregrass Georgia, Esther married Lewis Sanders Nobles following the American Revolutionary War, and the couple subsequently moved to Georgia. FamilySearch reports a marriage around 1783 in Laurens County, Georgia. However, Laurens County was not established until 1807, and the original marriage date and location remain unverified.",
+        "Esther and Lewis had thirteen children according to Pioneers of Wiregrass Georgia: William, James, Matilda, Rebecca, Lewis S. Jr., Levicy, Leonard, Calvin, Easter, Jesse, Mary, Levi, and Watkins. The published history notes that their birth order is approximate.",
+        "Their daughter Matilda married Joshua Sharp; Rebecca married William Jones; Lewis Jr. married Margaret Patterson on August 2, 1812; Levicy married David Sears on April 19, 1810; and Leonard married a woman named Susan, whose maiden surname is unknown.",
+        "Their daughter Easter married John Tucker on October 29, 1816; Jesse married Nancy Fountain on April 24, 1823; Mary married James Parmer on June 25, 1823; and Levi married Lucinda Spires on May 11, 1828. The spouses of William, James, Calvin, and Watkins were not identified in the published history.",
+        "The published history identifies Watkins, born in 1808, as their youngest child and reports that he moved to Texas, participated in the Texas War of Independence, and received land for his military service.",
+        "Esther and Lewis lived for several years in Montgomery and Laurens counties, Georgia. According to land records cited in Pioneers of Wiregrass Georgia, they conveyed two tracts totaling 400 acres to Seaborn Jones on October 25, 1813, in Laurens County.",
+        "According to Pioneers of Wiregrass Georgia, Esther died around 1840 in Montgomery County, Georgia. Lewis spent his remaining years living among his children and died in 1856.",
+        "Esther's exact birth and death dates, birthplace, parentage, marriage location, and burial place remain subjects of further research. Her FamilySearch family tree identifier is G4Y1-XT8. Discrepancies between the published family history and FamilySearch require comparison with original historical records."
+    ]
+},
+
+{
+    "id": "nina-mae-phillips",
+    "first_name": "Nina",
+    "middle_name": "Mae",
+    "last_name": "Phillips",
+    "alternate_names": [
+        "Nina Mae Singletary"
+    ],
+    "family_lines": [
+        "singletary"
+    ],
+    "profile_photo": "nina_mae_phillips.jpg",
+    "birth_date": "1927-06-09",
+    "birth_year": 1927,
+    "birth_place": "Mayo, Lafayette County, Florida, United States",
+    "death_date": "2016-09-20",
+    "death_year": 2016,
+    "death_place": "Florida, United States",
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "loyd-mccoy-singletary-1924"
+    ],
+    "biography": [
+        "Nina Mae Phillips was born on June 9, 1927, in Mayo, Lafayette County, Florida. Her birth date is recorded on her grave marker, and her birthplace is identified in her obituary.",
+        "Nina married Loyd McCoy Singletary on February 10, 1946, in Echols County, Georgia, according to existing family research. Nina was eighteen years old at the time of their marriage, which took place less than three months after Loyd's discharge from the United States Navy following his World War II service.",
+        "Nina and Loyd had four children: Paul, Faye, Derenda, and Joe Singletary.",
+        "The family settled in Jacksonville, Duval County, Florida, where Loyd worked as a milkman for Sealtest, a dairy company.",
+        "The 1958 Jacksonville city directory lists Nina M. Singletary as a representative for Avon Home Products, residing at 3503 Penton Street. This address corresponds with the residence recorded on her husband's death certificate.",
+        "Nina was widowed on January 17, 1958, when Loyd died of lung cancer at Duval Medical Center in Jacksonville at the age of 33. Nina was thirty years old at the time of his death.",
+        "Loyd's obituary, published in The Florida Times-Union on January 19, 1958, identifies his surviving wife as Nina Mae Phillips Singletary and names their four children.",
+        "Nina lived with her children during her later years. She died on September 20, 2016, in Florida, at the age of 89.",
+        "Her obituary, published in The Florida Times-Union on September 22, 2016, identifies her surviving children as Paul (Brenda), Faye (Allan), Derenda (Jim), and Joe (Pam). She was also survived by ten grandchildren, six great-grandchildren, and her sister Gladys Hart. Her husband Loyd, six sisters, and one brother predeceased her.",
+        "Funeral services were scheduled for September 23, 2016, at Burns Funeral Home in Mayo, Florida. Nina was buried at Airline Baptist Church Cemetery, where her husband was also buried.",
+        "Her grave marker bears the inscription Nina Mae Singletary, Beloved Wife Mother and Grandmother, and records her birth date of June 9, 1927.",
+        "Further research is needed to identify Nina's parents and other siblings, locate her original marriage record, and establish additional details of her early life."
+    ]
 }
-
-
-
 
 
 
