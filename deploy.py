@@ -49,9 +49,9 @@ def main():
     else:
         run_script("sync_media.py")
 
-        run_script("build_site.py")
+    run_script("build_site.py")
 
-        print("Deployment preparation completed successfully.")
+    print("Deployment preparation completed successfully.")
 
 if __name__ == "__main__":
     main()

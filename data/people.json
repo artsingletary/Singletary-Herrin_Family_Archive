@@ -1984,12 +1984,12 @@
     "death_year": 1868,
     "burial_place": "Union Hill Cemetery, Axson, Atkinson County, Georgia",
     "father": "lewis-sanders-nobles-1760",
-    "mother": null,
+    "mother": "esther-robinson",
     "spouses": [
       "david-sears-1791"
     ],
     "biography": [
-      "Levicy Nobles was born in Georgia in 1792, the daughter of Lewis Sanders Nobles, who is identified as a Revolutionary War soldier in Pioneers of Wiregrass Georgia. The name of her mother has not yet been established in the records collected for this archive.",
+      "Levicy Nobles was born in Georgia in 1792, the daughter of Lewis Sanders Nobles (1760–1856) and Esther Ann “Easter” Robinson (ca. 1760–ca. 1840). Her father is identified as a Revolutionary War soldier in Folks Huxford's *Pioneers of Wiregrass Georgia*, which also identifies Levicy as one of the thirteen children of Lewis and Esther.",
       "On April 19, 1810, Levicy married David Sears (1791–1879) in Montgomery County, Georgia. Their marriage is documented in a historical marriage record and is also recorded in Pioneers of Wiregrass Georgia.",
       "Levicy and David raised thirteen children: Luraney, Charity, Hiram, Lavina, Harriet, Matilda, George W., Charlotte, Mary, Tobitha, Benjamin Franklin, Thaddeus, and David. Their children were born between approximately 1811 and 1830.",
       "Among their children was Charity Sears (1812–1898), who married Levi Herrin (1804–1890). Through Charity, Levicy became an ancestor of both branches of the Herrin family that eventually reunited through the marriage of William Levi Herrin and Laura Etta Palmer in April 1916.",
@@ -5175,7 +5175,8 @@
     "mother": "mary-bryant-1875",
     "spouses": [
         "dave-c-nichols-1898",
-        "edgar-robert-redd-1892"
+        "edgar-robert-redd-1892",
+        "gordon-william-sullivan-1905"
     ],
     "biography": [
     "Viola Singletary was born in Lafayette County, Florida, to John Vershal Singletary and Mary Bryant. Her death certificate records her birth date as January 1, 1906, although several census and marriage records suggest a birth year of approximately 1908. Her exact birth date remains a subject of further research.",
@@ -5194,6 +5195,49 @@
     "She was buried at Airline Cemetery, where she shares a grave marker with her third husband, Gordon William Sullivan. Funeral arrangements were handled by Joe P. Burns Funeral Home in Perry, Florida."
   ]
 },
+
+{
+    "id": "gordon-william-sullivan-1905",
+    "first_name": "Gordon",
+    "middle_name": "William",
+    "last_name": "Sullivan",
+    "family_lines": [
+        "singletary"
+    ],
+    "birth_date": "1905-04-18",
+    "birth_year": 1905,
+    "birth_place": "Lafayette County, Florida, United States",
+    "death_date": "1972-05-29",
+    "death_year": 1972,
+    "death_place": "Florida, United States",
+    "burial_place": "Airline Cemetery, Mayo, Lafayette County, Florida",
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "viola-singletary-1908"
+    ],
+    "military_service": [
+    {
+        "branch": "United States Army",
+        "conflict": "World War II",
+        "rank": "Technician Fifth Grade (TEC 5)",
+        "unit": null,
+        "enlistment_date": null,
+        "discharge_date": null
+    }
+    ],
+    "biography": [
+    "Gordon William Sullivan was born on April 18, 1905, in Lafayette County, Florida, the son of Clem Vasti Sullivan (1868–1944) and Ida M. Johnson (1872–1916). His Lafayette County birthplace is documented in his 1941 marriage license application.",
+    "Gordon was ten years old when his mother died on January 3, 1916, in Mayo, Lafayette County, Florida. His father died on November 8, 1944. Both parents were buried in Midway Baptist Church Cemetery in Lafayette County.",
+    "By November 1941, Gordon was residing in Mayo, Florida, and was employed in work associated with railroad cross ties. His marriage license application, dated November 15, 1941, records that he was 36 years old and had never previously been married.",
+    "On November 15, 1941, Gordon married Viola Singletary, then known as Viola Redd, in Live Oak, Suwannee County, Florida. The ceremony was performed by Reverend S. B. McGuire and is documented in Suwannee County Marriage Book 9, page 517. This was Gordon's first marriage, according to his marriage application, and Viola's third.",
+    "Gordon served in the United States Army during World War II, attaining the rank of Technician Fifth Grade (TEC 5). His military service and rank are recorded on his military grave marker. His service dates, military unit, technical specialty, and duty locations have not yet been established.",
+    "Gordon and Viola had two known children: Clem Vasti Sullivan (1942–2021) and Cherald L. \"Cheryl\" Sullivan (1945–1989). Their son Clem Vasti shared his paternal grandfather's name.",
+    "The 1950 United States Federal Census records Gordon and Viola living in Lafayette County, Florida, with their children Clem and Cheryl Sullivan and Gordon's stepsons Howard Nichols and Edgar Redd. Gordon was recorded as 45 years old and employed measuring pulpwood.",
+    "Gordon died on May 29, 1972, in Florida at the age of 67, leaving Viola widowed for the third time. He was buried at Airline Cemetery in Mayo, Lafayette County, Florida. His military grave marker records his birth and death dates, Army rank, and World War II service."
+  ]
+},
+
 {
     "id": "william-wallace-nichols-1932",
     "first_name": "William",
@@ -5234,7 +5278,7 @@
     "death_date": "1989-09-04",
     "death_year": 1989,
     "death_place": "Waycross, Ware County, Georgia, United States",
-    "father": null,
+    "father": "gordon-william-sullivan-1905",
     "mother": "viola-singletary-1908",
     "spouses": [],
     "biography": [

@@ -1757,9 +1757,10 @@
     "type": "grave",
     "caption": "Shared grave marker of Viola Singletary Sullivan and Gordon William Sullivan. Photograph taken by Art Singletary in spring 2026.",
     "people": [
-        "viola-singletary-1908"
+        "viola-singletary-1908",
+        "gordon-william-sullivan-1905"
     ],
-    "location": "Airline Cemetery, Madison County, Florida"
+    "location": "Airline Cemetery, Mayo, Lafayette County, Florida"
 },
 {
     "id": "cherald-sullivan-grave",
@@ -1819,6 +1820,19 @@
     "date": null,
     "location": "Airline Baptist Church Cemetery, Mayo, Lafayette County, Florida, United States",
     "photographer": null
+},
+
+{
+    "id": "gordon-william-sullivan-grave",
+    "file": "gordon_william_sullivan_grave.jpg",
+    "type": "grave",
+    "title": "Gordon William Sullivan – Military Grave Marker",
+    "caption": "Military grave marker of Gordon William Sullivan (April 18, 1905 – May 29, 1972), Airline Cemetery, Mayo, Lafayette County, Florida. The marker bears the inscriptions 'FLORIDA,' 'TEC 5 US ARMY,' and 'WORLD WAR II.'",
+    "people": [
+        "gordon-william-sullivan-1905"
+    ],
+    "date": null,
+    "location": "Airline Cemetery, Mayo, Lafayette County, Florida"
 }
 
 

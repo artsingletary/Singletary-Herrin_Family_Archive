@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gordon William Sullivan | Singletary-Herrin Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="../reunions.html">Reunions</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Gordon William Sullivan</h1>
+
+
+            <p><strong>1905–1972</strong></p>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        April 18, 1905
+
+
+
+                        — Lafayette County, Florida, United States
+
+                </p>
+
+
+
+
+                 <p>
+                    <strong>Died:</strong>
+                    May 29, 1972
+
+
+                        — Florida, United States
+
+                 </p>
+
+
+
+                <p>
+                    <strong>Buried:</strong>
+                    <a href="../cemeteries/airline-cemetery.html">
+                        Airline Cemetery
+                    </a>
+                    — Mayo,
+                    Lafayette County,
+                    Florida
+                </p>
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+
+
+
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="viola-singletary-1908.html">
+                              Viola Singletary
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+                <h3>Children</h3>
+
+                <ul>
+
+
+
+                        <li>
+                            <a href="cherald-sullivan-1945.html">
+                                Cherald L. Sullivan
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+
+
+
+                        <p>
+                            <strong>Branch:</strong>
+                            United States Army
+                        </p>
+
+
+
+                         <p>
+                            <strong>Conflict:</strong>
+                            World War II
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Rank:</strong>
+                            Technician Fifth Grade (TEC 5)
+                        </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>Gordon William Sullivan was born on April 18, 1905, in Lafayette County, Florida, the son of Clem Vasti Sullivan (1868–1944) and Ida M. Johnson (1872–1916). His Lafayette County birthplace is documented in his 1941 marriage license application.</p>
+
+                 <p>Gordon was ten years old when his mother died on January 3, 1916, in Mayo, Lafayette County, Florida. His father died on November 8, 1944. Both parents were buried in Midway Baptist Church Cemetery in Lafayette County.</p>
+
+                 <p>By November 1941, Gordon was residing in Mayo, Florida, and was employed in work associated with railroad cross ties. His marriage license application, dated November 15, 1941, records that he was 36 years old and had never previously been married.</p>
+
+                 <p>On November 15, 1941, Gordon married Viola Singletary, then known as Viola Redd, in Live Oak, Suwannee County, Florida. The ceremony was performed by Reverend S. B. McGuire and is documented in Suwannee County Marriage Book 9, page 517. This was Gordon's first marriage, according to his marriage application, and Viola's third.</p>
+
+                 <p>Gordon served in the United States Army during World War II, attaining the rank of Technician Fifth Grade (TEC 5). His military service and rank are recorded on his military grave marker. His service dates, military unit, technical specialty, and duty locations have not yet been established.</p>
+
+                 <p>Gordon and Viola had two known children: Clem Vasti Sullivan (1942–2021) and Cherald L. "Cheryl" Sullivan (1945–1989). Their son Clem Vasti shared his paternal grandfather's name.</p>
+
+                 <p>The 1950 United States Federal Census records Gordon and Viola living in Lafayette County, Florida, with their children Clem and Cheryl Sullivan and Gordon's stepsons Howard Nichols and Edgar Redd. Gordon was recorded as 45 years old and employed measuring pulpwood.</p>
+
+                 <p>Gordon died on May 29, 1972, in Florida at the age of 67, leaving Viola widowed for the third time. He was buried at Airline Cemetery in Mayo, Lafayette County, Florida. His military grave marker records his birth and death dates, Army rank, and World War II service.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                 <p>No additional photographs have been added.</p>
+
+
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Grave &amp; Burial</h2>
+
+            <div class="photo-gallery">
+
+
+
+                    <figure class="gallery-photo">
+
+                        <img
+                            src="https://d19qead08pko0m.cloudfront.net/photos/viola_singletary_gordon_william_sullivan_grave.jpg"
+                            alt="Shared grave marker of Viola Singletary Sullivan and Gordon William Sullivan. Photograph taken by Art Singletary in spring 2026."
+                        >
+
+
+
+                            <figcaption>
+                                Shared grave marker of Viola Singletary Sullivan and Gordon William Sullivan. Photograph taken by Art Singletary in spring 2026.
+
+
+                                    <br>
+                                    Airline Cemetery, Mayo, Lafayette County, Florida
+
+
+                            </figcaption>
+
+
+
+                    </figure>
+
+
+
+                    <figure class="gallery-photo">
+
+                        <img
+                            src="https://d19qead08pko0m.cloudfront.net/photos/gordon_william_sullivan_grave.jpg"
+                            alt="Military grave marker of Gordon William Sullivan (April 18, 1905 – May 29, 1972), Airline Cemetery, Mayo, Lafayette County, Florida. The marker bears the inscriptions 'FLORIDA,' 'TEC 5 US ARMY,' and 'WORLD WAR II.'"
+                        >
+
+
+
+                            <figcaption>
+                                Military grave marker of Gordon William Sullivan (April 18, 1905 – May 29, 1972), Airline Cemetery, Mayo, Lafayette County, Florida. The marker bears the inscriptions 'FLORIDA,' 'TEC 5 US ARMY,' and 'WORLD WAR II.'
+
+
+                                    <br>
+                                    Airline Cemetery, Mayo, Lafayette County, Florida
+
+
+                            </figcaption>
+
+
+
+                    </figure>
+
+
+
+            </div>
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+             <ol>
+
+
+
+                    <li>
+
+                        <strong>1941 Florida Marriage License Application — Gordon Sullivan and Viola Redd</strong>
+
+
+                            <br>
+                            Type: Marriage
+
+
+
+                            <p>
+                                 Marriage license application number 184, dated November 15, 1941, documents the application of Gordon Sullivan and Viola Redd in Suwannee County, Florida. Gordon was 36 years old, born in Lafayette County, Florida, and residing in Mayo. He reported that he had never previously been married. His occupation was recorded as cross ties, indicating employment associated with railroad tie production. Viola was 32 years old, born in Lafayette County, Florida, and also residing in Mayo. She reported having previously been married, with her former husband deceased. Her occupation was recorded as housework. Both applicants signed the sworn application. Viola's reported age suggests a birth year of approximately 1908–1909, providing additional evidence of the discrepancy with the 1906 birth year recorded on her death certificate.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Suwannee County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Marriage license application dated November 15, 1941, Identification of Gordon Sullivan as the prospective groom, Reported age of 36 for Gordon Sullivan, Lafayette County birthplace of Gordon Sullivan, No previous marriage for Gordon Sullivan, Reported occupation of cross ties for Gordon Sullivan, Identification of Viola Redd as the prospective bride, Reported age of 32 for Viola Redd, Estimated birth year of 1908–1909 for Viola, Lafayette County birthplace of Viola, Widowed status of Viola Redd, Reported occupation of housework for Viola, Residence of both applicants in Mayo, Florida
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1941_marriage_application_gordon_sullivan_viola_redd.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1941 Florida Marriage Record — Gordon Sullivan and Viola Redd</strong>
+
+
+                            <br>
+                            Type: Marriage
+
+
+
+                            <p>
+                                 The Suwannee County marriage record documents the marriage of Gordon Sullivan and Viola Redd on November 15, 1941, in Live Oak, Florida. The marriage license was issued under the authority of County Judge J. M. Hearn, and the ceremony was performed by Reverend S. B. McGuire. The marriage was recorded in Marriage Book 9, page 517. This record establishes Viola's third marriage and documents her transition from the married surname Redd to Sullivan, the surname she retained until her death in 1987.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Live Oak, Suwannee County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Marriage of Gordon Sullivan and Viola Redd, Marriage date of November 15, 1941, Marriage location of Live Oak, Suwannee County, Florida, Identification of Reverend S. B. McGuire as the officiating minister, Use of the surname Redd by Viola before her marriage to Gordon Sullivan, Marriage recorded in Suwannee County Marriage Book 9, page 517
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1941_marriage_gordon_sullivan_viola_redd.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1950 United States Federal Census — Gordon William Sullivan Family</strong>
+
+
+                            <br>
+                            Type: Census
+
+
+
+                            <p>
+                                 The 1950 United States Federal Census records the household of Gordon W. Sullivan in Lafayette County, Florida, enumeration district 34-3, sheet 21, lines 7–12. Gordon was 45 years old, and his wife Viola was 42. The household included their son C. V. Sullivan (Clem Vasti Sullivan), age 7, their daughter Cheryl Sullivan (Cherald L. Sullivan), age 4, and Gordon's stepsons Howard Nichols, age 15, and Edgar Redd, age 9. All household members were born in Florida. Gordon was employed measuring pulpwood, while Howard worked as a delivery boy for a grocery business. Viola's reported age suggests a birth year of approximately 1907–1908, consistent with several earlier historical records but conflicting with the 1906 birth year recorded on her death certificate. Cheryl's identity and parentage are corroborated by her grave marker.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Lafayette County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Family residence in Lafayette County, Florida, in 1950, Marriage relationship between Gordon and Viola Sullivan, Reported age of 45 for Gordon Sullivan, Florida birthplace of Gordon Sullivan, Employment of Gordon Sullivan measuring pulpwood, Reported age of 42 for Viola Sullivan, Estimated birth year of 1907–1908 for Viola Sullivan, Identification of C. V. Sullivan as a son, Reported age of 7 for C. V. Sullivan, Presence of a four-year-old Sullivan child, Identification of Howard Nichols as a stepson of Gordon Sullivan, Reported age of 15 for Howard Nichols, Employment of Howard Nichols as a grocery delivery boy, Identification of Edgar Redd as a stepson of Gordon Sullivan, Reported age of 9 for Edgar Redd, Florida birthplaces of all household members
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1950_census_gordon_william_sullivan_family.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+        </ol>
+
+
+    </section>
+
+
+
+
+    </main>
+
+    <footer>
+        Singletary-Herrin Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
