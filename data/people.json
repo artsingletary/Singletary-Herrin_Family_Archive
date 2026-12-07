@@ -321,7 +321,14 @@
     "spouses": [
       "george-riley-simpson"
     ],
-    "biography": []
+    "biography": [
+      "Martha Darling was born on September 9, 1882, the daughter of Everett Darling and Sarah Lusindy Wadsworth. Her sister, Mary Frances Darling, married Daniel M. Mathis.",
+      "Martha married George Riley Simpson. The couple was residing in Madison County, Florida, when the 1900 United States Census was enumerated.",
+      "By 1950, George and Martha were living in Lafayette County, Florida. The 1950 United States Census records Martha as 70 years old and born in Florida. Her reported age suggests a birth year of approximately 1879 or 1880, differing from her currently recorded birth date of September 9, 1882.",
+      "The same census sheets document the household of Martha's niece, Lela Mae Mathis Singletary, and several of Lela's adult children and their families.",
+      "Martha died on December 18, 1950. Her Florida death certificate identifies her as widowed, indicating that George had died before her death. The 1950 census suggests that his death occurred earlier that same year."
+    ],
+    "birth_place": "Florida, United States"
   },
   {
     "id": "george-riley-simpson",
@@ -329,26 +336,27 @@
     "middle_name": "Riley",
     "last_name": "Simpson",
     "family_lines": [
-        "singletary"
+      "singletary"
     ],
     "birth_date": null,
     "birth_year": 1876,
-    "birth_place": null,
+    "birth_place": "Georgia, United States",
     "death_date": null,
     "death_year": null,
     "death_place": null,
     "father": null,
     "mother": null,
     "spouses": [
-        "martha-darling-1882"
+      "martha-darling-1882"
     ],
     "biography": [
-        "George Riley Simpson was born in December 1876, according to the 1900 United States Census. His middle name remains subject to verification through additional historical records.",
-        "George married Martha Darling, the daughter of Everett Darling and Sarah Lusindy Wadsworth. The couple was residing in Madison County, Florida, when the census was enumerated on June 23, 1900. George was recorded as 23 years old.",
-        "Martha's Florida death certificate identifies her as widowed at the time of her death on December 18, 1950, suggesting that George died before that date.",
-        "George's exact birth date, birthplace, parents, marriage date, death date, and burial location remain subjects of further research."
+      "George Riley Simpson was born in December 1876, according to the 1900 United States Census. His middle name remains subject to verification through additional historical records.",
+      "George married Martha Darling, the daughter of Everett Darling and Sarah Lusindy Wadsworth. The couple was residing in Madison County, Florida, when the census was enumerated on June 23, 1900. George was recorded as 23 years old.",
+      "The 1950 United States Census records George and Martha residing in Lafayette County, Florida. George was reported as 75 years old and born in Georgia. His reported age suggests a birth year of approximately 1874 or 1875, differing from the December 1876 birth date recorded in the 1900 census.",
+      "Martha's Florida death certificate identifies her as widowed at the time of her death on December 18, 1950. Together with the 1950 census, this suggests that George died between April 1 and December 18, 1950.",
+      "George's exact birth date, parents, marriage date, death date, and burial location remain subjects of further research."
     ]
-},
+  },
   {
     "id": "mary-frances-darling",
     "first_name": "Mary",
@@ -795,6 +803,7 @@
     "biography": [
       "Ida Mae Herrin, affectionately known as Shorty, was born on January 2, 1922, in Homerville, Clinch County, Georgia. She was the daughter of William Levi Herrin and Lauretta (Laura Etta) Palmer Herrin. Her gravestone records her birth year as 1922, while a Social Security application and claims record gives January 2, 1923. This discrepancy has not yet been resolved.",
       "On April 17, 1942, Ida Mae married Hope Sullivan in Lafayette County, Florida. Their marriage is documented in a Florida marriage index. Eight children with the Sullivan surname, or a married variation of it, are listed on Ida Mae's later gravestone: Stella S. Osborn, Nell Sullivan, Connie Mack Sullivan, Billy Sullivan, Wayland Sullivan, Mike Sullivan, Jack Sullivan, and Drew Sullivan. Their individual parentage and birth dates have not yet been independently verified.",
+      "The 1950 United States Census records Ida Mae living with her husband Hope Wayland Sullivan and their children in the household of Hope's father, John Manning Sullivan, in Lafayette County, Florida. The census provides additional documentation of the family's residence and household relationships.",
       "On April 5, 1959, Ida Mae married Lawrence M. Secreast. A Florida marriage index records the marriage in Wakulla County in April 1959, and their shared gravestone supplies the exact date. Lawrence was born on February 18, 1912, and died on June 3, 1982.",
       "Ida Mae died on July 14, 2003, in Fanning Springs, Gilchrist County, Florida, at the age of 81. She was buried at Old Town Memorial Cemetery in Old Town, Dixie County, Florida, alongside her husband Lawrence M. Secreast. Their shared gravestone commemorates their marriage on April 5, 1959, and lists eight children."
     ]
@@ -1623,37 +1632,38 @@
     ]
   },
   {
-  "id": "lela-mae-mathis-1902",
-  "first_name": "Lela",
-  "middle_name": "Mae",
-  "last_name": "Mathis",
-  "family_lines": [
-    "singletary"
-  ],
-  "profile_photo": "lela_mae_mathis.jpg",
-  "birth_date": "1902-09-26",
-  "birth_year": 1902,
-  "birth_place": "Madison County, Florida",
-  "death_date": "1951-07-19",
-  "death_year": 1951,
-  "death_place": "Lafayette County, Florida",
-  "father": "daniel-m-mathis",
-  "mother": "mary-frances-darling",
-  "spouses": [
-    "george-william-singletary-1895"
-  ],
-  "biography": [
-    "Lela Mae Mathis Singletary was born on September 26, 1902, in Madison County, Florida, the daughter of Daniel M. Mathis and Mary Frances Darling. She grew up in a large family in rural North Florida. The 1910 United States Census records seven-year-old Lela living with her parents and siblings in the Norton Creek area of Madison County.",
-    "On March 6, 1917, Lela married George William Singletary in Lafayette County, Florida. Their marriage license was issued the previous day, March 5, and identifies her as Lela May Mathis. She was only fourteen years old at the time of her marriage, while George was twenty-one. George was working as a farmer in the Mayo area, and the couple began their married life during the years surrounding America's entry into World War I.",
-    "In June 1917, George registered for the military draft and reported that he was supporting his wife and one sister. He subsequently served in the United States Army from September 1917 until January 1918. During the early years of their marriage, Lela and George also provided a home for members of George's family. According to family history, George helped care for his younger sisters following the deaths of their parents, John Vershal Singletary and Mary Bryant Singletary. The exact dates of their deaths remain uncertain.",
-    "Lela and George's first documented child, Dewey Singletary, was born on August 23, 1919. An unusual detail appears in the 1920 United States Census, where Lela was recorded in two different households in Lafayette County. One enumeration lists seventeen-year-old Lela in the household of her parents, Daniel and Mary Mathis, alongside her siblings. Another, recorded on January 28, places her in the household of her husband George, together with their infant son Dewey and George's younger sisters Alice and Viola. The reason for this duplicate enumeration is unknown, but the records provide a valuable glimpse into Lela's continuing connections with both her birth family and her husband's family.",
-    "Over the following two decades, Lela and George raised a large family in Lafayette County. Their nine documented children were Dewey, Louie, Loyd McCoy, Irene Carol, William (Bill), Donald, John Vershal, Marlene, and Margaret Singletary. The 1930 census records Lela and George living in Election Precinct No. 3 with five children: Dewey, Louie, Loyd, Irene, and a young son recorded as George W., believed to be their son William. Lela's brother Glover Mathis was living nearby, illustrating the continued presence of her extended family in the area.",
-    "The family continued to grow during the 1930s. Donald had been born in October 1930, followed by John Vershal in 1933, Marlene in 1938, and Margaret in 1940. By the time Margaret was born, Lela was thirty-seven years old and had been married to George for more than twenty-three years. Although the surviving records provide limited information about her daily activities, they document her life within a large family spanning several generations of the Mathis, Darling, and Singletary families of North Florida.",
-    "Lela died on July 19, 1951, at her home near Mayo, Lafayette County, Florida. Her Florida death certificate identifies her parents as Daniel Mathis and Mary Darling and records acute gastritis as the cause of death. Her obituary, published in The Florida Times-Union on July 21, 1951, described her as a longtime Lafayette County resident and a member of Midway Baptist Church. Her funeral was held at Airline Baptist Church on July 20, 1951, and she was buried at Airline Cemetery. The obituary named her husband, G. W. Singletary, eight surviving children, four brothers—Glover, Roy, Rube, and Frank Mathis—and her sister Jessie Sapp. One son was named as Lonnie Singletary, possibly a newspaper error for Louie Singletary, although this identification has not been independently confirmed. The obituary reported her age as forty-six, consistent with her death certificate but differing from the age indicated by her recorded September 26, 1902, birth date.",
-    "An important discrepancy exists in the historical evidence concerning Lela's birth year. Her death certificate records September 26, 1905, but also gives her age as forty-six, two details that are inconsistent with one another. The 1910 census, which records her as seven years old, supports a birth year around 1902 or 1903. The family archive currently uses September 26, 1902, while preserving the conflicting information from her death certificate for future research.",
-    "Lela's life was closely connected to the rural communities of Madison and Lafayette counties. From her childhood in the Mathis household to her marriage to George Singletary and the raising of their nine documented children, her story reflects the interconnected families of North Florida during the first half of the twentieth century. Her descendants continued those family connections across Florida and beyond."
-  ]
-},
+    "id": "lela-mae-mathis-1902",
+    "first_name": "Lela",
+    "middle_name": "Mae",
+    "last_name": "Mathis",
+    "family_lines": [
+      "singletary"
+    ],
+    "profile_photo": "lela_mae_mathis.jpg",
+    "birth_date": "1902-09-26",
+    "birth_year": 1902,
+    "birth_place": "Madison County, Florida",
+    "death_date": "1951-07-19",
+    "death_year": 1951,
+    "death_place": "Lafayette County, Florida",
+    "father": "daniel-m-mathis",
+    "mother": "mary-frances-darling",
+    "spouses": [
+      "george-william-singletary-1895"
+    ],
+    "biography": [
+      "Lela Mae Mathis Singletary was born on September 26, 1902, in Madison County, Florida, the daughter of Daniel M. Mathis and Mary Frances Darling. She grew up in a large family in rural North Florida. The 1910 United States Census records seven-year-old Lela living with her parents and siblings in the Norton Creek area of Madison County.",
+      "On March 6, 1917, Lela married George William Singletary in Lafayette County, Florida. Their marriage license was issued the previous day, March 5, and identifies her as Lela May Mathis. She was only fourteen years old at the time of her marriage, while George was twenty-one. George was working as a farmer in the Mayo area, and the couple began their married life during the years surrounding America's entry into World War I.",
+      "In June 1917, George registered for the military draft and reported that he was supporting his wife and one sister. He subsequently served in the United States Army from September 1917 until January 1918. During the early years of their marriage, Lela and George also provided a home for members of George's family. According to family history, George helped care for his younger sisters following the deaths of their parents, John Vershal Singletary and Mary Bryant Singletary. The exact dates of their deaths remain uncertain.",
+      "Lela and George's first documented child, Dewey Singletary, was born on August 23, 1919. An unusual detail appears in the 1920 United States Census, where Lela was recorded in two different households in Lafayette County. One enumeration lists seventeen-year-old Lela in the household of her parents, Daniel and Mary Mathis, alongside her siblings. Another, recorded on January 28, places her in the household of her husband George, together with their infant son Dewey and George's younger sisters Alice and Viola. The reason for this duplicate enumeration is unknown, but the records provide a valuable glimpse into Lela's continuing connections with both her birth family and her husband's family.",
+      "Over the following two decades, Lela and George raised a large family in Lafayette County. Their nine documented children were Dewey, Louie, Loyd McCoy, Irene Carol, William (Bill), Donald, John Vershal, Marlene, and Margaret Singletary. The 1930 census records Lela and George living in Election Precinct No. 3 with five children: Dewey, Louie, Loyd, Irene, and a young son recorded as George W., believed to be their son William. Lela's brother Glover Mathis was living nearby, illustrating the continued presence of her extended family in the area.",
+      "The family continued to grow during the 1930s. Donald had been born in October 1930, followed by John Vershal in 1933, Marlene in 1938, and Margaret in 1940. By the time Margaret was born, Lela was thirty-seven years old and had been married to George for more than twenty-three years. Although the surviving records provide limited information about her daily activities, they document her life within a large family spanning several generations of the Mathis, Darling, and Singletary families of North Florida.",
+      "The 1950 United States Census records Lela, age 47, living with George and their children John Vershal, Marlene, and Margaret in Lafayette County. Her reported age supports her recorded September 26, 1902, birth date. The same census sheets document the households of her sons Loyd, William (Bill), and Dewey, as well as her maternal aunt Martha Darling and Martha's husband George Riley Simpson. This census was taken approximately one year before Lela's death.",
+      "Lela died on July 19, 1951, at her home near Mayo, Lafayette County, Florida. Her Florida death certificate identifies her parents as Daniel Mathis and Mary Darling and records acute gastritis as the cause of death. Her obituary, published in The Florida Times-Union on July 21, 1951, described her as a longtime Lafayette County resident and a member of Midway Baptist Church. Her funeral was held at Airline Baptist Church on July 20, 1951, and she was buried at Airline Cemetery. The obituary named her husband, G. W. Singletary, eight surviving children, four brothers—Glover, Roy, Rube, and Frank Mathis—and her sister Jessie Sapp. One son was named as Lonnie Singletary, possibly a newspaper error for Louie Singletary, although this identification has not been independently confirmed. The obituary reported her age as forty-six, consistent with her death certificate but differing from the age indicated by her recorded September 26, 1902, birth date.",
+      "An important discrepancy exists in the historical evidence concerning Lela's birth year. Her death certificate records September 26, 1905, but also gives her age as forty-six, two details that are inconsistent with one another. The 1910 census, which records her as seven years old, supports a birth year around 1902 or 1903. The family archive currently uses September 26, 1902, while preserving the conflicting information from her death certificate for future research.",
+      "Lela's life was closely connected to the rural communities of Madison and Lafayette counties. From her childhood in the Mathis household to her marriage to George Singletary and the raising of their nine documented children, her story reflects the interconnected families of North Florida during the first half of the twentieth century. Her descendants continued those family connections across Florida and beyond."
+    ]
+  },
 {
     "id": "mary-jane-mathis-1873",
     "first_name": "Mary",
@@ -2524,51 +2534,52 @@
     "biography": []
   },
   {
-  "id": "george-william-singletary-1895",
-  "first_name": "George",
-  "middle_name": "William",
-  "last_name": "Singletary",
-  "family_lines": [
-    "singletary"
-  ],
-  "profile_photo": "george_william_singletary_restored.png",
-  "birth_date": "1895-11-15",
-  "birth_year": 1895,
-  "birth_place": "Old Town, Dixie County, Florida",
-  "death_date": "1964-10-07",
-  "death_year": 1964,
-  "death_place": "Lake City, Columbia County, Florida",
-  "father": "john-vershal-singletary-1851",
-  "mother": "mary-bryant-1875",
-  "spouses": [
-    "lela-mae-mathis-1902"
-  ],
-  "military_service": [
-    {
-      "branch": "United States Army",
-      "conflict": "World War I",
-      "unit": "124th Infantry",
-      "company": "Company B",
-      "rank_in": "Private",
-      "enlistment_date": "1917-09-19",
-      "discharge_date": "1918-01-18"
-    }
-  ],
-  "biography": [
-    "George William Singletary was born on November 15, 1895, in Old Town, Florida, the son of John Vershal Singletary and Mary Bryant. He grew up in rural North Florida, where his family was recorded in the 1900 and 1910 United States censuses in Lafayette County.",
-    "George's early adult years were marked by significant family responsibilities. The exact dates of his parents' deaths remain unknown, as no definitive death records or death certificates have been located. His father is believed to have died around 1911, based on the date appearing on his original gravestone. His mother is also believed to have died before 1917, although the year has not been established.",
-    "According to family history, George helped care for his younger sisters following the deaths of their parents. His World War I draft registration, completed on June 5, 1917, records that he was supporting his wife and one sister. By January 1920, the United States Census identifies two younger sisters, Alice and Viola Singletary, living in George's household with his wife, Lela Mae, and their infant son Dewey. Although the precise circumstances surrounding his parents' deaths remain uncertain, these contemporary records document George's responsibility for his younger siblings.",
-    "On March 6, 1917, George married Lela Mae Mathis in Lafayette County, Florida. Their marriage license had been issued the previous day and identifies the bride as Lela May Mathis. Lela was the daughter of Daniel M. Mathis and Mary Frances Darling.",
-    "At the time of his June 1917 draft registration, George was living in Mayo, Florida, and working as a farmer for J. A. Croft. Later that year, on September 19, he entered military service during World War I. According to his U.S. Veterans Bureau Master Index record, he served as a private in Company B, 124th Infantry, until his discharge on January 18, 1918. The circumstances of his discharge have not yet been established.",
-    "George and Lela raised a large family in Lafayette County. Their nine documented children were Dewey, Louie, Loyd McCoy, Irene Carol, William (Bill), Donald, John Vershal, Marlene, and Margaret Singletary. Their first documented child, Dewey, was born on August 23, 1919. The 1920 census records the young couple living with Dewey and George's sisters Alice and Viola in the Mayo area.",
-    "By the 1930 census, George and Lela were living in Election Precinct No. 3 of Lafayette County with five children: Dewey, Louie, Loyd, Irene, and a son recorded as George W., believed to be their son William (Bill). Their family continued to grow during the following decade, with their youngest documented children, Marlene and Margaret, born in 1938 and 1940.",
-    "Farming was an important part of George's working life. His 1917 draft registration identifies him as a farmer, and farming was also recorded as his occupation on his 1964 death certificate. Family recollections indicate that he worked as a taxi driver during his later years, although the dates and circumstances of that employment have not yet been documented.",
-    "George's wife, Lela Mae, died on July 19, 1951, in Lafayette County, at the age of 48. She was buried at Airline Cemetery. Following her death, George continued to live in the Mayo area. His later personal life remains somewhat uncertain. His October 1964 obituary identifies a surviving widow named Nettie, suggesting that he may have remarried after Lela's death. However, his death certificate records his marital status as widowed. Family recollections confirm that Nettie was known to George's relatives, although her relationship to him was not universally understood. No marriage record establishing the nature or date of their relationship has yet been located.",
-    "George died on October 7, 1964, at the Veterans Administration Hospital in Lake City, Columbia County, Florida, following an 18-day hospitalization. He was 68 years old. His death certificate identifies heart block as the immediate cause of death, with arteriosclerosis as an underlying condition. Bronchopneumonia and renal lithiasis were also recorded as significant conditions.",
-    "His obituary, published in the Tallahassee Democrat on October 9, 1964, named seven surviving children: Dewey, Louie, Irene, William (Bill), John, Marlene, and Margaret. His son Loyd McCoy had died in 1958. The obituary also named his sister Viola Sullivan among his survivors.",
-    "George was buried at Airline Cemetery in Lafayette County, Florida, on October 8, 1964, alongside the family whose history had been closely connected to the Mayo area for generations."
-  ]
-},
+    "id": "george-william-singletary-1895",
+    "first_name": "George",
+    "middle_name": "William",
+    "last_name": "Singletary",
+    "family_lines": [
+      "singletary"
+    ],
+    "profile_photo": "george_william_singletary_restored.png",
+    "birth_date": "1895-11-15",
+    "birth_year": 1895,
+    "birth_place": "Old Town, Dixie County, Florida",
+    "death_date": "1964-10-07",
+    "death_year": 1964,
+    "death_place": "Lake City, Columbia County, Florida",
+    "father": "john-vershal-singletary-1851",
+    "mother": "mary-bryant-1875",
+    "spouses": [
+      "lela-mae-mathis-1902"
+    ],
+    "military_service": [
+      {
+        "branch": "United States Army",
+        "conflict": "World War I",
+        "unit": "124th Infantry",
+        "company": "Company B",
+        "rank_in": "Private",
+        "enlistment_date": "1917-09-19",
+        "discharge_date": "1918-01-18"
+      }
+    ],
+    "biography": [
+      "George William Singletary was born on November 15, 1895, in Old Town, Florida, the son of John Vershal Singletary and Mary Bryant. He grew up in rural North Florida, where his family was recorded in the 1900 and 1910 United States censuses in Lafayette County.",
+      "George's early adult years were marked by significant family responsibilities. The exact dates of his parents' deaths remain unknown, as no definitive death records or death certificates have been located. His father is believed to have died around 1911, based on the date appearing on his original gravestone. His mother is also believed to have died before 1917, although the year has not been established.",
+      "According to family history, George helped care for his younger sisters following the deaths of their parents. His World War I draft registration, completed on June 5, 1917, records that he was supporting his wife and one sister. By January 1920, the United States Census identifies two younger sisters, Alice and Viola Singletary, living in George's household with his wife, Lela Mae, and their infant son Dewey. Although the precise circumstances surrounding his parents' deaths remain uncertain, these contemporary records document George's responsibility for his younger siblings.",
+      "On March 6, 1917, George married Lela Mae Mathis in Lafayette County, Florida. Their marriage license had been issued the previous day and identifies the bride as Lela May Mathis. Lela was the daughter of Daniel M. Mathis and Mary Frances Darling.",
+      "At the time of his June 1917 draft registration, George was living in Mayo, Florida, and working as a farmer for J. A. Croft. Later that year, on September 19, he entered military service during World War I. According to his U.S. Veterans Bureau Master Index record, he served as a private in Company B, 124th Infantry, until his discharge on January 18, 1918. The circumstances of his discharge have not yet been established.",
+      "George and Lela raised a large family in Lafayette County. Their nine documented children were Dewey, Louie, Loyd McCoy, Irene Carol, William (Bill), Donald, John Vershal, Marlene, and Margaret Singletary. Their first documented child, Dewey, was born on August 23, 1919. The 1920 census records the young couple living with Dewey and George's sisters Alice and Viola in the Mayo area.",
+      "By the 1930 census, George and Lela were living in Election Precinct No. 3 of Lafayette County with five children: Dewey, Louie, Loyd, Irene, and a son recorded as George W., believed to be their son William (Bill). Their family continued to grow during the following decade, with their youngest documented children, Marlene and Margaret, born in 1938 and 1940.",
+      "Farming was an important part of George's working life. His 1917 draft registration identifies him as a farmer, and farming was also recorded as his occupation on his 1964 death certificate. Family recollections indicate that he worked as a taxi driver during his later years, although the dates and circumstances of that employment have not yet been documented.",
+      "The 1950 United States Census records George and Lela living in Lafayette County with their children John Vershal, Marlene, and Margaret. The households of their adult sons Loyd, William (Bill), and Dewey appear on the same two consecutive census sheets, documenting the continued geographic concentration of the family in Lafayette County.",
+      "George's wife, Lela Mae, died on July 19, 1951, in Lafayette County, at the age of 48. She was buried at Airline Cemetery. Following her death, George continued to live in the Mayo area. His later personal life remains somewhat uncertain. His October 1964 obituary identifies a surviving widow named Nettie, suggesting that he may have remarried after Lela's death. However, his death certificate records his marital status as widowed. Family recollections confirm that Nettie was known to George's relatives, although her relationship to him was not universally understood. No marriage record establishing the nature or date of their relationship has yet been located.",
+      "George died on October 7, 1964, at the Veterans Administration Hospital in Lake City, Columbia County, Florida, following an 18-day hospitalization. He was 68 years old. His death certificate identifies heart block as the immediate cause of death, with arteriosclerosis as an underlying condition. Bronchopneumonia and renal lithiasis were also recorded as significant conditions.",
+      "His obituary, published in the Tallahassee Democrat on October 9, 1964, named seven surviving children: Dewey, Louie, Irene, William (Bill), John, Marlene, and Margaret. His son Loyd McCoy had died in 1958. The obituary also named his sister Viola Sullivan among his survivors.",
+      "George was buried at Airline Cemetery in Lafayette County, Florida, on October 8, 1964, alongside the family whose history had been closely connected to the Mayo area for generations."
+    ]
+  },
   {
     "id": "jacob-singletary-1801",
     "first_name": "Jacob",
@@ -2766,8 +2777,8 @@
         "discharge_date": "1945-11-26",
         "unit": "USS Darby (DE-218)",
         "notes": "Loyd McCoy Singletary served in the United States Naval Reserve during World War II. A Navy muster roll records his enlistment on May 18, 1943, at Jacksonville, Florida, while a separate military index lists May 25, 1943. He was received aboard USS Darby (DE-218) on November 15, 1943, following assignment at the Naval Training Station in Norfolk, Virginia. His rating at that time was Seaman Second Class. Another military record identifies him with USS Darby on October 1, 1945. His military gravestone identifies his rating as Seaman First Class (S1), United States Naval Reserve. He was discharged on November 26, 1945."
-  }
-],
+      }
+    ],
     "biography": [
       "Loyd McCoy Singletary was born on May 19, 1924, in Mayo, Lafayette County, Florida. He was the son of George William Singletary and Lela Mae Mathis. Loyd grew up in the Mayo area as part of a large Singletary family that included his brothers Louie, Vershal, Dewey, and Bill, along with three sisters.",
       "On June 30, 1942, shortly after his eighteenth birthday, Loyd registered for the military draft in Lafayette County, Florida. At the time, he was living in Mayo and listed his father, George Singletary, as his employer. His registration card described him as approximately five feet nine inches tall, weighing 115 pounds, with blue eyes and brown hair.",
@@ -2775,7 +2786,7 @@
       "On November 15, 1943, Loyd was received aboard USS Darby (DE-218), a destroyer escort, after assignment at the Naval Training Station in Norfolk, Virginia. At that time, his rating was Seaman Second Class. Another military record identifies him with USS Darby on October 1, 1945, documenting his association with the vessel at two points during the war.",
       "Loyd served in the United States Naval Reserve and attained the rating of Seaman First Class, as recorded on his military gravestone. He was discharged from the Navy on November 26, 1945.",
       "On February 10, 1946, Loyd married Nina Mae Phillips in Echols County, Georgia. Their marriage took place less than three months after his discharge from the Navy. The couple had four children: Fay, Derenda, Paul, and Joe.",
-      "Following World War II, Loyd settled with his family in Jacksonville, Florida. By 1958, he was employed as a milkman for Sealtest, a dairy company. His death certificate records his residence in Jacksonville at the time of his death.",
+      "The 1950 United States Census records Loyd and Nina living in Lafayette County, Florida, with their young children. Their household was enumerated on the same census sheet as that of Loyd's brother William (Bill) Singletary. By 1958, Loyd and his family were living in Jacksonville, where he worked as a milkman for Sealtest, a dairy company.",
       "Loyd died on January 17, 1958, at Duval Medical Center in Jacksonville, Florida. His death certificate identifies the cause as carcinoma of the lung with metastases. He was only 33 years old.",
       "His funeral was held on January 19, 1958, at Airline Baptist Church near Mayo, Florida, with arrangements handled by Joe P. Burns Funeral Home. He was buried in the adjoining Airline Baptist Church Cemetery in Lafayette County, Florida.",
       "Loyd's military gravestone commemorates his service during World War II with the inscription S1 USNR, identifying him as a Seaman First Class in the United States Naval Reserve. His obituary appeared in The Florida Times-Union on January 19, 1958."
@@ -3002,6 +3013,7 @@
       "On February 15, 1942, Hope registered for the World War II draft in Mayo, Florida. He was 21 years old and lived on Route 2 in Mayo. His registration card identified John M. Sullivan as both his employer and the person who would always know his address. The card described Hope as five feet eight inches tall, weighing 118 pounds, with blue eyes, brown hair, and a ruddy complexion. His registration does not, by itself, establish military service.",
       "On April 17, 1942, Hope married Ida Mae Herrin in Lafayette County, Florida. Their marriage license was issued that day in Mayo, and the certificate records that they were married at a private home. The marriage was recorded on April 18, 1942.",
       "Hope and Ida Mae had a family that included several children with the Sullivan surname. Hope's obituary identifies seven surviving children: Nell Slaughter, Connie Mack Sullivan, Billy John Sullivan, Wayland Sullivan, Paul (Mike) Sullivan, Drew Sullivan, and Jack Sullivan. Ida Mae's later gravestone also names Stella S. Osborn, whose relationship to Hope has not yet been independently established.",
+      "The 1950 United States Census records Hope, age 29, living in the household of his father, John Manning Sullivan, in Lafayette County, Florida. Hope's wife Ida Mae and their children were also enumerated in the household, providing contemporary documentation of the Sullivan family's living arrangements.",
       "Hope later lived in Perry, Taylor County, Florida, where he worked as a lineman for an electrical company. According to his obituary, he had lived in Perry for approximately five years before his death.",
       "Hope died on May 27, 1982, in Taylor County, Florida, at the age of 61. At the time of his death, he was living in Perry and working as a lineman for an electrical company. His funeral was held at Airline Baptist Church in Mayo, Florida, with burial in the church cemetery. His gravestones commemorate his life, identify his parents as John M. and Arzada Boyd Sullivan, and include the inscription 'Daddy' and 'Gone But Not Forgotten.'"
     ]
@@ -4477,33 +4489,36 @@
 
 
 {
-  "id": "william-singletary-1927",
-  "first_name": "William",
-  "middle_name": "",
-  "last_name": "Singletary",
-  "display_name": "William \"Bill\" Singletary",
-  "family_lines": ["singletary"],
-  "profile_photo": "bill_and_iris_singletary_young.jpg",
-  "birth_date": "1927-06-20",
-  "birth_year": 1927,
-  "birth_place": "Lafayette County, Florida, United States",
-  "death_date": "1976-11-25",
-  "death_year": 1976,
-  "death_place": "Gainesville, Alachua County, Florida, United States",
-  "father": "george-william-singletary-1895",
-  "mother": "lela-mae-mathis-1902",
-  "spouses": [],
-  "biography": [
-    "William \"Bill\" Singletary was born on June 20, 1927, in Lafayette County, Florida, the son of George William Singletary and Lela Mae Mathis Singletary. He grew up in the Mayo area with his brothers and sisters.",
-    "The 1930 United States Census records Bill as George W. Singletary, age two, living with his parents, George W. and Lela M. Singletary, and his siblings Dewey, Louie, Loyd, and Irene. Because father and son were both recorded as George W. Singletary, Bill may have been named after his father. Later records identify him as William or Bill Singletary.",
-    "On April 19, 1945, Bill and Iris Ross applied for a marriage license in Lafayette County, Florida. Bill was 17 years old and working as a laborer, while Iris was 21 and living in Live Oak, Suwannee County. Because Bill was underage, his father, George William Singletary, provided written consent to the marriage. The application named Guy N. McClain of Mayo as the expected officiant.",
-    "Bill and Iris were married, although their exact wedding date has not yet been established. Surviving family photographs show them together at different stages of their lives. Bill's 1976 death certificate records his marital status as divorced and identifies Iris Ross in the surviving-spouse field.",
-    "Bill was the father of four children: Linda Deloach, Maxine Pittman, Jerry Singletary, and Marty Singletary. His obituary identified all four as residents of Live Oak, Florida, in November 1976.",
-    "According to his obituary, Bill was a lifelong resident of Lafayette County, Florida. His death certificate lists his occupation as a common laborer and his residence as Mayo.",
-    "Bill died on November 25, 1976, at Shands Teaching Hospital in Gainesville, Alachua County, Florida, following a brief illness. He was 49 years old. His obituary appeared in the Tallahassee Democrat on November 27, 1976.",
-    "Bill was buried on November 27, 1976, at Airline Cemetery near Mayo, Florida. His gravestone bears his name, nickname \"Bill,\" and the dates June 20, 1927, and November 25, 1976."
-  ]
-},
+    "id": "william-singletary-1927",
+    "first_name": "William",
+    "middle_name": "",
+    "last_name": "Singletary",
+    "display_name": "William \"Bill\" Singletary",
+    "family_lines": [
+      "singletary"
+    ],
+    "profile_photo": "bill_and_iris_singletary_young.jpg",
+    "birth_date": "1927-06-20",
+    "birth_year": 1927,
+    "birth_place": "Lafayette County, Florida, United States",
+    "death_date": "1976-11-25",
+    "death_year": 1976,
+    "death_place": "Gainesville, Alachua County, Florida, United States",
+    "father": "george-william-singletary-1895",
+    "mother": "lela-mae-mathis-1902",
+    "spouses": [],
+    "biography": [
+      "William \"Bill\" Singletary was born on June 20, 1927, in Lafayette County, Florida, the son of George William Singletary and Lela Mae Mathis Singletary. He grew up in the Mayo area with his brothers and sisters.",
+      "The 1930 United States Census records Bill as George W. Singletary, age two, living with his parents, George W. and Lela M. Singletary, and his siblings Dewey, Louie, Loyd, and Irene. Because father and son were both recorded as George W. Singletary, Bill may have been named after his father. Later records identify him as William or Bill Singletary.",
+      "On April 19, 1945, Bill and Iris Ross applied for a marriage license in Lafayette County, Florida. Bill was 17 years old and working as a laborer, while Iris was 21 and living in Live Oak, Suwannee County. Because Bill was underage, his father, George William Singletary, provided written consent to the marriage. The application named Guy N. McClain of Mayo as the expected officiant.",
+      "The 1950 United States Census records Bill as George W. Singletary, age 22, living in Lafayette County with his wife Iris and their daughters Linda and Maxine. This provides additional evidence that he may have shared his father's given names, George William. His household was enumerated on the same census sheet as that of his brother Loyd McCoy Singletary.",
+      "Bill and Iris were married, although their exact wedding date has not yet been established. Surviving family photographs show them together at different stages of their lives. Bill's 1976 death certificate records his marital status as divorced and identifies Iris Ross in the surviving-spouse field.",
+      "Bill was the father of four children: Linda Deloach, Maxine Pittman, Jerry Singletary, and Marty Singletary. His obituary identified all four as residents of Live Oak, Florida, in November 1976.",
+      "According to his obituary, Bill was a lifelong resident of Lafayette County, Florida. His death certificate lists his occupation as a common laborer and his residence as Mayo.",
+      "Bill died on November 25, 1976, at Shands Teaching Hospital in Gainesville, Alachua County, Florida, following a brief illness. He was 49 years old. His obituary appeared in the Tallahassee Democrat on November 27, 1976.",
+      "Bill was buried on November 27, 1976, at Airline Cemetery near Mayo, Florida. His gravestone bears his name, nickname \"Bill,\" and the dates June 20, 1927, and November 25, 1976."
+    ]
+  },
 
 
 {
@@ -5594,10 +5609,10 @@
     "middle_name": "Mae",
     "last_name": "Phillips",
     "alternate_names": [
-        "Nina Mae Singletary"
+      "Nina Mae Singletary"
     ],
     "family_lines": [
-        "singletary"
+      "singletary"
     ],
     "profile_photo": "nina_mae_phillips.jpg",
     "birth_date": "1927-06-09",
@@ -5609,23 +5624,23 @@
     "father": null,
     "mother": null,
     "spouses": [
-        "loyd-mccoy-singletary-1924"
+      "loyd-mccoy-singletary-1924"
     ],
     "biography": [
-        "Nina Mae Phillips was born on June 9, 1927, in Mayo, Lafayette County, Florida. Her birth date is recorded on her grave marker, and her birthplace is identified in her obituary.",
-        "Nina married Loyd McCoy Singletary on February 10, 1946, in Echols County, Georgia, according to existing family research. Nina was eighteen years old at the time of their marriage, which took place less than three months after Loyd's discharge from the United States Navy following his World War II service.",
-        "Nina and Loyd had four children: Paul, Faye, Derenda, and Joe Singletary.",
-        "The family settled in Jacksonville, Duval County, Florida, where Loyd worked as a milkman for Sealtest, a dairy company.",
-        "The 1958 Jacksonville city directory lists Nina M. Singletary as a representative for Avon Home Products, residing at 3503 Penton Street. This address corresponds with the residence recorded on her husband's death certificate.",
-        "Nina was widowed on January 17, 1958, when Loyd died of lung cancer at Duval Medical Center in Jacksonville at the age of 33. Nina was thirty years old at the time of his death.",
-        "Loyd's obituary, published in The Florida Times-Union on January 19, 1958, identifies his surviving wife as Nina Mae Phillips Singletary and names their four children.",
-        "Nina lived with her children during her later years. She died on September 20, 2016, in Florida, at the age of 89.",
-        "Her obituary, published in The Florida Times-Union on September 22, 2016, identifies her surviving children as Paul (Brenda), Faye (Allan), Derenda (Jim), and Joe (Pam). She was also survived by ten grandchildren, six great-grandchildren, and her sister Gladys Hart. Her husband Loyd, six sisters, and one brother predeceased her.",
-        "Funeral services were scheduled for September 23, 2016, at Burns Funeral Home in Mayo, Florida. Nina was buried at Airline Baptist Church Cemetery, where her husband was also buried.",
-        "Her grave marker bears the inscription Nina Mae Singletary, Beloved Wife Mother and Grandmother, and records her birth date of June 9, 1927.",
-        "Further research is needed to identify Nina's parents and other siblings, locate her original marriage record, and establish additional details of her early life."
+      "Nina Mae Phillips was born on June 9, 1927, in Mayo, Lafayette County, Florida. Her birth date is recorded on her grave marker, and her birthplace is identified in her obituary.",
+      "Nina married Loyd McCoy Singletary on February 10, 1946, in Echols County, Georgia, according to existing family research. Nina was eighteen years old at the time of their marriage, which took place less than three months after Loyd's discharge from the United States Navy following his World War II service.",
+      "Nina and Loyd had four children: Paul, Faye, Derenda, and Joe Singletary.",
+      "The 1950 United States Census records Nina, age 22, living with her husband Loyd and their young children in Lafayette County, Florida. The family subsequently relocated to Jacksonville, Duval County, where their residence is documented in 1958.",
+      "The 1958 Jacksonville city directory lists Nina M. Singletary as a representative for Avon Home Products, residing at 3503 Penton Street. This address corresponds with the residence recorded on her husband's death certificate.",
+      "Nina was widowed on January 17, 1958, when Loyd died of lung cancer at Duval Medical Center in Jacksonville at the age of 33. Nina was thirty years old at the time of his death.",
+      "Loyd's obituary, published in The Florida Times-Union on January 19, 1958, identifies his surviving wife as Nina Mae Phillips Singletary and names their four children.",
+      "Nina lived with her children during her later years. She died on September 20, 2016, in Florida, at the age of 89.",
+      "Her obituary, published in The Florida Times-Union on September 22, 2016, identifies her surviving children as Paul (Brenda), Faye (Allan), Derenda (Jim), and Joe (Pam). She was also survived by ten grandchildren, six great-grandchildren, and her sister Gladys Hart. Her husband Loyd, six sisters, and one brother predeceased her.",
+      "Funeral services were scheduled for September 23, 2016, at Burns Funeral Home in Mayo, Florida. Nina was buried at Airline Baptist Church Cemetery, where her husband was also buried.",
+      "Her grave marker bears the inscription Nina Mae Singletary, Beloved Wife Mother and Grandmother, and records her birth date of June 9, 1927.",
+      "Further research is needed to identify Nina's parents and other siblings, locate her original marriage record, and establish additional details of her early life."
     ]
-},
+  },
 {
     "id": "clem-vasti-sullivan-1942",
     "first_name": "Clem",
