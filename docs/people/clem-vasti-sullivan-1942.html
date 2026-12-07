@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Clem Vasti Sullivan | Singletary-Herrin Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="../reunions.html">Reunions</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Clem Vasti Sullivan</h1>
+
+
+            <p><strong>1942–2021</strong></p>
+
+
+
+
+            <div class="profile-photo">
+
+                <img
+                    src="https://d19qead08pko0m.cloudfront.net/photos/clem_vasti_sullivan.jpg"
+                     alt="Clem Vasti Sullivan"
+                 >
+
+            </div>
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        October 8, 1942
+
+
+
+                        — Mayo, Lafayette County, Florida, United States
+
+                </p>
+
+
+
+
+                 <p>
+                    <strong>Died:</strong>
+                    November 23, 2021
+
+
+                 </p>
+
+
+
+                <p>
+                    <strong>Buried:</strong>
+                    <a href="../cemeteries/new-hope-assembly-of-god-church-cemetery.html">
+                        New Hope Assembly of God Church Cemetery
+                    </a>
+                    — Graceville,
+                    Jackson County,
+                    Florida
+                </p>
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+                <p>
+                    <strong>Father:</strong>
+
+                    <a href="gordon-william-sullivan-1905.html">
+                        Gordon William Sullivan
+                    </a>
+                </p>
+
+
+
+
+                <p>
+                    <strong>Mother:</strong>
+
+                    <a href="viola-singletary-1908.html">
+                        Viola Singletary
+                    </a>
+                </p>
+
+
+
+
+
+                <h3>Siblings</h3>
+
+                <ul>
+
+
+
+                        <li>
+                            <a href="william-wallace-nichols-1932.html">
+                                William Wallace Nichols
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="cherald-sullivan-1945.html">
+                                Cherald L. Sullivan
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="chere-ann-frasl-1943.html">
+                              Chere Ann Frasl
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+
+
+
+                        <p>
+                            <strong>Branch:</strong>
+                            United States Army
+                        </p>
+
+
+
+                         <p>
+                            <strong>Conflict:</strong>
+                            Vietnam Era
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Rank:</strong>
+                            Specialist Five (SP5)
+                        </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>Clem Vasti Sullivan was born on October 8, 1942, in Mayo, Lafayette County, Florida, the son of Gordon William Sullivan (1905–1972) and Viola Singletary. He shared his name with his paternal grandfather, Clem Vasti Sullivan (1868–1944).</p>
+
+                 <p>The 1950 United States Federal Census records Clem living in Lafayette County, Florida, with his parents, his younger sister, Cherald L. "Cheryl" Sullivan, and his maternal half-brothers, Howard Nichols and Edgar Redd.</p>
+
+                 <p>Like his father, Clem served in the United States Army. He served during the Vietnam era and held the rank of Specialist Five (SP5), as recorded on his military grave marker. According to his obituary, he received several military decorations, ribbons, badges, and medals, including the Purple Heart. His military unit, dates of service, duty locations, and the circumstances surrounding his Purple Heart award have not yet been established.</p>
+
+                 <p>On June 2, 1978, Clem married Chere Ann Frasl (1943–2026) in Pasco County, Florida. Both were residents of New Port Richey at the time of their marriage. Their marriage is documented by two matching entries in the Florida marriage index, volume 4285, certificate number 042052, and corroborated by a marriage license announcement published in The Tampa Tribune. Both the marriage index and newspaper announcement record Clem's middle name as Vasatie rather than Vasti. The newspaper identifies his bride as Chere Ann Hughes. Chere survived Clem, who died in November 2021, approximately 43 years after their marriage.</p>
+
+                 <p>Clem retired as a laboratory technician with APAC Florida Inc. He was a member of Whitaker Community Church and was remembered as a beloved husband, father, and grandfather. He enjoyed baseball and was an enthusiastic supporter of Florida Gators football.</p>
+
+                 <p>Clem was a resident of Graceville, Florida, at the time of his death on November 23, 2021, at the age of 79. His graveside service was scheduled for November 27, 2021, at New Hope Assembly of God Church Cemetery in Graceville, Jackson County, Florida, with United States military honors. Funeral arrangements were handled by James & Lipford Funeral Home.</p>
+
+                 <p>His military grave marker records his birth and death dates, Army rank, and the inscription "Faithful to God and Family."</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                <div class="photo-gallery">
+
+
+
+                        <figure class="gallery-photo">
+
+                        <img
+                            src="https://d19qead08pko0m.cloudfront.net/photos/clem_vasti_sullivan.jpg"
+                            alt="Portrait of Clem Vasti Sullivan (1942–2021) as a young adult. Date and location unknown."
+                        >
+
+
+                            <figcaption>
+                                Portrait of Clem Vasti Sullivan (1942–2021) as a young adult. Date and location unknown.
+                            </figcaption>
+
+
+                        </figure>
+
+
+
+                </div>
+
+
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Grave &amp; Burial</h2>
+
+            <div class="photo-gallery">
+
+
+
+                    <figure class="gallery-photo">
+
+                        <img
+                            src="https://d19qead08pko0m.cloudfront.net/photos/clem_vasti_sullivan_grave.jpg"
+                            alt="Military grave marker of Clem Vasti Sullivan (October 8, 1942 – November 23, 2021), Specialist Five (SP5), United States Army. The marker bears the inscription "Faithful to God and Family.""
+                        >
+
+
+
+                            <figcaption>
+                                Military grave marker of Clem Vasti Sullivan (October 8, 1942 – November 23, 2021), Specialist Five (SP5), United States Army. The marker bears the inscription "Faithful to God and Family."
+
+
+                                    <br>
+                                    New Hope Assembly of God Church Cemetery, Graceville, Jackson County, Florida
+
+
+                            </figcaption>
+
+
+
+                    </figure>
+
+
+
+            </div>
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+             <ol>
+
+
+
+                    <li>
+
+                        <strong>1950 United States Federal Census — Gordon William Sullivan Family</strong>
+
+
+                            <br>
+                            Type: Census
+
+
+
+                            <p>
+                                 The 1950 United States Federal Census records the household of Gordon W. Sullivan in Lafayette County, Florida, enumeration district 34-3, sheet 21, lines 7–12. Gordon was 45 years old, and his wife Viola was 42. The household included their son C. V. Sullivan (Clem Vasti Sullivan), age 7, their daughter Cheryl Sullivan (Cherald L. Sullivan), age 4, and Gordon's stepsons Howard Nichols, age 15, and Edgar Redd, age 9. All household members were born in Florida. Gordon was employed measuring pulpwood, while Howard worked as a delivery boy for a grocery business. Viola's reported age suggests a birth year of approximately 1907–1908, consistent with several earlier historical records but conflicting with the 1906 birth year recorded on her death certificate. Cheryl's identity and parentage are corroborated by her grave marker.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Lafayette County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Family residence in Lafayette County, Florida, in 1950, Marriage relationship between Gordon and Viola Sullivan, Reported age of 45 for Gordon Sullivan, Florida birthplace of Gordon Sullivan, Employment of Gordon Sullivan measuring pulpwood, Reported age of 42 for Viola Sullivan, Estimated birth year of 1907–1908 for Viola Sullivan, Identification of C. V. Sullivan as a son, Reported age of 7 for C. V. Sullivan, Presence of a four-year-old Sullivan child, Identification of Howard Nichols as a stepson of Gordon Sullivan, Reported age of 15 for Howard Nichols, Employment of Howard Nichols as a grocery delivery boy, Identification of Edgar Redd as a stepson of Gordon Sullivan, Reported age of 9 for Edgar Redd, Florida birthplaces of all household members
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1950_census_gordon_william_sullivan_family.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>Marriage Licenses Issued — Clem Vasatie Sullivan and Chere Ann Hughes</strong>
+
+
+                            <br>
+                            Type: Newspaper
+
+
+
+                            <p>
+                                 The Tampa Tribune, June 1, 1978, page 17, published a notice under the heading "Marriage Licenses Issued." The announcement identifies Clem Vasatie Sullivan, age 35, of New Port Richey, and Chere Ann Hughes, age 34, also of New Port Richey. The announcement corroborates their marriage documented in the Florida marriage index on June 2, 1978. It provides independent evidence of their residence, ages, Clem's recorded middle name spelling, and Chere's surname immediately before their marriage. The circumstances under which Chere acquired the Hughes surname remain unknown.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Marriage license issued to Clem Sullivan and Chere Ann Hughes, Reported age of 35 for Clem Sullivan, Reported age of 34 for Chere Ann Hughes, Residence of Clem Sullivan in New Port Richey, Florida, Residence of Chere Ann Hughes in New Port Richey, Florida, Recorded middle name spelling of Vasatie for Clem Sullivan, Use of the surname Hughes by Chere before her marriage to Clem Sullivan, Corroboration of the June 1978 marriage
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1978_marriage_license_announcement_clem_sullivan_chere_frasl.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1978 Florida Marriage Index — Clem Vasti Sullivan and Chere Ann Frasl</strong>
+
+
+                            <br>
+                            Type: Marriage
+
+
+
+                            <p>
+                                 Two entries in the Florida marriage index document the marriage of Clem Vasti Sullivan and Chere Ann Frasl on June 2, 1978, in Pasco County, Florida. Both entries identify the marriage as certificate number 042052 in volume 4285. The groom's entry records his name as Clem Vasatie Sullivan and does not identify the bride. The bride's entry identifies Chere Ann Frasl but contains incomplete and apparently erroneous spouse information. The identical marriage date, location, certificate number, and volume establish that both entries refer to the same marriage. Clem was 35 years old and Chere was 34 at the time of their marriage.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Pasco County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Marriage of Clem Vasti Sullivan and Chere Ann Frasl, Marriage date of June 2, 1978, Marriage location in Pasco County, Florida, Recorded name variation of Clem Vasatie Sullivan, Maiden surname of Chere Ann Frasl, Marriage certificate number 042052, Marriage record volume 4285
+                        </p>
+
+
+
+
+
+
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>2021 Obituary — Clem Vasti Sullivan</strong>
+
+
+                            <br>
+                            Type: Obituary
+
+
+
+                            <p>
+                                 An obituary from James & Lipford Funeral Home records the death of Clem V. Sullivan of Graceville, Florida, on November 23, 2021, at the age of 79. He was born in Mayo, Florida, on October 8, 1942, to Gordon and Viola Singletary Sullivan. He served in the United States Army during the Vietnam era and received several military decorations, ribbons, badges, and medals, including the Purple Heart. He retired as a laboratory technician with APAC Florida Inc. He enjoyed baseball and Florida Gators football and was a member of Whitaker Community Church. He was remembered as a beloved husband, father, and grandfather. His graveside service was scheduled for November 27, 2021, at New Hope Assembly of God Church Cemetery with United States military honors.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Graceville, Jackson County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Birth date of October 8, 1942, Birthplace of Mayo, Florida, Death date of November 23, 2021, Age of 79 at death, Identification of Gordon Sullivan as father, Identification of Viola Singletary Sullivan as mother, Residence in Graceville, Florida, United States Army service during the Vietnam era, Receipt of the Purple Heart, Employment as a laboratory technician with APAC Florida Inc., Membership in Whitaker Community Church, Personal interests in baseball and Florida Gators football, Identification as a husband, father, and grandfather, Scheduled graveside service on November 27, 2021, Burial location at New Hope Assembly of God Church Cemetery, Scheduled United States military funeral honors
+                        </p>
+
+
+
+
+
+
+
+
+
+                </li>
+
+
+
+        </ol>
+
+
+    </section>
+
+
+
+
+    </main>
+
+    <footer>
+        Singletary-Herrin Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

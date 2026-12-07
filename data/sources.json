@@ -5647,7 +5647,8 @@
     "people": [
         "viola-singletary-1908",
         "cherald-sullivan-1945",
-        "gordon-william-sullivan-1905"
+        "gordon-william-sullivan-1905",
+        "clem-vasti-sullivan-1942"
     ],
     "date": "1950-04-11",
     "location": "Lafayette County, Florida",
@@ -6059,6 +6060,107 @@
     "documents": [
         "2016_nina_mae_singletary_obituary.png"
     ]
+},
+
+{
+    "id": "1978-marriage-clem-vasti-sullivan",
+    "type": "Marriage",
+    "title": "1978 Florida Marriage Index — Clem Vasti Sullivan and Chere Ann Frasl",
+    "people": [
+        "clem-vasti-sullivan-1942",
+        "chere-ann-frasl-1943"
+    ],
+    "date": "1978-06-02",
+    "location": "Pasco County, Florida",
+    "description": "Two entries in the Florida marriage index document the marriage of Clem Vasti Sullivan and Chere Ann Frasl on June 2, 1978, in Pasco County, Florida. Both entries identify the marriage as certificate number 042052 in volume 4285. The groom's entry records his name as Clem Vasatie Sullivan and does not identify the bride. The bride's entry identifies Chere Ann Frasl but contains incomplete and apparently erroneous spouse information. The identical marriage date, location, certificate number, and volume establish that both entries refer to the same marriage. Clem was 35 years old and Chere was 34 at the time of their marriage.",
+    "supports": [
+        "Marriage of Clem Vasti Sullivan and Chere Ann Frasl",
+        "Marriage date of June 2, 1978",
+        "Marriage location in Pasco County, Florida",
+        "Recorded name variation of Clem Vasatie Sullivan",
+        "Maiden surname of Chere Ann Frasl",
+        "Marriage certificate number 042052",
+        "Marriage record volume 4285"
+    ],
+    "documents": [
+    ]
+},
+
+{
+    "id": "2021-obituary-clem-vasti-sullivan",
+    "type": "Obituary",
+    "title": "2021 Obituary — Clem Vasti Sullivan",
+    "people": [
+        "clem-vasti-sullivan-1942"
+    ],
+    "date": null,
+    "location": "Graceville, Jackson County, Florida",
+    "description": "An obituary from James & Lipford Funeral Home records the death of Clem V. Sullivan of Graceville, Florida, on November 23, 2021, at the age of 79. He was born in Mayo, Florida, on October 8, 1942, to Gordon and Viola Singletary Sullivan. He served in the United States Army during the Vietnam era and received several military decorations, ribbons, badges, and medals, including the Purple Heart. He retired as a laboratory technician with APAC Florida Inc. He enjoyed baseball and Florida Gators football and was a member of Whitaker Community Church. He was remembered as a beloved husband, father, and grandfather. His graveside service was scheduled for November 27, 2021, at New Hope Assembly of God Church Cemetery with United States military honors.",
+    "supports": [
+        "Birth date of October 8, 1942",
+        "Birthplace of Mayo, Florida",
+        "Death date of November 23, 2021",
+        "Age of 79 at death",
+        "Identification of Gordon Sullivan as father",
+        "Identification of Viola Singletary Sullivan as mother",
+        "Residence in Graceville, Florida",
+        "United States Army service during the Vietnam era",
+        "Receipt of the Purple Heart",
+        "Employment as a laboratory technician with APAC Florida Inc.",
+        "Membership in Whitaker Community Church",
+        "Personal interests in baseball and Florida Gators football",
+        "Identification as a husband, father, and grandfather",
+        "Scheduled graveside service on November 27, 2021",
+        "Burial location at New Hope Assembly of God Church Cemetery",
+        "Scheduled United States military funeral honors"
+    ],
+    "documents": []
+},
+{
+    "id": "1978-marriage-license-announcement-clem-sullivan-chere-frasl",
+    "type": "Newspaper",
+    "title": "Marriage Licenses Issued — Clem Vasatie Sullivan and Chere Ann Hughes",
+    "people": [
+        "clem-vasti-sullivan-1942",
+        "chere-ann-frasl-1943"
+    ],
+    "date": "1978-06-01",
+    "location": "Florida",
+    "description": "The Tampa Tribune, June 1, 1978, page 17, published a notice under the heading \"Marriage Licenses Issued.\" The announcement identifies Clem Vasatie Sullivan, age 35, of New Port Richey, and Chere Ann Hughes, age 34, also of New Port Richey. The announcement corroborates their marriage documented in the Florida marriage index on June 2, 1978. It provides independent evidence of their residence, ages, Clem's recorded middle name spelling, and Chere's surname immediately before their marriage. The circumstances under which Chere acquired the Hughes surname remain unknown.",
+    "supports": [
+        "Marriage license issued to Clem Sullivan and Chere Ann Hughes",
+        "Reported age of 35 for Clem Sullivan",
+        "Reported age of 34 for Chere Ann Hughes",
+        "Residence of Clem Sullivan in New Port Richey, Florida",
+        "Residence of Chere Ann Hughes in New Port Richey, Florida",
+        "Recorded middle name spelling of Vasatie for Clem Sullivan",
+        "Use of the surname Hughes by Chere before her marriage to Clem Sullivan",
+        "Corroboration of the June 1978 marriage"
+    ],
+    "documents": [
+        "1978_marriage_license_announcement_clem_sullivan_chere_frasl.jpg"
+    ]
+},
+{
+    "id": "1943-birth-index-chere-ann-frasl",
+    "type": "Birth",
+    "title": "1943 Minnesota Birth Index — Chere Ann Frasl",
+    "people": [
+        "chere-ann-frasl-1943"
+    ],
+    "date": "1943-11-25",
+    "location": "Ramsey, Anoka, Minnesota, United States",
+    "description": "The Minnesota birth index records the birth of Cherl Ann Frasl on November 25, 1943, under file number 1943-MN-032117. Her father is identified as Harry Frasl and her mother as Marie Blanche St. Sauwer. The indexed given name Cherl differs from Chere, the name used in her later marriage records. The indexed birthplace is Ramsey, Anoka, Minnesota, which differs from the birthplace of Mounds View, Ramsey County, Minnesota, reported in her Find a Grave memorial. The index is available through FamilySearch, with Ancestry.com identified as the affiliate repository.",
+    "supports": [
+        "Birth date of November 25, 1943",
+        "Minnesota birthplace",
+        "Recorded birth name of Cherl Ann Frasl",
+        "Identification of Harry Frasl as father",
+        "Identification of Marie Blanche St. Sauwer as mother",
+        "Minnesota birth record file number 1943-MN-032117",
+        "Birth surname of Frasl"
+    ],
+    "documents": []
 }
 
 ]

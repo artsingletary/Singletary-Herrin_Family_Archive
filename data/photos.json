@@ -1833,6 +1833,34 @@
     ],
     "date": null,
     "location": "Airline Cemetery, Mayo, Lafayette County, Florida"
+},
+
+{
+    "id": "clem-vasti-sullivan-portrait",
+    "file": "clem_vasti_sullivan.jpg",
+    "type": "portrait",
+    "title": "Clem Vasti Sullivan",
+    "caption": "Portrait of Clem Vasti Sullivan (1942–2021) as a young adult. Date and location unknown.",
+    "people": [
+        "clem-vasti-sullivan-1942"
+    ],
+    "date": null,
+    "location": null,
+    "photographer": null
+},
+
+{
+    "id": "clem-vasti-sullivan-grave",
+    "file": "clem_vasti_sullivan_grave.jpg",
+    "type": "grave",
+    "title": "Clem Vasti Sullivan – Military Grave Marker",
+    "caption": "Military grave marker of Clem Vasti Sullivan (October 8, 1942 – November 23, 2021), Specialist Five (SP5), United States Army. The marker bears the inscription \"Faithful to God and Family.\"",
+    "people": [
+        "clem-vasti-sullivan-1942"
+    ],
+    "date": null,
+    "location": "New Hope Assembly of God Church Cemetery, Graceville, Jackson County, Florida",
+    "photographer": null
 }
 
 

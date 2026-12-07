@@ -1952,6 +1952,37 @@
             "note": "Wife of 2nd Great Granduncle"
         }
     ]
+},
+
+{
+    "id": "new-hope-assembly-of-god-church-cemetery",
+    "name": "New Hope Assembly of God Church Cemetery",
+    "city": "Graceville",
+    "county": "Jackson",
+    "state": "Florida",
+    "country": "United States",
+    "address": "Graceville, Florida, United States",
+    "latitude": 30.91300,
+    "longitude": -85.48850,
+    "findagrave_url": "https://www.findagrave.com/cemetery/2277271/new-hope-assembly-of-god-church-cemetery",
+    "burials": [
+        {
+            "person_id": "clem-vasti-sullivan-1942",
+            "name": "Clem Vasti Sullivan",
+            "last_name": "Sullivan",
+            "years": "1942–2021",
+            "note": "1st Cousin 2x Removed",
+            "findagrave_url": "https://www.findagrave.com/memorial/234307492/clem_v-sullivan"
+        },
+        {
+            "person_id": "chere-ann-frasl-1943",
+            "name": "Chere Ann Frasl Sullivan",
+            "last_name": "Sullivan",
+            "years": "1943–2026",
+            "note": "Wife of 1st Cousin 2x Removed",
+            "findagrave_url": "https://www.findagrave.com/memorial/306943680"
+        }
+    ]
 }
 
 ]

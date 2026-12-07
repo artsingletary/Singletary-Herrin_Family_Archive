@@ -5577,6 +5577,71 @@
         "Her grave marker bears the inscription Nina Mae Singletary, Beloved Wife Mother and Grandmother, and records her birth date of June 9, 1927.",
         "Further research is needed to identify Nina's parents and other siblings, locate her original marriage record, and establish additional details of her early life."
     ]
+},
+{
+    "id": "clem-vasti-sullivan-1942",
+    "first_name": "Clem",
+    "middle_name": "Vasti",
+    "last_name": "Sullivan",
+    "family_lines": [
+        "singletary"
+    ],
+    "profile_photo": "clem_vasti_sullivan.jpg",
+    "birth_date": "1942-10-08",
+    "birth_year": 1942,
+    "birth_place": "Mayo, Lafayette County, Florida, United States",
+    "death_date": "2021-11-23",
+    "death_year": 2021,
+    "death_place": null,
+    "burial_place": "New Hope Assembly of God Church Cemetery, Graceville, Jackson County, Florida",
+    "father": "gordon-william-sullivan-1905",
+    "mother": "viola-singletary-1908",
+    "spouses": ["chere-ann-frasl-1943"],
+    "military_service": [
+        {
+            "branch": "United States Army",
+            "conflict": "Vietnam Era",
+            "rank": "Specialist Five (SP5)",
+            "unit": null,
+            "enlistment_date": null,
+            "discharge_date": null
+        }
+    ],
+    "biography": [
+        "Clem Vasti Sullivan was born on October 8, 1942, in Mayo, Lafayette County, Florida, the son of Gordon William Sullivan (1905–1972) and Viola Singletary. He shared his name with his paternal grandfather, Clem Vasti Sullivan (1868–1944).",
+        "The 1950 United States Federal Census records Clem living in Lafayette County, Florida, with his parents, his younger sister, Cherald L. \"Cheryl\" Sullivan, and his maternal half-brothers, Howard Nichols and Edgar Redd.",
+        "Like his father, Clem served in the United States Army. He served during the Vietnam era and held the rank of Specialist Five (SP5), as recorded on his military grave marker. According to his obituary, he received several military decorations, ribbons, badges, and medals, including the Purple Heart. His military unit, dates of service, duty locations, and the circumstances surrounding his Purple Heart award have not yet been established.",
+        "On June 2, 1978, Clem married Chere Ann Frasl (1943–2026) in Pasco County, Florida. Both were residents of New Port Richey at the time of their marriage. Their marriage is documented by two matching entries in the Florida marriage index, volume 4285, certificate number 042052, and corroborated by a marriage license announcement published in The Tampa Tribune. Both the marriage index and newspaper announcement record Clem's middle name as Vasatie rather than Vasti. The newspaper identifies his bride as Chere Ann Hughes. Chere survived Clem, who died in November 2021, approximately 43 years after their marriage.",
+        "Clem retired as a laboratory technician with APAC Florida Inc. He was a member of Whitaker Community Church and was remembered as a beloved husband, father, and grandfather. He enjoyed baseball and was an enthusiastic supporter of Florida Gators football.",
+        "Clem was a resident of Graceville, Florida, at the time of his death on November 23, 2021, at the age of 79. His graveside service was scheduled for November 27, 2021, at New Hope Assembly of God Church Cemetery in Graceville, Jackson County, Florida, with United States military honors. Funeral arrangements were handled by James & Lipford Funeral Home.",
+        "His military grave marker records his birth and death dates, Army rank, and the inscription \"Faithful to God and Family.\""
+    ]
+},
+{
+    "id": "chere-ann-frasl-1943",
+    "first_name": "Chere",
+    "middle_name": "Ann",
+    "last_name": "Frasl",
+    "family_lines": [
+        "singletary"
+    ],
+    "birth_date": "1943-11-25",
+    "birth_year": 1943,
+    "birth_place": "Mounds View, Ramsey County, Minnesota, United States",
+    "death_date": "2026-09-10",
+    "death_year": 2026,
+    "death_place": "Graceville, Jackson County, Florida, United States",
+    "burial_place": "New Hope Assembly of God Church Cemetery, Graceville, Jackson County, Florida",
+    "father": null,
+    "mother": null,
+    "spouses": ["clem-vasti-sullivan-1942"],
+    "biography": [
+    "Chere Ann Frasl was born on November 25, 1943, in Minnesota, the daughter of Herry Mathew Frasl (1905–1976) and Marie Blanche St. Sauver (1915–1983). Her Minnesota birth index records her name as Cherl Ann Frasl and identifies her parents as Harry Frasl and Marie Blanche St. Sauwer. Her birth is recorded under file number 1943-MN-032117. Her reported birthplace is Mounds View, Ramsey County, Minnesota, although the birth index lists Ramsey, Anoka, Minnesota.",
+    "By June 1978, Chere was living in New Port Richey, Pasco County, Florida, and was known as Chere Ann Hughes. A marriage license announcement published in The Tampa Tribune identifies her by that surname. The circumstances under which she acquired the Hughes surname have not yet been established.",
+    "On June 2, 1978, at the age of 34, Chere married Clem Vasti Sullivan (1942–2021) in Pasco County, Florida. Clem was a United States Army veteran and Purple Heart recipient. Their marriage is documented in the Florida marriage index, volume 4285, certificate number 042052, and is corroborated by a newspaper marriage license announcement. Both were residents of New Port Richey at the time.",
+    "Chere survived Clem, who died on November 23, 2021, approximately 43 years after their marriage.",
+    "Chere died on September 10, 2026, in Graceville, Jackson County, Florida, at the age of 82. She was buried at New Hope Assembly of God Church Cemetery, where her husband was also buried."
+    ]
 }
 
 

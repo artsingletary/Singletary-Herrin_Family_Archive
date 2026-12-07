@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chere Ann Frasl | Singletary-Herrin Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="../reunions.html">Reunions</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Chere Ann Frasl</h1>
+
+
+            <p><strong>1943–2026</strong></p>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        November 25, 1943
+
+
+
+                        — Mounds View, Ramsey County, Minnesota, United States
+
+                </p>
+
+
+
+
+                 <p>
+                    <strong>Died:</strong>
+                    September 10, 2026
+
+
+                        — Graceville, Jackson County, Florida, United States
+
+                 </p>
+
+
+
+                <p>
+                    <strong>Buried:</strong>
+                    <a href="../cemeteries/new-hope-assembly-of-god-church-cemetery.html">
+                        New Hope Assembly of God Church Cemetery
+                    </a>
+                    — Graceville,
+                    Jackson County,
+                    Florida
+                </p>
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+
+
+
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="clem-vasti-sullivan-1942.html">
+                              Clem Vasti Sullivan
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+                <p>No military service information has been added.</p>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>Chere Ann Frasl was born on November 25, 1943, in Minnesota, the daughter of Herry Mathew Frasl (1905–1976) and Marie Blanche St. Sauver (1915–1983). Her Minnesota birth index records her name as Cherl Ann Frasl and identifies her parents as Harry Frasl and Marie Blanche St. Sauwer. Her birth is recorded under file number 1943-MN-032117. Her reported birthplace is Mounds View, Ramsey County, Minnesota, although the birth index lists Ramsey, Anoka, Minnesota.</p>
+
+                 <p>By June 1978, Chere was living in New Port Richey, Pasco County, Florida, and was known as Chere Ann Hughes. A marriage license announcement published in The Tampa Tribune identifies her by that surname. The circumstances under which she acquired the Hughes surname have not yet been established.</p>
+
+                 <p>On June 2, 1978, at the age of 34, Chere married Clem Vasti Sullivan (1942–2021) in Pasco County, Florida. Clem was a United States Army veteran and Purple Heart recipient. Their marriage is documented in the Florida marriage index, volume 4285, certificate number 042052, and is corroborated by a newspaper marriage license announcement. Both were residents of New Port Richey at the time.</p>
+
+                 <p>Chere survived Clem, who died on November 23, 2021, approximately 43 years after their marriage.</p>
+
+                 <p>Chere died on September 10, 2026, in Graceville, Jackson County, Florida, at the age of 82. She was buried at New Hope Assembly of God Church Cemetery, where her husband was also buried.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                 <p>No additional photographs have been added.</p>
+
+
+
+        </section>
+
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+             <ol>
+
+
+
+                    <li>
+
+                        <strong>1943 Minnesota Birth Index — Chere Ann Frasl</strong>
+
+
+                            <br>
+                            Type: Birth
+
+
+
+                            <p>
+                                 The Minnesota birth index records the birth of Cherl Ann Frasl on November 25, 1943, under file number 1943-MN-032117. Her father is identified as Harry Frasl and her mother as Marie Blanche St. Sauwer. The indexed given name Cherl differs from Chere, the name used in her later marriage records. The indexed birthplace is Ramsey, Anoka, Minnesota, which differs from the birthplace of Mounds View, Ramsey County, Minnesota, reported in her Find a Grave memorial. The index is available through FamilySearch, with Ancestry.com identified as the affiliate repository.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Ramsey, Anoka, Minnesota, United States
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Birth date of November 25, 1943, Minnesota birthplace, Recorded birth name of Cherl Ann Frasl, Identification of Harry Frasl as father, Identification of Marie Blanche St. Sauwer as mother, Minnesota birth record file number 1943-MN-032117, Birth surname of Frasl
+                        </p>
+
+
+
+
+
+
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>Marriage Licenses Issued — Clem Vasatie Sullivan and Chere Ann Hughes</strong>
+
+
+                            <br>
+                            Type: Newspaper
+
+
+
+                            <p>
+                                 The Tampa Tribune, June 1, 1978, page 17, published a notice under the heading "Marriage Licenses Issued." The announcement identifies Clem Vasatie Sullivan, age 35, of New Port Richey, and Chere Ann Hughes, age 34, also of New Port Richey. The announcement corroborates their marriage documented in the Florida marriage index on June 2, 1978. It provides independent evidence of their residence, ages, Clem's recorded middle name spelling, and Chere's surname immediately before their marriage. The circumstances under which Chere acquired the Hughes surname remain unknown.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Marriage license issued to Clem Sullivan and Chere Ann Hughes, Reported age of 35 for Clem Sullivan, Reported age of 34 for Chere Ann Hughes, Residence of Clem Sullivan in New Port Richey, Florida, Residence of Chere Ann Hughes in New Port Richey, Florida, Recorded middle name spelling of Vasatie for Clem Sullivan, Use of the surname Hughes by Chere before her marriage to Clem Sullivan, Corroboration of the June 1978 marriage
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1978_marriage_license_announcement_clem_sullivan_chere_frasl.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1978 Florida Marriage Index — Clem Vasti Sullivan and Chere Ann Frasl</strong>
+
+
+                            <br>
+                            Type: Marriage
+
+
+
+                            <p>
+                                 Two entries in the Florida marriage index document the marriage of Clem Vasti Sullivan and Chere Ann Frasl on June 2, 1978, in Pasco County, Florida. Both entries identify the marriage as certificate number 042052 in volume 4285. The groom's entry records his name as Clem Vasatie Sullivan and does not identify the bride. The bride's entry identifies Chere Ann Frasl but contains incomplete and apparently erroneous spouse information. The identical marriage date, location, certificate number, and volume establish that both entries refer to the same marriage. Clem was 35 years old and Chere was 34 at the time of their marriage.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Pasco County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Marriage of Clem Vasti Sullivan and Chere Ann Frasl, Marriage date of June 2, 1978, Marriage location in Pasco County, Florida, Recorded name variation of Clem Vasatie Sullivan, Maiden surname of Chere Ann Frasl, Marriage certificate number 042052, Marriage record volume 4285
+                        </p>
+
+
+
+
+
+
+
+
+
+                </li>
+
+
+
+        </ol>
+
+
+    </section>
+
+
+
+
+    </main>
+
+    <footer>
+        Singletary-Herrin Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
