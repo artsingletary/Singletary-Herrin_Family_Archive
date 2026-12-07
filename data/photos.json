@@ -1916,8 +1916,78 @@
     "date": null,
     "location": null,
     "photographer": null
-}
+},
 
+{
+    "id": "william-levi-herrin-jr-wife-and-first-son",
+    "file": "william_levi_herrin_jr_wife_and_first_son.jpg",
+    "type": "family",
+    "title": "William Levi Herrin Jr., Vicki Jean Curry and Their First Son",
+    "caption": "William Levi \"Billy\" Herrin Jr. with his wife, Vicki Jean Curry, and their first son. Identification confirmed through family knowledge. The exact date and location of the photograph are unknown.",
+    "people": [
+        "william-levi-herrin-1932",
+        "vicki-jean-curry-1940"
+    ],
+    "date": null,
+    "location": null,
+    "photographer": null
+},
+
+{
+    "id": "william-levi-herrin-jr-korean-war-winter-encampment",
+    "file": "william_levi_herrin_jr_korean_war_winter_encampment.jpg",
+    "type": "military",
+    "title": "William Levi \"Billy\" Herrin Jr. — Korean War Winter Encampment",
+    "caption": "William Levi \"Billy\" Herrin Jr. standing outside a military tent in a snow-covered encampment during the Korean War. The wartime context is confirmed through family knowledge. The exact date, location, and military unit remain unknown.",
+    "people": [
+        "william-levi-herrin-1932"
+    ],
+    "date": null,
+    "location": null,
+    "photographer": null
+},
+
+{
+    "id": "william-levi-herrin-jr-with-infant",
+    "file": "william_levi_herrin_jr_with_infant.jpg",
+    "type": "family",
+    "title": "William Levi \"Billy\" Herrin Jr. Holding an Infant",
+    "caption": "William Levi \"Billy\" Herrin Jr. seated in an armchair holding an infant. The identity of the child, photograph date, and location have not been established.",
+    "people": [
+        "william-levi-herrin-1932"
+    ],
+    "date": null,
+    "location": null,
+    "photographer": null
+},
+
+{
+    "id": "william-levi-herrin-jr-marine-portrait-restored",
+    "file": "william_levi_herrin_jr_marine_portrait_restored.png",
+    "type": "military",
+    "title": "William Levi \"Billy\" Herrin Jr. — Marine Corps Dress Uniform",
+    "caption": "Formal portrait of William Levi \"Billy\" Herrin Jr. (1932–1988) wearing his United States Marine Corps dress uniform. This AI-restored version is used as his individual profile photograph. The original, unaltered photograph is preserved separately as william_levi_herrin_jr_marine_portrait.jpg. The exact date and location are unknown.",
+    "people": [
+        "william-levi-herrin-1932"
+    ],
+    "date": null,
+    "location": null,
+    "photographer": null
+},
+
+{
+    "id": "william-levi-herrin-jr-military-group",
+    "file": "william_levi_herrin_jr_military_group.png",
+    "type": "military",
+    "title": "William Levi \"Billy\" Herrin Jr. — Military Group Photograph",
+    "caption": "Military group photograph preserved in the family collection of William Levi \"Billy\" Herrin Jr., showing five servicemen in field uniforms posing outdoors with rifles. A water tower is visible in the background. Billy's position in the photograph, the identities of the other servicemen, date, location, and military unit have not been established.",
+    "people": [
+        "william-levi-herrin-1932"
+    ],
+    "date": null,
+    "location": null,
+    "photographer": null
+}
 
 
 
