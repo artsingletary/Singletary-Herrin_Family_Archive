@@ -1192,25 +1192,73 @@
     "middle_name": "Levi",
     "last_name": "Herrin",
     "family_lines": [
-      "herrin"
+        "herrin"
     ],
     "suffix": "Jr.",
     "profile_photo": "billy_herrin.jpg",
     "nickname": "Billy",
     "birth_date": "1932-05-10",
     "birth_year": 1932,
-    "birth_place": "Pearson, Atkinson, Georgia, United States",
+    "birth_place": "Pearson, Atkinson County, Georgia, United States",
     "death_date": "1988-07-19",
     "death_year": 1988,
-    "death_place": "Salem, Marion, Oregon, United States",
+    "death_place": "Salem, Marion County, Oregon, United States",
     "father": "william-levi-herrin-1892",
     "mother": "lauretta-palmer-1898",
-    "spouses": [],
+    "spouses": ["vicki-jean-curry-1940"],
+    "military_service": [
+        {
+            "branch": "United States Marine Corps",
+            "conflict": "Korean War",
+            "rank": null,
+            "unit": null,
+            "enlistment_date": null,
+            "discharge_date": null,
+            "notes": "His obituary identifies him as a United States Marine Corps veteran of the Korean War. Surviving family photographs document his military years, including a photograph identified in the family collection as having been taken in Korea. His rank, unit, and exact dates of service have not yet been established."
+        }
+    ],
     "biography": [
-      "William Levi Herrin was born on May 10, 1932, in Pearson, Atkinson County, Georgia.",
-      "Known as \"Billy,\" he was a son of William Levi Herrin and Laura Etta Palmer. He died on July 19, 1988, in Salem, Marion County, Oregon."
+        "William Levi \"Billy\" Herrin Jr. was born on May 10, 1932, in Pearson, Atkinson County, Georgia, the son of William Levi Herrin Sr. (1892–1975) and Laura Etta Palmer (1898–1959). He was one of ten children born to the couple.",
+        "During his childhood, Billy moved with his family from southeastern Georgia to Lafayette County, Florida, where his father worked as a farmer. The 1940 United States Census records Billy living with his parents and siblings in Lafayette County, with the family surname recorded as Harring. The 1945 Florida State Census places Billy and his family on Route 2 near Mayo in Precinct 3. A surviving school portrait from the 1944–1945 school year shows Billy at approximately twelve years of age. By 1950, Billy was still living with his parents and four of his siblings in Lafayette County, where his father continued to work as a farmer.",
+        "As a young man, Billy served in the United States Marine Corps during the Korean War. Several photographs preserved in the family collection document his military years, including an individual photograph identified as having been taken in Korea, a photograph with a fellow serviceman, and a military group photograph. His specific military unit, rank, and dates of service remain subjects for further research.",
+        "On June 22, 1958, at the age of 26, Billy married Vicki Jean Curry in Indian Rocks Beach, Florida. Vicki was born on November 5, 1940, in Indianapolis, Indiana. According to their subsequent divorce record, this was the first marriage for both.",
+        "Around 1958, Billy relocated from Florida to Salem, Oregon, where he would spend approximately the next thirty years of his life. Billy and Vicki had three minor children at the time of their divorce. His later obituary identifies his three sons as William V. Herrin, Rick L. Herrin, and Mark L. Herrin.",
+        "By 1965, Billy and Vicki were living in Salem, Marion County, Oregon. Billy was employed as a laborer, while Vicki was identified as a housewife. Their marriage ended in divorce on December 9, 1965, in Marion County. The divorce decree was filed on January 31, 1966.",
+        "The Oregon divorce record confirms Billy's birth date of May 10, 1932, but incorrectly identifies his birthplace as Florida. His obituary and family knowledge establish that he was born in Pearson, Georgia, before the Herrin family relocated to Florida.",
+        "Billy remained in Oregon following his divorce and worked in construction. He died on July 19, 1988, in Salem, Marion County, Oregon, at the age of 56. His death is documented in the Oregon death index under certificate number 88-13828.",
+        "His obituary, published in the Statesman Journal on July 24, 1988, identified his surviving sons as William V. of Eugene, Rick L. of Salem, and Mark L. of Tigard, Oregon. His surviving sisters were listed as Ollie Singletary, Ida May Secreast, Evelyn Webb, Dorothy Hines, and Dolores Morgan, all residing in Florida.",
+        "Funeral arrangements were handled by Rigdon-Ransom Mortuary in Salem. His obituary indicated that interment would be private and that memorial services were pending. His final burial location has not yet been established."
     ]
   },
+
+  {
+    "id": "vicki-jean-curry-1940",
+    "first_name": "Vicki",
+    "middle_name": "Jean",
+    "last_name": "Curry",
+    "family_lines": [
+        "herrin"
+    ],
+    "birth_date": "1940-11-05",
+    "birth_year": 1940,
+    "birth_place": "Indianapolis, Marion County, Indiana, United States",
+    "death_date": null,
+    "death_year": null,
+    "death_place": null,
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "william-levi-herrin-1932"
+    ],
+    "biography": [
+        "Vicki Jean Curry was born on November 5, 1940, in Indianapolis, Marion County, Indiana.",
+        "On June 22, 1958, at the age of 17, Vicki married William Levi \"Billy\" Herrin Jr. (1932–1988) in Indian Rocks Beach, Pinellas County, Florida. Billy was a United States Marine Corps veteran of the Korean War. According to their subsequent divorce record, this was the first marriage for both.",
+        "By 1965, Vicki and Billy were living in Salem, Marion County, Oregon. Vicki was identified as a housewife, while Billy was employed as a laborer. Their divorce record identifies three children under the age of eighteen affected by the decree.",
+        "Vicki and Billy divorced on December 9, 1965, in Marion County, Oregon. The divorce was granted to Vicki, and the decree was filed on January 31, 1966. The record is identified by Marion County file number 58673.",
+        "Additional information concerning Vicki's parents, later life, subsequent marriages, and death has not yet been established."
+    ]
+  },
+
   {
     "id": "myrtice-irene-hurst",
     "first_name": "Myrtis",

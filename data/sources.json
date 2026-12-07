@@ -6161,6 +6161,90 @@
         "Birth surname of Frasl"
     ],
     "documents": []
-}
+},
+{
+    "id": "1965-divorce-william-levi-herrin-vicki-jean-curry",
+    "type": "Divorce",
+    "title": "1965 Oregon Divorce Record — William Levi Herrin and Vicki Jean Curry",
+    "people": [
+        "william-levi-herrin-1932",
+        "vicki-jean-curry-1940"
+    ],
+    "date": "1965-12-09",
+    "location": "Marion County, Oregon",
+    "description": "An Oregon divorce record documents the dissolution of the marriage of William Levi Herrin and Vicki Jean Curry on December 9, 1965, in Marion County, Oregon. The decree was filed on January 31, 1966, under county file number 58673. The couple married on June 22, 1958, in Indian Rocks Beach, Florida. This was recorded as the first marriage for both parties. William was employed as a laborer, and Vicki was identified as a housewife. Three children under the age of eighteen were affected by the divorce. Vicki was the plaintiff and was granted the divorce on the recorded grounds of cruel and inhuman treatment. William's birth date was recorded as May 10, 1932, and his birthplace as Florida, although his obituary and family knowledge establish his birthplace as Pearson, Atkinson County, Georgia. Vicki's birth date was recorded as November 5, 1940, and her birthplace as Indianapolis, Indiana. Her recorded age of 24 differs from her calculated age of 25 at the time of the divorce.",
+    "supports": [
+        "Marriage relationship between William Levi Herrin and Vicki Jean Curry",
+        "Marriage date of June 22, 1958",
+        "Marriage location of Indian Rocks Beach, Florida",
+        "Divorce date of December 9, 1965",
+        "Divorce location in Marion County, Oregon",
+        "Divorce decree filing date of January 31, 1966",
+        "Marion County file number 58673",
+        "Birth date of May 10, 1932 for William Herrin",
+        "Birth date of November 5, 1940 for Vicki Curry",
+        "Indianapolis, Indiana birthplace of Vicki Curry",
+        "Residence in Salem, Oregon in 1965",
+        "Employment of William Herrin as a laborer",
+        "Occupation of Vicki Herrin as a housewife",
+        "Three minor children affected by the divorce",
+        "First marriage for both parties"
+    ],
+    "documents": [
+        "1965_divorce_william_levi_herrin_vicki_jean_curry.jpg"
+    ]
+},
+{
+    "id": "1988-obituary-william-levi-herrin",
+    "type": "Obituary",
+    "title": "1988 Obituary — William Levi Herrin",
+    "people": [
+        "william-levi-herrin-1932"
+    ],
+    "date": "1988-07-24",
+    "location": "Salem, Marion County, Oregon",
+    "description": "Obituary of William Levi Herrin published in the Statesman Journal (Salem, Oregon), July 24, 1988, page 14. William was born on May 10, 1932, in Pearson, Georgia, and died on July 19, 1988, in Salem, Oregon, at the age of 56. He had moved to Salem from Florida approximately thirty years earlier. He was a United States Marine Corps veteran of the Korean War and worked in construction. Survivors included his sons William V. of Eugene, Rick L. of Salem, and Mark L. of Tigard; and his sisters Ollie Singletary, Ida May Secreast, Evelyn Webb, Dorothy Hines, and Dolores Morgan, all of Florida. Interment was private, and memorial services were pending at Rigdon-Ransom Mortuary in Salem.",
+    "supports": [
+        "Full name of William Levi Herrin",
+        "Birth date of May 10, 1932",
+        "Birthplace of Pearson, Georgia",
+        "Death date of July 19, 1988",
+        "Death location of Salem, Oregon",
+        "Age at death of 56",
+        "Relocation from Florida to Salem around 1958",
+        "United States Marine Corps service",
+        "Korean War veteran status",
+        "Occupation as a construction worker",
+        "Relationship to sons William V., Rick L., and Mark L. Herrin",
+        "Sibling relationships with Ollie, Ida Mae, Evelyn, Dorothy, and Deloris",
+        "Private interment",
+        "Funeral arrangements through Rigdon-Ransom Mortuary"
+    ],
+    "documents": [
+        "1988_obituary_william_levi_herrin.jpg"
+    ]
+},
 
+{
+    "id": "1988-death-index-william-levi-herrin",
+    "type": "Death Index",
+    "title": "1988 Oregon Death Index — William Levi Herrin",
+    "people": [
+        "william-levi-herrin-1932"
+    ],
+    "date": "1988-07-19",
+    "location": "Marion County, Oregon",
+    "description": "The State of Oregon Death Index, 1981–1990, page L03, records William Levi Herrin as having died on July 19, 1988. The entry identifies his birth year as 1932, the death county code as 24, and the death certificate number as 88-13828. The spouse field is blank. The death date and birth year agree with his obituary published in the Statesman Journal on July 24, 1988.",
+    "supports": [
+        "Full name of William Levi Herrin",
+        "Birth year of 1932",
+        "Death date of July 19, 1988",
+        "Death recorded in Oregon",
+        "Death county code 24",
+        "Death certificate number 88-13828"
+    ],
+    "documents": [
+        "1988_death_index_william_levi_herrin.jpg"
+    ]
+}
 ]

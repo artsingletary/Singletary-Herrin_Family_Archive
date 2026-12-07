@@ -1861,8 +1861,62 @@
     "date": null,
     "location": "New Hope Assembly of God Church Cemetery, Graceville, Jackson County, Florida",
     "photographer": null
-}
+},
 
+{
+    "id": "william-levi-herrin-jr-school-portrait",
+    "file": "1944_1945_william_levi_herrin_jr_school.jpg",
+    "type": "portrait",
+    "title": "William Levi \"Billy\" Herrin Jr. — School Portrait",
+    "caption": "School portrait of William Levi \"Billy\" Herrin Jr. (1932–1988) from the 1944–1945 school year, when he was approximately twelve years old.",
+    "people": [
+        "william-levi-herrin-1932"
+    ],
+    "date": "1944–1945",
+    "location": null,
+    "photographer": null
+},
+
+{
+    "id": "william-levi-herrin-jr-korea",
+    "file": "william_levi_herrin_jr_korea.jpg",
+    "type": "military",
+    "title": "William Levi \"Billy\" Herrin Jr. — Korea",
+    "caption": "William Levi \"Billy\" Herrin Jr. during his service in the United States Marine Corps. The family photograph collection identifies the location as Korea. A cropped version of this photograph is used as his individual profile portrait.",
+    "people": [
+        "william-levi-herrin-1932"
+    ],
+    "date": null,
+    "location": "Korea"
+  },
+
+{
+    "id": "william-levi-herrin-jr-fellow-marine",
+    "file": "william_levi_herrin_jr_fellow_marine.jpg",
+    "type": "military",
+    "title": "William Levi \"Billy\" Herrin Jr. with Fellow Marine",
+    "caption": "William Levi \"Billy\" Herrin Jr. with a fellow serviceman during his military years. The identity of the other serviceman, date, and location have not been established.",
+    "people": [
+        "william-levi-herrin-1932"
+    ],
+    "date": null,
+    "location": null,
+    "photographer": null
+},
+
+{
+    "id": "william-levi-herrin-jr-military-training",
+    "file": "william_levi_herrin_jr_military_training.jpg",
+    "type": "military",
+    "title": "William Levi \"Billy\" Herrin Jr. — Military Training",
+    "caption": "Military group photograph preserved in the family collection of William Levi \"Billy\" Herrin Jr., a United States Marine Corps veteran of the Korean War. The exact date, location, military unit, and identities of the other servicemen have not been established.",
+    "people": [
+        "william-levi-herrin-1932"
+    ],
+    "date": null,
+    "location": null,
+    "photographer": null
+}
 
 
 
