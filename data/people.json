@@ -3003,8 +3003,8 @@
     "death_date": "1982-05-27",
     "death_year": 1982,
     "death_place": "Perry, Taylor County, Florida",
-    "father": "",
-    "mother": "",
+    "father": "john-manning-sullivan-1871",
+    "mother": "maria-arzada-boyd-1878",
     "spouses": [
       "ida-mae-herrin-1922"
     ],
@@ -3466,28 +3466,41 @@
     "Robbie Rosetta Grambling was born on February 22, 1933, and died on June 4, 2021. She married James Talmadge Herrin on May 12, 1972, in Taylor County, Florida. Their marriage is recorded by the Florida Department of Health under certificate number 029248, volume 3205."
   ]
 },
-{
-  "id": "connie-mack-sullivan-1943",
-  "first_name": "Connie",
-  "middle_name": "Mack",
-  "last_name": "Sullivan",
-  "family_lines": [
-    "herrin"
-  ],
-  "birth_date": "1943-01-09",
-  "birth_year": 1943,
-  "birth_place": "Lafayette County, Florida, United States",
-  "death_date": "2014-09-23",
-  "death_year": 2014,
-  "death_place": "Perry, Taylor County, Florida, United States",
-  "father": "hope-wayland-sullivan-1920",
-  "mother": "ida-mae-herrin-1922",
-  "spouses": [],
-  "biography": [
-    "Connie Mack Sullivan was born on January 9, 1943, in Lafayette County, Florida, the son of Hope Wayland Sullivan and Ida Mae \"Shorty\" Herrin.",
-    "He died on September 23, 2014, in Perry, Taylor County, Florida, at the age of 71."
-  ]
-},
+  {
+    "id": "connie-mack-sullivan-1943",
+    "first_name": "Connie",
+    "middle_name": "Mack",
+    "last_name": "Sullivan",
+    "family_lines": [
+      "herrin"
+    ],
+    "birth_date": "1943-01-09",
+    "birth_year": 1943,
+    "birth_place": "Lafayette County, Florida, United States",
+    "death_date": "2014-09-23",
+    "death_year": 2014,
+    "death_place": "Perry, Taylor County, Florida, United States",
+    "father": "hope-wayland-sullivan-1920",
+    "mother": "ida-mae-herrin-1922",
+    "spouses": [],
+    "biography": [
+      "Connie Mack Sullivan was born on January 9, 1943, in Lafayette County, Florida, the son of Hope Wayland Sullivan and Ida Mae \"Shorty\" Herrin.",
+      "The 1945 Florida State Population Census records Connie at the age of two, living with his parents and younger brother Billy John in the Airline precinct of Lafayette County. The family's mailing address was Mayo, Florida, Route 2. His father was employed as a laborer.",
+      "The 1950 United States Federal Census records Connie as Connie M. Sullivan, age seven, residing with his parents and siblings in the household of his paternal grandfather, John Manning Sullivan, in Lafayette County.",
+      "Connie joined the United States Navy in 1961 and completed 20 years of military service, attaining the rank and rating of Senior Chief Aviation Electronics Technician (ATCS). His military career included service during the Vietnam War.",
+      "During his naval career, Connie received numerous awards and decorations, including the Navy Unit Commendation, Navy \"E\" Ribbon, five Good Conduct awards, National Defense Service Medal, Vietnam Service Medal with three service stars, Sea Service Deployment Ribbon, Republic of Vietnam Gallantry Cross unit citation, and Republic of Vietnam Campaign Medal.",
+      "Connie earned an Associate of Science degree in Electrical Engineering in Corpus Christi, Texas.",
+      "Family tree records identify Shirley Ann Bragg as Connie's spouse and the mother of his two children, Dennis Lawrence \"Dino\" Sullivan, born in 1966, and Connie Ann Sullivan, born in 1969. The date and location of their marriage have not yet been established.",
+      "On October 10, 1980, Connie married Donna Lee Snyder in Baker County, Florida. Donna was also recorded under the surname Miller in the Florida marriage index.",
+      "Following his retirement from the United States Navy, Connie settled in Perry, Taylor County, Florida, in 1981 and entered the cattle business. His obituary described him as one of the last of the free-range cowboys, reflecting his involvement in Florida's traditional cattle industry.",
+      "Connie and Donna divorced on December 31, 1985, in Jefferson County, Florida. On June 20, 1987, he married Theresa Darlene Odom in Taylor County, Florida. Their marriage ended in divorce on November 19, 1987, also in Taylor County.",
+      "Connie's obituary identifies Donna Sullivan as his surviving wife, suggesting that he may have subsequently remarried Donna Lee Snyder. A record confirming this possible remarriage has not yet been located.",
+      "Connie was a member of the American Legion in Steinhatchee, Florida, and attended Blue Creek Baptist Church.",
+      "Connie died at his home in Perry on September 23, 2014, at the age of 71. He was survived by his wife Donna, his daughter Connie Ann Brunson, Joe Rodriguez, whom his obituary described as his self-adopted son, two stepdaughters, Stacey Cruse and Amy Knowles, eight grandchildren, and five great-grandchildren. His son Dennis Lawrence \"Dino\" Sullivan preceded him in death.",
+      "A memorial service was scheduled for September 26, 2014, at the First Baptist Church on Center Street in Perry. Beggs Funeral Home, Perry Chapel, handled the funeral arrangements.",
+      "His military gravestone bears the inscription ATCS US NAVY VIETNAM, commemorating his naval career and service during the Vietnam War."
+    ]
+  },
 
 {
   "id": "michael-paul-sullivan-1947",
@@ -5705,8 +5718,89 @@
     "Chere survived Clem, who died on November 23, 2021, approximately 43 years after their marriage.",
     "Chere died on September 10, 2026, in Graceville, Jackson County, Florida, at the age of 82. She was buried at New Hope Assembly of God Church Cemetery, where her husband was also buried."
     ]
+},
+
+{
+  "id": "john-manning-sullivan-1871",
+  "first_name": "John",
+  "middle_name": "Manning",
+  "last_name": "Sullivan",
+  "family_lines": [
+    "herrin"
+  ],
+  "birth_date": "1871-06-01",
+  "birth_year": 1871,
+  "birth_place": "Mayo, Lafayette County, Florida, United States",
+  "death_date": "1958-02-11",
+  "death_year": 1958,
+  "death_place": "Lafayette County, Florida, United States",
+  "father": null,
+  "mother": null,
+  "spouses": ["maria-arzada-boyd-1878"],
+  "biography": [
+    "John Manning Sullivan was born on June 1, 1871, in Mayo, Lafayette County, Florida, the son of John Sullivan and Julia Ann Coody.",
+    "On October 7, 1896, at the age of 25, John married Maria Arzada Boyd, the 18-year-old daughter of Benjamin Boyd and Sarah Sapp. Both were residents of Lafayette County, Florida. Their original marriage license identifies them as John M. Sullivan and Zadar Boyd.",
+    "Their marriage license was issued by Lafayette County Judge Paul Hatch at the courthouse in Mayo. The marriage was performed that same day by G. N. Trawick, Minister of the Gospel, and officially recorded on October 24, 1896, in Marriage Record Book G, page 148.",
+    "Their children included Hope Wayland Sullivan, who married Ida Mae \"Shorty\" Herrin, connecting the Sullivan and Herrin families.",
+    "The 1945 Florida State Population Census records John and Arzada living in the Airline precinct of Lafayette County, Florida, with a mailing address of Mayo, Route 2. John was recorded as 74 years old, employed as a farmer, and having a third-grade education. Their son Hope and his family were enumerated immediately following their household.",
+    "The 1950 United States Federal Census records John living in Lafayette County, Florida, in a multigenerational household that included his son Hope Wayland Sullivan, daughter-in-law Ida Mae Herrin, and grandchildren.",
+    "John died on February 11, 1958, in Lafayette County, Florida, at the age of 86, more than 61 years after his marriage to Arzada. He was buried at Airline Baptist Church Cemetery near Mayo.",
+    "John and Arzada share a granite gravestone bearing the Sullivan surname and the inscription, \"They leave only precious memories.\""
+  ]
+},
+
+{
+  "id": "maria-arzada-boyd-1878",
+  "first_name": "Maria",
+  "middle_name": "Arzada",
+  "last_name": "Boyd",
+  "family_lines": [
+    "herrin"
+  ],
+  "birth_date": "1878-05-05",
+  "birth_year": 1878,
+  "birth_place": "Mayo, Lafayette County, Florida, United States",
+  "death_date": "1965-10-27",
+  "death_year": 1965,
+  "death_place": "Gadsden County, Florida, United States",
+  "father": null,
+  "mother": null,
+  "spouses": [
+    "john-manning-sullivan-1871"
+  ],
+  "biography": [
+    "Maria Arzada Boyd was born on May 5, 1878, in Mayo, Lafayette County, Florida, the daughter of Benjamin Boyd and Sarah Sapp.",
+    "On October 7, 1896, at the age of 18, Arzada married John Manning Sullivan, the 25-year-old son of John Sullivan and Julia Ann Coody. Their marriage license identifies her as Zadar Boyd. Both were residents of Lafayette County, Florida.",
+    "Their marriage was performed by G. N. Trawick, Minister of the Gospel, and was officially recorded on October 24, 1896, in Lafayette County Marriage Record Book G, page 148.",
+    "Their children included Hope Wayland Sullivan, born on September 12, 1920, who later married Ida Mae \"Shorty\" Herrin. Hope's gravestone identifies his parents as John M. Sullivan and Arzada Boyd Sullivan.",
+    "The 1945 Florida State Population Census records Arzada living with her husband John in the Airline precinct of Lafayette County, Florida, with a mailing address of Mayo, Route 2. She was recorded as 65 years old, a housewife, and having a sixth-grade education. Their son Hope and his family were enumerated immediately following their household.",
+    "The 1950 United States Federal Census records Maria living with her husband in Lafayette County, Florida. Their household also included their son Hope, daughter-in-law Ida Mae Herrin, and grandchildren.",
+    "Arzada's husband John died on February 11, 1958, more than 61 years after their marriage. She survived him by more than seven years.",
+    "Maria Arzada Boyd Sullivan died on October 27, 1965, in Gadsden County, Florida, at the age of 87. She was buried beside her husband at Airline Baptist Church Cemetery near Mayo.",
+    "Their shared gravestone identifies her as Arzada and bears the inscription, \"They leave only precious memories.\""
+  ]
+},
+{
+  "id": "billy-john-sullivan-1944",
+  "first_name": "Billy",
+  "middle_name": "John",
+  "last_name": "Sullivan",
+  "family_lines": [
+    "herrin"
+  ],
+  "profile_photo": null,
+  "birth_date": null,
+  "birth_year": 1944,
+  "birth_place": null,
+  "death_date": null,
+  "death_year": null,
+  "death_place": null,
+  "father": "hope-wayland-sullivan-1920",
+  "mother": "ida-mae-herrin-1922",
+  "spouses": [],
+  "biography": [
+    "Billy John Sullivan was born in 1944, the son of Hope Wayland Sullivan and Ida Mae Herrin."
+  ]
 }
-
-
 
 ]

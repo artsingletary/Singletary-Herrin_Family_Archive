@@ -1987,6 +1987,17 @@
     "date": null,
     "location": null,
     "photographer": null
+},
+{
+    "id": "john-manning-sullivan-and-maria-arzada-boyd-grave",
+    "file": "john_manning_sullivan_maria_arzada_boyd_grave.jpg",
+    "type": "grave",
+    "caption": "Grave marker of John Manning Sullivan and Maria Arzada Boyd Sullivan.",
+    "people": [
+        "john-manning-sullivan-1871",
+        "maria-arzada-boyd-1878"
+    ],
+    "location": "Airline Cemetery, Mayo, Lafayette County, Florida"
 }
 
 

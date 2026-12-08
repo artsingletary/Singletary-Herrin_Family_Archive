@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>John Manning Sullivan | Singletary-Herrin Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="../reunions.html">Reunions</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>John Manning Sullivan</h1>
+
+
+            <p><strong>1871–1958</strong></p>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        June 1, 1871
+
+
+
+                        — Mayo, Lafayette County, Florida, United States
+
+                </p>
+
+
+
+
+                 <p>
+                    <strong>Died:</strong>
+                    February 11, 1958
+
+
+                        — Lafayette County, Florida, United States
+
+                 </p>
+
+
+
+                <p>
+                    <strong>Buried:</strong>
+                    <a href="../cemeteries/airline-cemetery.html">
+                        Airline Cemetery
+                    </a>
+                    — Mayo,
+                    Lafayette County,
+                    Florida
+                </p>
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+
+
+
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="maria-arzada-boyd-1878.html">
+                              Maria Arzada Boyd
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+                <h3>Children</h3>
+
+                <ul>
+
+
+
+                        <li>
+                            <a href="hope-wayland-sullivan-1920.html">
+                                Hope Wayland Sullivan
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+                <p>No military service information has been added.</p>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>John Manning Sullivan was born on June 1, 1871, in Mayo, Lafayette County, Florida, the son of John Sullivan and Julia Ann Coody.</p>
+
+                 <p>On October 7, 1896, at the age of 25, John married Maria Arzada Boyd, the 18-year-old daughter of Benjamin Boyd and Sarah Sapp. Both were residents of Lafayette County, Florida. Their original marriage license identifies them as John M. Sullivan and Zadar Boyd.</p>
+
+                 <p>Their marriage license was issued by Lafayette County Judge Paul Hatch at the courthouse in Mayo. The marriage was performed that same day by G. N. Trawick, Minister of the Gospel, and officially recorded on October 24, 1896, in Marriage Record Book G, page 148.</p>
+
+                 <p>Their children included Hope Wayland Sullivan, who married Ida Mae "Shorty" Herrin, connecting the Sullivan and Herrin families.</p>
+
+                 <p>The 1945 Florida State Population Census records John and Arzada living in the Airline precinct of Lafayette County, Florida, with a mailing address of Mayo, Route 2. John was recorded as 74 years old, employed as a farmer, and having a third-grade education. Their son Hope and his family were enumerated immediately following their household.</p>
+
+                 <p>The 1950 United States Federal Census records John living in Lafayette County, Florida, in a multigenerational household that included his son Hope Wayland Sullivan, daughter-in-law Ida Mae Herrin, and grandchildren.</p>
+
+                 <p>John died on February 11, 1958, in Lafayette County, Florida, at the age of 86, more than 61 years after his marriage to Arzada. He was buried at Airline Baptist Church Cemetery near Mayo.</p>
+
+                 <p>John and Arzada share a granite gravestone bearing the Sullivan surname and the inscription, "They leave only precious memories."</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                 <p>No additional photographs have been added.</p>
+
+
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Grave &amp; Burial</h2>
+
+            <div class="photo-gallery">
+
+
+
+                    <figure class="gallery-photo">
+
+                        <img
+                            src="https://d19qead08pko0m.cloudfront.net/photos/john_manning_sullivan_maria_arzada_boyd_grave.jpg"
+                            alt="Grave marker of John Manning Sullivan and Maria Arzada Boyd Sullivan."
+                        >
+
+
+
+                            <figcaption>
+                                Grave marker of John Manning Sullivan and Maria Arzada Boyd Sullivan.
+
+
+                                    <br>
+                                    Airline Cemetery, Mayo, Lafayette County, Florida
+
+
+                            </figcaption>
+
+
+
+                    </figure>
+
+
+
+            </div>
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+             <ol>
+
+
+
+                    <li>
+
+                        <strong>1896 Marriage License and Register — John Manning Sullivan and Maria Arzada Boyd</strong>
+
+
+                            <br>
+                            Type: Marriage Record
+
+
+
+                            <p>
+                                 John M. Sullivan and Zadar Boyd were married on October 7, 1896, by G. N. Trawick, Minister of the Gospel. The marriage license was issued by County Judge Paul Hatch in Mayo on the same date and filed and recorded on October 24, 1896, in Lafayette County Marriage Record Book G, page 148.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Lafayette County, Florida, United States
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Marriage date and location, Residence of both parties in Lafayette County, Recorded name variation of Zadar Boyd
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+
+
+                                    <a href="https://d19qead08pko0m.cloudfront.net/documents/1896_marriage_license_john_manning_sullivan_maria_arzada_boyd_cover.jpg" target="_blank">
+                                        View Page 1
+                                    </a>
+
+
+                                        |
+
+
+
+
+                                    <a href="https://d19qead08pko0m.cloudfront.net/documents/1896_marriage_license_john_manning_sullivan_maria_arzada_boyd.jpg" target="_blank">
+                                        View Page 2
+                                    </a>
+
+
+                                        |
+
+
+
+
+                                    <a href="https://d19qead08pko0m.cloudfront.net/documents/1896_marriage_register_john_manning_sullivan_maria_arzada_boyd.jpg" target="_blank">
+                                        View Page 3
+                                    </a>
+
+
+
+
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1945 Florida State Census — Singletary and Sullivan Families</strong>
+
+
+                            <br>
+                            Type: State Census
+
+
+
+                            <p>
+                                 The 1945 Florida State Population Census documents four related households of the Singletary and Sullivan families in the Airline precinct of Lafayette County, Florida, with mailing addresses recorded as Mayo, Route 2.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Airline, Precinct No. 3, Lafayette County, Florida, United States
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Residence in Lafayette County in 1945, Household composition, Reported ages and birthplaces, Educational attainment, Civilian occupations and military service
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1945_florida_census_dewey_ollie_singletary.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1950 United States Federal Census — Singletary, Sullivan and Simpson Families</strong>
+
+
+                            <br>
+                            Type: United States Census
+
+
+
+                            <p>
+                                 Enumeration District 34-4, Sheets 2 and 3, documenting six related households of the Singletary, Sullivan and Simpson families in Lafayette County, Florida.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Lafayette County, Florida, United States
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Residence in Lafayette County in 1950, Household composition and family relationships, Reported ages and birthplaces, Employment and occupations
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+
+
+                                    <a href="https://d19qead08pko0m.cloudfront.net/documents/1950_census_lafayette_county_ed_34-4_sheet_02.jpg" target="_blank">
+                                        View Page 1
+                                    </a>
+
+
+                                        |
+
+
+
+
+                                    <a href="https://d19qead08pko0m.cloudfront.net/documents/1950_census_dewey_ollie_singletary.jpg" target="_blank">
+                                        View Page 2
+                                    </a>
+
+
+
+
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+        </ol>
+
+
+    </section>
+
+
+
+
+    </main>
+
+    <footer>
+        Singletary-Herrin Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
