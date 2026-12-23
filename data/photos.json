@@ -1998,21 +1998,25 @@
         "maria-arzada-boyd-1878"
     ],
     "location": "Airline Cemetery, Mayo, Lafayette County, Florida"
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+},
+  {
+    "id": "shirley-lee-proveau-gravestone",
+    "file": "shirley_lee_proveau_gravestone.jpg",
+    "type": "grave",
+    "caption": "Gravestone of Shirley Lee Mathis Proveau (September 27, 1915 – October 20, 1949) at Stonewall Cemetery, Lee, Madison County, Florida.",
+    "people": [
+      "shirley-lee-mathis-1915"
+    ],
+    "location": "Stonewall Cemetery, Lee, Madison County, Florida"
+  },
+  {
+    "id": "willie-proveau-gravestone",
+    "file": "willie_proveau_gravestone.jpg",
+    "type": "grave",
+    "caption": "Gravestone of Willie Proveau (May 8, 1908 – February 7, 1978) at Stonewall Cemetery, Lee, Madison County, Florida.",
+    "people": [
+      "willie-proveau-1908"
+    ],
+    "location": "Stonewall Cemetery, Lee, Madison County, Florida"
+  }
 ]

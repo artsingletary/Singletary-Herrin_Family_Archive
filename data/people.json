@@ -1581,7 +1581,22 @@
     "birth_year": 1917,
     "death_year": 1995,
     "father": "daniel-m-mathis",
-    "mother": "mary-frances-darling"
+    "mother": "mary-frances-darling",
+    "birth_place": "Mayo, Lafayette County, Florida, United States",
+    "spouses": [
+      "john-sapp-1911"
+    ],
+    "biography": [
+      "Jessie Mae Mathis was born around 1917 in Mayo, Lafayette County, Florida, the daughter of Daniel M. Mathis and Mary Frances Darling. Her marriage application identifies Mayo as her birthplace.",
+      "In the 1920 United States Federal Census, Jessie was recorded at age two in her parents' household in Lafayette County, Florida.",
+      "The 1930 United States Federal Census recorded Jessie M. Mathis, aged 11, living with her parents, siblings Claude, Roy and Shirley, and maternal grandfather Everett Darling in Lafayette County.",
+      "Jessie was again recorded in the Mathis family household in the 1935 Florida State Census, at the reported age of 17.",
+      "On October 11, 1936, Jessie married John Sapp in Madison, Madison County, Florida. Their marriage certificate and the county marriage register confirm that the license was issued, the marriage performed, and the certificate returned on the same day. The marriage was recorded in Marriage Book 10, page 364, certificate number 18610.",
+      "The marriage application records Jessie as 21 years old, an age inconsistent with her reported ages in the census records. The application also appears to bear a 1935 date, although the marriage certificate and register both establish the marriage date as October 11, 1936. These discrepancies remain unresolved.",
+      "Jessie was identified as Mrs. Jessie Sapp of Live Oak, Florida, in the October 1949 obituary of her sister Shirley Lee Mathis Proveau.",
+      "In the 1950 United States Federal Census, Jessie Mae Sapp, aged 33, was living on a farm in Suwannee County, Florida, with her husband John Sapp and his widowed mother Claudia. Jessie was recorded as a farm helper.",
+      "Jessie died in 1995. Her exact birth and death dates and burial location have not yet been established."
+    ]
   },
   {
     "id": "john-mathis-1879",
@@ -1871,7 +1886,25 @@
     "birth_year": 1915,
     "death_year": 1949,
     "father": "daniel-m-mathis",
-    "mother": "mary-frances-darling"
+    "mother": "mary-frances-darling",
+    "birth_date": "1915-09-27",
+    "birth_place": "Lafayette County, Florida, United States",
+    "death_date": "1949-10-20",
+    "death_place": "Leesburg, Lake County, Florida, United States",
+    "biography": [
+      "Shirley Lee Mathis was born on September 27, 1915, in Lafayette County, Florida, the daughter of Daniel M. Mathis and Mary Frances Darling. She grew up in the Mathis family household in Lafayette County.",
+      "In the 1920 United States Federal Census, Shirley was recorded in her parents' household in Lafayette County, Florida, alongside her seven siblings. She was listed as six years old.",
+      "The 1930 United States Federal Census recorded Shirley L. Mathis, aged 13, living with her parents in the Arline precinct of Lafayette County. Her brothers Claude and Roy, her sister Jessie, and her maternal grandfather Everett Darling also resided in the household.",
+      "Shirley was again recorded in the Mathis family household in the 1935 Florida State Census, at the reported age of 19. Although her ages vary among the census records, her gravestone records her birth date as September 27, 1915.",
+      "On May 6, 1936, Shirley married Willie Proveau in Lee, Madison County, Florida. Their marriage certificate identifies the groom as Willie Provau and is recorded in Marriage Book 10, page 249, certificate number 8833. According to her obituary, Shirley moved from Mayo to Leesburg around 1937. She was a member of the Baptist Church.",
+      "Shirley died on October 20, 1949, at a hospital in Leesburg, Lake County, Florida, following a brief illness. She was 34 years old. Her obituary was published in The Tampa Tribune on October 21, 1949, page 2.",
+      "Her obituary identified her surviving husband, Will Proveau, and daughter, Jean Proveau, of Leesburg; brothers Frank Mathis of Perry, Roy Mathis of Mayo, Glover Mathis of Miami, and Rubin Ellis Mathis of Foley; and sisters Jessie Mae Mathis Sapp of Live Oak and Lela Mae Mathis Singletary of Mayo.",
+      "Willie's 1978 obituary identifies his surviving daughter as Janice Proveau. Whether Jean and Janice refer to the same individual has not yet been established.",
+      "Shirley is buried at Stonewall Cemetery in Lee, Madison County, Florida. Her gravestone bears the name Shirley Lee Proveau and records her birth and death dates."
+    ],
+    "spouses": [
+      "willie-proveau-1908"
+    ]
   },
   {
     "id": "eller-matthews-1907",
@@ -5801,6 +5834,52 @@
   "biography": [
     "Billy John Sullivan was born in 1944, the son of Hope Wayland Sullivan and Ida Mae Herrin."
   ]
-}
-
+},
+  {
+    "id": "willie-proveau-1908",
+    "first_name": "Willie",
+    "last_name": "Proveau",
+    "family_lines": [
+      "singletary"
+    ],
+    "birth_date": "1908-05-08",
+    "birth_year": 1908,
+    "birth_place": "Echols County, Georgia, United States",
+    "death_date": "1978-02-07",
+    "death_year": 1978,
+    "death_place": "Lee, Madison County, Florida, United States",
+    "spouses": [
+      "shirley-lee-mathis-1915"
+    ],
+    "biography": [
+      "Willie Proveau was born in Echols County, Georgia, in May 1908. His gravestone records his birth date as May 8, 1908, while the Social Security Death Index records May 9, 1908. The gravestone date is retained pending additional evidence.",
+      "On May 6, 1936, Willie married Shirley Lee Mathis, daughter of Daniel M. Mathis and Mary Frances Darling, in Lee, Madison County, Florida. Their marriage certificate records his surname as Provau. The marriage was recorded in Marriage Book 10, page 249, under certificate number 8833.",
+      "Willie and Shirley resided in Leesburg, Lake County, Florida. During his years in Leesburg, Willie was employed by the Florida Road Department for seventeen years. He also worked for the City of Leesburg in the orange groves.",
+      "Willie was widowed on October 20, 1949, when Shirley died following a brief illness at the age of 34. Her obituary identified her husband as Will Proveau and her daughter as Jean Proveau.",
+      "According to his obituary, Willie relocated to Lee, Madison County, Florida, around 1968, where he spent approximately the last ten years of his life. He was a Methodist.",
+      "Willie died at his home in Lee on February 7, 1978, at the age of 69 following a long illness. His obituary identified his surviving daughter as Miss Janice Proveau of Lee and his sisters as Mrs. Hubert Jamison of Valdosta, Georgia, and Mrs. Susan DeLoach of Statenville, Georgia.",
+      "The difference between the names Jean and Janice in Shirley's and Willie's respective obituaries remains unresolved.",
+      "Family research also identifies Laura Proveau as Willie's sister. The witnesses on his marriage certificate appear to be Cherry Proveau and Laura Sealy. Their identities and relationships require additional confirmation.",
+      "Funeral services were scheduled at Beggs Chapel in Madison, with arrangements handled by T. J. Beggs Jr. & Sons Funeral Home. Willie was buried at Stonewall Cemetery in Lee, Madison County, Florida, where Shirley was also buried."
+    ]
+  },
+  {
+    "id": "john-sapp-1911",
+    "first_name": "John",
+    "last_name": "Sapp",
+    "family_lines": [
+      "singletary"
+    ],
+    "birth_year": 1911,
+    "birth_place": "Dowling Park, Suwannee County, Florida, United States",
+    "spouses": [
+      "jessie-mae-mathis-1917"
+    ],
+    "biography": [
+      "John Sapp was born in Florida around 1911. His marriage application identifies Dowling Park, Florida, as both his birthplace and residence. He was employed as a farmer and reported that he had not previously married.",
+      "On October 11, 1936, John married Jessie Mae Mathis, daughter of Daniel M. Mathis and Mary Frances Darling, in Madison, Madison County, Florida. The marriage was performed by J. W. Kinsey and recorded in Marriage Book 10, page 364, certificate number 18610.",
+      "The 1950 United States Federal Census recorded John Sapp, aged 39, living on a farm in Suwannee County, Florida, with his wife Jessie Mae, aged 33, and his widowed mother Claudia, aged 70. All three were born in Florida. John was recorded as a farmer and Jessie as a farm helper.",
+      "John's middle initial appears to be H in the 1950 census, although his marriage records identify him simply as John Sapp. His full middle name, exact birth date, father's identity, mother's maiden name, death information and burial location have not yet been established."
+    ]
+  }
 ]

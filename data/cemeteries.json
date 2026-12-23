@@ -1999,6 +1999,35 @@
             "findagrave_url": "https://www.findagrave.com/memorial/306943680"
         }
     ]
-}
-
+},
+  {
+    "id": "stonewall-cemetery",
+    "name": "Stonewall Cemetery",
+    "city": "Lee",
+    "county": "Madison",
+    "state": "Florida",
+    "address": "",
+    "latitude": 30.4139,
+    "longitude": -83.2917,
+    "description": "Stonewall Cemetery is located near Lee in Madison County, Florida.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/72665/stonewall-cemetery",
+    "burials": [
+      {
+        "person_id": "shirley-lee-mathis-1915",
+        "name": "Shirley Lee Mathis Proveau",
+        "last_name": "Proveau",
+        "years": "1915–1949",
+        "findagrave_url": "https://www.findagrave.com/memorial/64673340/shirley-lee-proveau",
+        "note": "Great Grandaunt"
+      },
+      {
+        "person_id": "willie-proveau-1908",
+        "name": "Willie Proveau",
+        "last_name": "Proveau",
+        "years": "1908–1978",
+        "findagrave_url": "https://www.findagrave.com/memorial/64595713/willie-proveau",
+        "note": "Husband of Great Grandaunt"
+      }
+    ]
+  }
 ]
