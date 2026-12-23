@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>John Richard Sapp | Singletary-Herrin Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="../reunions.html">Reunions</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>John Richard Sapp</h1>
+
+
+            <p><strong>1876–1944</strong></p>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        1876
+
+
+
+                </p>
+
+
+
+
+
+
+                <p>
+                    <strong>Buried:</strong>
+                    <a href="../cemeteries/mount-gilead-baptist-church-cemetery.html">
+                        Mount Gilead Baptist Church Cemetery
+                    </a>
+                    — Falmouth,
+                    Suwannee County,
+                    Florida
+                </p>
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+
+
+
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="claudia-b-mixon-1878.html">
+                              Claudia B. Mixon
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+                <h3>Children</h3>
+
+                <ul>
+
+
+
+                        <li>
+                            <a href="john-sapp-1911.html">
+                                John Hazel Sapp
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+                <p>No military service information has been added.</p>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>John Richard Sapp was born around 1876, according to his cemetery memorial. The 1920 census records his birthplace as Florida.</p>
+
+                 <p>On December 21, 1896, John married Claudie B. Mixon in Suwannee County, Florida. Their marriage license and certificate document the marriage.</p>
+
+                 <p>The 1920 United States Federal Census recorded John R. Sapp and his wife in Madison County, Florida, with their household including Tuston, Clyde, Virgie, John and Sam Sapp.</p>
+
+                 <p>John was identified by his full name as the father of John H. Sapp on his son's October 1940 draft registration. At that time, he was residing in Tampa, Hillsborough County, Florida.</p>
+
+                 <p>His cemetery memorial records his death in 1944 and burial at Mount Gilead Baptist Church Cemetery in Falmouth, Suwannee County, Florida.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                 <p>No additional photographs have been added.</p>
+
+
+
+        </section>
+
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+             <ol>
+
+
+
+                    <li>
+
+                        <strong>1896 Marriage of John Sapp and Claudia B. Mixon</strong>
+
+
+                            <br>
+                            Type: marriage
+
+
+
+                            <p>
+                                 Original Suwannee County marriage license and certificate documenting the marriage of John Sapp and Claudie B. Mixon on December 21, 1896. The license was issued at Live Oak. The precise ceremony location within Suwannee County is not specified.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Suwannee County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Marriage date, Marriage relationship, Claudia's maiden name
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1896_john_sapp_claudia_mixon_marriage_certificate.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1920 U.S. Federal Census — John Richard Sapp Family</strong>
+
+
+                            <br>
+                            Type: census
+
+
+
+                            <p>
+                                 1920 United States Federal Census, Madison County, Florida, Macedonia, Enumeration District 113, sheet 1B, dwelling 9, family 11, lines 51–57. Household: John R. Sapp (45), wife Clara (38), and children Tuston (18), Clyde (14), Virgie (10), John (7), and Sam (5). All were recorded as born in Florida. The wife's given name appears to be Clara; the transcription of Tuston's given name is also tentative. Comparison with Claudia's 1962 obituary supports the identification of this family.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Macedonia, Madison County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Parent-child relationships, Family household, Residence in Madison County, John Hazel Sapp's reported childhood age
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1920_john_richard_sapp_family_census.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+        </ol>
+
+
+    </section>
+
+
+
+
+    </main>
+
+    <footer>
+        Singletary-Herrin Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

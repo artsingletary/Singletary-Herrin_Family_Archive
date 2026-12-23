@@ -1874,13 +1874,13 @@
         "id": "1940-daniel-m-mathis-family-census",
         "file": "1940_daniel_m_mathis_family_census.jpg",
         "title": "1940 U.S. Federal Census — Daniel M. Mathis Family",
-        "description": "1940 United States Federal Census, Lafayette County, Florida, Enumeration District 34-4, sheet 9A, enumerated April 17, 1940. Lines 30–34 record Daniel M. Mathis (65), his wife Mary Frances Darling Mathis (58), their son Roy Eugene Mathis (28), their son-in-law John Sapp (28), and their daughter Jessie Mae Mathis Sapp (22). Also appearing on the same census page are Joseph Henry Mathis (10) and Honorine Virginia Mathis (7), children of Daniel and Mary's son Frank Mathis.",
+        "description": "1940 United States Federal Census, Lafayette County, Florida, 3rd District, Enumeration District 34-4, sheet 9A, household 157, lines 30–36, enumerated April 17, 1940. Household: Daniel M. Mathis (65), wife Mary Frances Darling Mathis (58), son Roy Eugene Mathis (28), son-in-law John Sapp (28), daughter Jessie Mae Mathis Sapp (22), grandson Joseph Henry Mathis (10), and granddaughter Honorine Virginia Mathis (7). Daniel was a farmer. Roy and John were employed in road work through the WPA. Joseph and Honorine were children of Daniel and Mary's son Frank Mathis.",
         "type": "census",
         "people": [
             "daniel-m-mathis",
             "mary-frances-darling",
             "roy-eugene-mathis-1909",
-            "john-sapp",
+            "john-sapp-1911",
             "jessie-mae-mathis-1917",
             "joseph-henry-mathis-1930",
             "honorine-virginia-mathis-1932"
@@ -1888,7 +1888,7 @@
         "family_lines": [
             "singletary"
         ],
-        "date": "1940"
+        "date": "1940-04-17"
     },
     {
         "id": "william-levi-herrin-family-1940-census",
@@ -6433,7 +6433,8 @@
     "title": "1950 U.S. Federal Census — John Sapp Family",
     "people": [
       "john-sapp-1911",
-      "jessie-mae-mathis-1917"
+      "jessie-mae-mathis-1917",
+      "claudia-b-mixon-1878"
     ],
     "family_lines": [
       "singletary"
@@ -6450,6 +6451,129 @@
     ],
     "documents": [
       "1950_john_sapp_family.jpg"
+    ]
+  },
+  {
+    "id": "1896-marriage-john-sapp-claudia-mixon",
+    "type": "marriage",
+    "title": "1896 Marriage of John Sapp and Claudia B. Mixon",
+    "people": [
+      "john-richard-sapp-1876",
+      "claudia-b-mixon-1878"
+    ],
+    "family_lines": [
+      "singletary"
+    ],
+    "date": "1896-12-21",
+    "location": "Suwannee County, Florida",
+    "description": "Original Suwannee County marriage license and certificate documenting the marriage of John Sapp and Claudie B. Mixon on December 21, 1896. The license was issued at Live Oak. The precise ceremony location within Suwannee County is not specified.",
+    "supports": [
+      "Marriage date",
+      "Marriage relationship",
+      "Claudia's maiden name"
+    ],
+    "documents": [
+      "1896_john_sapp_claudia_mixon_marriage_certificate.jpg"
+    ]
+  },
+  {
+    "id": "1920-john-richard-sapp-family-census",
+    "type": "census",
+    "title": "1920 U.S. Federal Census — John Richard Sapp Family",
+    "people": [
+      "john-richard-sapp-1876",
+      "claudia-b-mixon-1878",
+      "john-sapp-1911"
+    ],
+    "family_lines": [
+      "singletary"
+    ],
+    "date": "1920-02-02",
+    "location": "Macedonia, Madison County, Florida",
+    "description": "1920 United States Federal Census, Madison County, Florida, Macedonia, Enumeration District 113, sheet 1B, dwelling 9, family 11, lines 51–57. Household: John R. Sapp (45), wife Clara (38), and children Tuston (18), Clyde (14), Virgie (10), John (7), and Sam (5). All were recorded as born in Florida. The wife's given name appears to be Clara; the transcription of Tuston's given name is also tentative. Comparison with Claudia's 1962 obituary supports the identification of this family.",
+    "supports": [
+      "Parent-child relationships",
+      "Family household",
+      "Residence in Madison County",
+      "John Hazel Sapp's reported childhood age"
+    ],
+    "documents": [
+      "1920_john_richard_sapp_family_census.jpg"
+    ]
+  },
+  {
+    "id": "1940-john-h-sapp-wwii-draft-registration",
+    "type": "military",
+    "title": "1940 World War II Draft Registration — John H. Sapp",
+    "people": [
+      "john-sapp-1911"
+    ],
+    "family_lines": [
+      "singletary"
+    ],
+    "date": "1940-10-16",
+    "location": "Tampa, Hillsborough County, Florida",
+    "description": "World War II Selective Service registration card for John H. Sapp, completed October 16, 1940. John reported his birth date as November 14, 1911, and his birthplace as Suwannee, Florida. His residence was 3010 14th Avenue, Tampa. He identified his father, John Richard Sapp, residing at 3014 14th Avenue, Tampa, as his contact. The registration birth year differs from the 1912 year on his gravestone. This record does not establish military service.",
+    "supports": [
+      "Middle initial",
+      "Reported birth date and birthplace",
+      "Father's full name",
+      "Residence in Tampa",
+      "World War II draft registration"
+    ],
+    "documents": [
+      "1940_john_h_sapp_wwii_draft_registration.jpg"
+    ]
+  },
+  {
+    "id": "1962-claudia-b-mixon-sapp-tusten-sapp-obituary",
+    "type": "obituary",
+    "title": "1962 Obituary of Claudia B. Sapp and Tusten Sapp",
+    "people": [
+      "claudia-b-mixon-1878"
+    ],
+    "family_lines": [
+      "singletary"
+    ],
+    "date": "1962-03-23",
+    "location": "Live Oak, Suwannee County, Florida",
+    "newspaper": "The Florida Times-Union",
+    "page": "7",
+    "description": "Joint obituary of Mrs. Claudia B. Sapp and her son Tusten Sapp, attributed to The Florida Times-Union, March 23, 1962, page 7, based on the supplied image filename. Claudia died March 22 at a hospital in Live Oak, aged 83. Tusten died the preceding Monday in Tampa, aged 68. Survivors included daughter Virgie Head of Tampa and sons John of Largo, Sam of Tampa and Clyde of Live Oak. The funeral location is printed as Mount Village Baptist Church.",
+    "supports": [
+      "Claudia's death date and place",
+      "Names of her children",
+      "Children's residences in 1962",
+      "Death of Tusten Sapp"
+    ],
+    "documents": [
+      "1962_claudia_b_mixon_sapp_tusten_sapp_obituary.jpg"
+    ]
+  },
+  {
+    "id": "1977-john-hazel-sapp-obituary",
+    "type": "obituary",
+    "title": "1977 Obituary of John Hazel Sapp",
+    "people": [
+      "john-sapp-1911"
+    ],
+    "family_lines": [
+      "singletary"
+    ],
+    "date": "1977-01-15",
+    "location": "Clearwater, Pinellas County, Florida",
+    "newspaper": "St. Petersburg Times",
+    "page": "49",
+    "description": "Obituary of John H. Sapp, attributed to the St. Petersburg Times, January 15, 1977, page 49, based on the supplied image filename. John died January 14, 1977, aged 64. He was a resident of 6201 148th Avenue North, Clearwater, and was reported to have been born in Live Oak. He had moved to the area approximately 18 years earlier and worked as a truck driver for the Pinellas County Highway Division. Survivors included his wife Alice B. and brother Clyde of Live Oak.",
+    "supports": [
+      "Death date and reported age",
+      "Residence and birthplace",
+      "Employment",
+      "Subsequent marriage to Alice B.",
+      "Brother Clyde Sapp"
+    ],
+    "documents": [
+      "1977_john_hazel_sapp_obituary.jpg"
     ]
   }
 ]

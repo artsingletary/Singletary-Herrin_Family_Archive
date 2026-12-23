@@ -2018,5 +2018,25 @@
       "willie-proveau-1908"
     ],
     "location": "Stonewall Cemetery, Lee, Madison County, Florida"
+  },
+  {
+    "id": "john-hazel-sapp-gravestone",
+    "file": "john_hazel_sapp_gravestone.jpg",
+    "type": "grave",
+    "caption": "Shared gravestone of John Hazel Sapp and Alice B. Sapp at Largo City Cemetery, Largo, Pinellas County, Florida. John's inscribed years are 1912–1977.",
+    "people": [
+        "john-sapp-1911"
+    ],
+    "location": "Largo City Cemetery, Largo, Pinellas County, Florida"
+},
+  {
+    "id": "jessie-mae-sapp-gravestone",
+    "file": "jessie_mae_sapp_gravestone.jpg",
+    "type": "grave",
+    "caption": "Gravestone of Jessie Mae Mathis Sapp at Mount Gilead Baptist Church Cemetery, Falmouth, Suwannee County, Florida. Her cemetery memorial records 1919–1954.",
+    "people": [
+      "jessie-mae-mathis-1917"
+    ],
+    "location": "Mount Gilead Baptist Church Cemetery, Falmouth, Suwannee County, Florida"
   }
 ]
