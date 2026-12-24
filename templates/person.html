@@ -196,11 +196,11 @@
 
         </section>
 
+        {% if person.military_service %}
+
         <section class="person-section">
 
             <h2>Military Service</h2>
-
-            {% if person.military_service %}
 
                 {% for service in person.military_service %}
 
@@ -305,13 +305,9 @@
 
                 {% endfor %}
 
-            {% else %}
-
-                <p>No military service information has been added.</p>
-
-            {% endif %}
-
         </section>
+
+        {% endif %}
 
         <section class="person-section">
 

@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jane Herrin | Singletary-Herrin Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="../reunions.html">Reunions</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Jane Herrin</h1>
+
+
+            <p><strong>Born 1838</strong></p>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        September 28, 1838
+
+
+
+                </p>
+
+
+
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+                <p>
+                    <strong>Father:</strong>
+
+                    <a href="daniel-herrin-1810.html">
+                        Daniel Herrin
+                    </a>
+                </p>
+
+
+
+
+                <p>
+                    <strong>Mother:</strong>
+
+                    <a href="jemima-ammons-1818.html">
+                        Jemima Ammons
+                    </a>
+                </p>
+
+
+
+
+
+                <h3>Siblings</h3>
+
+                <ul>
+
+
+
+                        <li>
+                            <a href="william-riley-herrin-1834.html">
+                                William Riley Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="mary-e-herrin-1835.html">
+                                Mary E. Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="herrin-herrin-1836.html">
+                                Herrin "Jeff" Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="james-h-herrin-1839.html">
+                                James H. Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="john-daniel-herrin-1841.html">
+                                John Daniel Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="louisa-herrin-1842.html">
+                                Louisa Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="henry-levi-herrin-1844.html">
+                                Henry Levi Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="owen-herrin-1845.html">
+                                Owen Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="aaron-herrin-1846.html">
+                                Aaron Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="martha-herrin-1847.html">
+                                Martha Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="olive-herrin-1850.html">
+                                Olive Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="moses-herrin-1850.html">
+                                Moses Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="telitha-herrin-1851.html">
+                                Telitha Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="s-wayne-c-herrin-1854.html">
+                                S. Wayne C. Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="aziah-herrin-1856.html">
+                                Aziah Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="malissie-herrin-1857.html">
+                                Malissie Herrin
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="sherrod-f-l-herrin-1859.html">
+                                Sherrod F. L. Herrin
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+
+
+
+
+        </section>
+
+
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>According to Folks Huxford's Pioneers of Wiregrass Georgia, Volume II, Jane Herrin was born on 1838-09-28 and was a child of Daniel Herrin and Jemima Ammons.</p>
+
+                 <p>In the 1850 United States Census, Jane was recorded at age 11 in Daniel Herrin's household in Wayne County, Georgia.</p>
+
+                 <p>In the 1860 United States Census, Jane was recorded at age 21 in Daniel Herrin's household near Waynesville, Wayne County, Georgia.</p>
+
+                 <p>She reportedly married William Douglas on December 30, 1860.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                 <p>No additional photographs have been added.</p>
+
+
+
+        </section>
+
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+             <ol>
+
+
+
+                    <li>
+
+                        <strong>1850 U.S. Federal Census — Daniel Herrin Family</strong>
+
+
+                            <br>
+                            Type: census
+
+
+
+                            <p>
+                                 1850 United States Federal Census, Division 92, Wayne County, Georgia, page 281, dwelling 89, family 89, lines 23–37. Daniel Herrin (40), farmer, and Jemima (32); Riley (16), Herrin (13), Jane (11), James (10), Daniel (9), Louiza (8), Levi (7), Owen (5), Aaron (4), Martha (2), twins Moses and Olive (7/12), Harriet Kelly (21), and Mary Herrin (15). Daniel's real estate was valued at $100. Harriet Kelly's relationship to the family is unknown. The twins' recorded ages conflict with Huxford's reported October 1850 birth date. Household relationships are inferred using Huxford's family history.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Wayne County, Georgia
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Residence in Wayne County, Daniel's occupation and property value, Household composition, Reported ages of household members, Identification of Moses and Olive as twins
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1850_census_daniel_herrin_family.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1860 U.S. Federal Census — Daniel Herrin Family</strong>
+
+
+                            <br>
+                            Type: census
+
+
+
+                            <p>
+                                 1860 United States Federal Census, Wayne County, Georgia, Waynesville post office, page 32, dwelling 198, family 195, lines 21–37. Daniel Herrin (52), Jemima (46), J. Daniel (19), Louisa (18), Levi (17), Owen (16), Aaron (15), Martha (14), twins Moses and Olive (12), Litha (8), Wayne (6), Aziah (4), Sherrod (7/12), Malissa (3), Jane (21), and James (20). Daniel's real estate was valued at $1,000 and personal estate at $700. The recorded ages of the twins conflict with Huxford's birth dates. Aziah's presence conflicts with Huxford's statement that he died in infancy. Household relationships are inferred using Huxford's family history.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Waynesville, Wayne County, Georgia
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Residence near Waynesville, Household composition, Reported ages of household members, Daniel's real and personal estate values, Identification of Moses and Olive as twins, Aziah's survival beyond infancy
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1860_census_daniel_herrin_family.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>Daniel Herrin Sends Seven Sons to Fight for the Confederacy — Thomas Earl Cleland</strong>
+
+
+                            <br>
+                            Type: family_history
+
+
+
+                            <p>
+                                 Family-history account compiled by Thomas Earl Cleland from Pioneers of Wiregrass Georgia, Volume II, by Folks Huxford, and South Georgia Rebels by Alton J. Murray. The account describes Daniel Herrin's marriages, children, and the reported Confederate military service of seven of his sons, including John Daniel Herrin and Herrin 'Jeff' Herrin, who died during the Civil War. The article references the April and May 1995 editions of Armadillo Tracks, published by the Brantley County Historical and Preservation Society, Inc. The original publication date and online location of Cleland's article remain unknown. The account is a secondary source requiring corroboration through original historical records.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Wayne County, Georgia
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Reported marriages of Daniel Herrin, Reported names and marriages of Daniel's children, Reported Confederate military service of seven sons, Reported wartime deaths of John Daniel and Herrin Herrin
+                        </p>
+
+
+
+
+
+
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>Daniel Herrin (1810–1870) — Pioneers of Wiregrass Georgia, Volume II</strong>
+
+
+                            <br>
+                            Type: family_history
+
+
+
+                            <p>
+                                 An extract from Folks Huxford's Pioneers of Wiregrass Georgia, Volume II, headed Daniel Herrin 1810–1870. The account identifies Daniel's parents, his two wives, their parents where known, marriage dates, and eighteen children with birth dates and reported spouses. It distinguishes the three children of Mehala Kelly from the fifteen children of Jemima Ammons. It identifies seven sons who served in the Confederate Army and records the wartime deaths of John Daniel Herrin and Herrin (Jeff) Herrin. Census references are given for Ware County in 1840 and Wayne County in 1850 and 1860. The supplied extract was obtained online; its original page number, edition details, and online location have not yet been established. The information remains subject to corroboration through original historical records.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Wayne and Ware Counties, Georgia
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Reported birth year and birthplace, Reported death year, Reported parents, Reported marriages and marriage dates, Reported identities and birth dates of eighteen children, Reported maternal relationships, Reported marriages of Daniel's children, Reported Confederate military service of seven sons, Reported wartime deaths of John Daniel and Jeff Herrin, Historical census research leads
+                        </p>
+
+
+
+
+
+
+
+
+
+                </li>
+
+
+
+        </ol>
+
+
+    </section>
+
+
+
+    <section class="related-stories">
+
+        <h2>Related Family Stories</h2>
+
+        <div class="related-stories-list">
+
+            <article class="related-story-item">
+
+                <h3>
+                    <a href="../stories/daniel-herrin-seven-sons-civil-war.html">
+                        Daniel Herrin Sends Seven Sons to Fight for the Confederacy
+                    </a>
+                </h3>
+
+
+                <p>The history of Daniel Herrin (1810–1870), a southeastern Georgia father of eighteen children whose family reportedly sent seven sons into Confederate military service during the Civil War, losing two of them.</p>
+
+
+                <a class="related-story-link"
+                    href="../stories/daniel-herrin-seven-sons-civil-war.html">
+                    Read Story &rarr;
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    </main>
+
+    <footer>
+        Singletary-Herrin Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
