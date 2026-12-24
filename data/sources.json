@@ -6767,5 +6767,32 @@
         "Reported wartime deaths of John Daniel and Herrin Herrin"
       ],
       "documents": []
+    },
+    {
+      "id": "daniel-herrin-huxford-wiregrass-vol-2",
+      "type": "family_history",
+      "title": "Daniel Herrin (1810–1870) — Pioneers of Wiregrass Georgia, Volume II",
+      "people": [
+        "daniel-herrin-1810"
+      ],
+      "family_lines": [
+        "herrin"
+      ],
+      "date": "",
+      "location": "Wayne and Ware Counties, Georgia",
+      "description": "An extract from Folks Huxford's Pioneers of Wiregrass Georgia, Volume II, headed Daniel Herrin 1810–1870. The account identifies Daniel's parents, his two wives, their parents where known, marriage dates, and eighteen children with birth dates and reported spouses. It distinguishes the three children of Mehala Kelly from the fifteen children of Jemima Ammons. It identifies seven sons who served in the Confederate Army and records the wartime deaths of John Daniel Herrin and Herrin (Jeff) Herrin. Census references are given for Ware County in 1840 and Wayne County in 1850 and 1860. The supplied extract was obtained online; its original page number, edition details, and online location have not yet been established. The information remains subject to corroboration through original historical records.",
+      "supports": [
+        "Reported birth year and birthplace",
+        "Reported death year",
+        "Reported parents",
+        "Reported marriages and marriage dates",
+        "Reported identities and birth dates of eighteen children",
+        "Reported maternal relationships",
+        "Reported marriages of Daniel's children",
+        "Reported Confederate military service of seven sons",
+        "Reported wartime deaths of John Daniel and Jeff Herrin",
+        "Historical census research leads"
+      ],
+      "documents": []
     }
 ]

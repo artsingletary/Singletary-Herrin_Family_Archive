@@ -645,10 +645,15 @@
     "father": "heron-herrin-1770",
     "mother": "ann-d-unknown-1774",
     "biography": [
-      "Daniel Herrin was reportedly born around 1810, the son of Heron Herrin and Ann D.",
-      "According to family research, Daniel married Mehala Kelly and later Jemina Ammons.",
-      "Daniel's death date and burial location have not yet been established."
-    ]
+      "Daniel Herrin was reportedly born in 1810 in Wayne County, Georgia, in an area now within Brantley County. According to Pioneers of Wiregrass Georgia, Volume II, he was the son of Heron (or Herron) Herrin and his wife Ann, early settlers of Wayne County.",
+      "Daniel married Mehala Kelly, daughter of William and Elizabeth Kelly of Wayne County, on August 17, 1833. They reportedly had three children: William Riley, Mary E., and Herrin, known as Jeff. Mehala died soon after the birth of their third child.",
+      "On January 8, 1838, Daniel married Jemima Ammons, born in Georgia in 1818, a daughter of William Ammons. Her given name appears as Jemina in earlier family research. Daniel and Jemima reportedly had fifteen children: Jane, James H., John Daniel, Louisa, Henry Levi, Owen, Aaron, Martha, Olive, Moses, Telitha, S. Wayne C., Aziah, Malissie, and Sherrod F. L. Olive and Moses were twins, and Aziah died in infancy.",
+      "Seven of Daniel's sons reportedly served in the Confederate Army during the Civil War: William Riley, Herrin (Jeff), James H., John Daniel, Henry Levi, Owen, and Aaron. John Daniel and Jeff died during their military service. Their experiences are described in the archive's story about Daniel Herrin and his seven sons.",
+      "Huxford identifies census references for Daniel in Ware County in 1840 and Wayne County in 1850 and 1860. These census records remain to be examined.",
+      "The heading of Huxford's account gives Daniel's lifespan as 1810-1870. His exact birth and death dates, death location, and burial location remain unverified."
+    ],
+    "birth_place": "Wayne County, Georgia, United States",
+    "death_year": 1870
   },
   {
     "id": "deloris-herrin-1942",
@@ -3386,11 +3391,11 @@
     "first_name": "William",
     "middle_name": "M.",
     "last_name": "Williams",
-    "display_name": "William Williams",
+    "display_name": "William M. Williams",
     "birth_year": 1843,
-    "death_year": null,
+    "death_year": 1864,
     "birth_date": null,
-    "death_date": null,
+    "death_date": "1864-05-12",
     "father": "john-williams-sr-1799",
     "mother": "nancy-smith-1799",
     "spouses": [],
@@ -3415,7 +3420,8 @@
       "During the American Civil War, William served as a private in Company K, 26th Georgia Infantry, Confederate Army. His older brother Hezekiah Ponder Williams also served in the same company and regiment.",
       "William died on May 12, 1864, at Spotsylvania Courthouse, Virginia, during the Battle of Spotsylvania Court House. He was approximately 20 or 21 years old.",
       "William was buried at Spotsylvania Confederate Cemetery in Virginia. In October 1929, Mrs. C. P. Andrews submitted an application to the War Department for a government headstone to mark his grave. The application was verified in July 1930."
-    ]
+    ],
+    "death_place": "Spotsylvania Courthouse, Virginia, United States"
   },
   {
     "id": "zilpha-williams-1825",

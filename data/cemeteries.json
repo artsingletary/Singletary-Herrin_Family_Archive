@@ -2104,5 +2104,33 @@
         "findagrave_url": "https://www.findagrave.com/memorial/156155575/essie_mae_williams"
       }
     ]
+  },
+  {
+    "id": "spotsylvania-confederate-cemetery",
+    "name": "Spotsylvania Confederate Cemetery",
+    "city": "Spotsylvania Courthouse",
+    "county": "Spotsylvania",
+    "state": "Virginia",
+    "latitude": 38.2028,
+    "longitude": -77.5833,
+    "description": "Spotsylvania Confederate Cemetery is located in Spotsylvania Courthouse, Virginia. Family members John Daniel Herrin and William M. Williams, who served in the 26th Georgia Infantry during the American Civil War, are reported buried here.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/49866/spotsylvania-confederate-cemetery",
+    "burials": [
+      {
+        "name": "John Daniel Herrin",
+        "last_name": "Herrin",
+        "years": "1841–1864",
+        "note": "1st Cousin 5x Removed",
+        "findagrave_url": "https://www.findagrave.com/memorial/9518864/john-daniel-herrin"
+      },
+      {
+        "person_id": "william-williams-1843",
+        "name": "William M. Williams",
+        "last_name": "Williams",
+        "years": "1843–1864",
+        "note": "3rd Great Granduncle",
+        "findagrave_url": "https://www.findagrave.com/memorial/10466688/william_m_williams"
+      }
+    ]
   }
 ]
