@@ -2038,5 +2038,18 @@
       "jessie-mae-mathis-1917"
     ],
     "location": "Mount Gilead Baptist Church Cemetery, Falmouth, Suwannee County, Florida"
-  }
+  },
+    {
+      "id": "honorine-virginia-mathis-portrait",
+      "file": "honorine_virginia_mathis.jpg",
+      "type": "portrait",
+      "title": "Honorine Virginia Mathis",
+      "caption": "Portrait of Honorine Virginia Mathis (1932–2005). Date and location unknown.",
+      "people": [
+        "honorine-virginia-mathis-1932"
+      ],
+      "date": null,
+      "location": null,
+      "photographer": null
+    }
 ]

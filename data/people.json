@@ -1560,15 +1560,28 @@
     "death_date": "2005-05-27",
     "father": "frank-mathis-1907",
     "mother": "mary-virginia-allen",
-    "spouses": [],
+    "spouses": [
+      "hubert-allen-lawson-1919"
+    ],
     "family_lines": [
       "singletary"
     ],
     "biography": [
       "Honorine Virginia Mathis was born October 5, 1932, in Mayo, Lafayette County, Florida, the daughter of Frank Mathis and Mary Virginia Allen. She was a sister of Joseph Henry Mathis.",
-      "Frank Mathis's 1969 obituary identifies his daughter as Honorine Barber, living in Camilla, Georgia. Later records identify her as Honorine Virginia Mathis Grimsley. The details and dates of her marriages have not yet been established.",
-      "Honorine died May 27, 2005, in Camilla, Mitchell County, Georgia, at age 72. She was buried at Mount Pleasant Cemetery in Chattahoochee, Gadsden County, Florida, where her father was also buried."
-    ]
+      "Honorine lost her mother in 1933 while still an infant. The 1935 Florida State Census and the 1940 United States Federal Census recorded Honorine and her brother Joseph living in the household of their paternal grandparents, Daniel M. Mathis and Mary Frances Darling, in Lafayette County, Florida.",
+      "On May 12, 1945, Honorine married Hubert Allen Lawson in Live Oak, Suwannee County, Florida. Their marriage was performed by County Judge J. M. Hearn and recorded in Marriage Book 10, page 315.",
+      "The marriage application and county register recorded Honorine's age as 18. However, her documented birth date establishes that she was only 12 years old when she married Hubert, who was 26. The parental consent section of the application was left blank. The circumstances surrounding the discrepancy in her recorded age remain unknown.",
+      "The 1950 United States Federal Census recorded Honorine, aged 17, living with Hubert and their two daughters in Lafayette County, Florida. Honorine was keeping house and reported having completed the seventh grade. Supplemental census information recorded four completed years of marriage and two children born.",
+      "Honorine and Hubert had four children: Melva Virginia Lawson, Windle Mae Lawson, Hubert Allen Lawson Jr., and Shirley Elease Lawson.",
+      "Honorine and Hubert divorced in April 1963 in Gadsden County, Florida, according to the Florida Divorce Index.",
+      "Social Security records subsequently identify Honorine under the surnames York, Lawson, Barber and Grimsley. The circumstances of her use of the surname York and the precise dates of her later marriages have not yet been established.",
+      "Honorine lived in Mayo and Chattahoochee, Florida, and worked at Florida State Hospital before moving to Camilla, Mitchell County, Georgia, in 1969.",
+      "Honorine owned and operated B & H Furniture Store in Camilla with her husband Sam Barber. Following his death, she continued operating the business with her subsequent husband, James Grimsley. She retired in 1997 and was a member of Camilla United Methodist Church.",
+      "Honorine died May 27, 2005, at Mitchell County Hospital in Camilla, Georgia, at age 72. Her funeral was held at Parker-Bramlett Funeral Home in Camilla. She was buried at Mount Pleasant Cemetery in Chattahoochee, Gadsden County, Florida, where her father was also buried."
+    ],
+    "birth_place": "Mayo, Lafayette County, Florida, United States",
+    "death_place": "Camilla, Mitchell County, Georgia, United States",
+    "profile_photo": "honorine_virginia_mathis.jpg"
   },
   {
     "id": "jessie-mae-mathis-1917",
@@ -5940,6 +5953,104 @@
       "Claudia died on March 22, 1962, at a hospital in Live Oak, Florida, aged 83. Her son Tusten had died in Tampa three days earlier, and a joint funeral was scheduled for March 24.",
       "Her obituary identified her surviving children as Virgie Head of Tampa, John Sapp of Largo, Sam Sapp of Tampa and Clyde Sapp of Live Oak. It also reported a surviving half-sister, three half-brothers, 17 grandchildren and eight great-grandchildren.",
       "Claudia was buried at Mount Gilead Baptist Church Cemetery in Falmouth, Suwannee County, Florida."
+    ]
+  },
+  {
+    "id": "hubert-allen-lawson-1919",
+    "first_name": "Hubert",
+    "middle_name": "Allen",
+    "last_name": "Lawson",
+    "display_name": "Hubert Allen Lawson Sr.",
+    "birth_year": 1919,
+    "birth_date": "1919-04-21",
+    "birth_place": "Lafayette County, Florida, United States",
+    "death_year": 2015,
+    "death_date": null,
+    "death_place": null,
+    "father": null,
+    "mother": null,
+    "spouses": [
+      "honorine-virginia-mathis-1932"
+    ],
+    "family_lines": [
+      "singletary"
+    ],
+    "biography": [
+      "Hubert Allen Lawson was born April 21, 1919, in Lafayette County, Florida. His World War II draft registration identifies his father as Cleve T. Lawson.",
+      "On October 16, 1940, Hubert registered for the World War II draft in Mayo, Lafayette County, Florida. He was living on Route 1 in Mayo and was employed by C. H. Stephenson. The registration does not establish military service.",
+      "Hubert married Honorine Virginia Mathis on May 12, 1945, in Live Oak, Suwannee County, Florida. His marriage application recorded his age as 26 and his occupation as farming.",
+      "The 1950 United States Federal Census recorded Hubert, aged 30, living with Honorine and their two daughters in Lafayette County, Florida. He was employed in the timber industry, sawing poles.",
+      "Hubert and Honorine had four children: Melva Virginia Lawson, Windle Mae Lawson, Hubert Allen Lawson Jr., and Shirley Elease Lawson.",
+      "Hubert and Honorine divorced in April 1963 in Gadsden County, Florida.",
+      "FamilySearch family tree information identifies Hubert's death year as 2015. His exact death date, place of death and burial location remain to be verified."
+    ]
+  },
+  {
+    "id": "melva-virginia-lawson-1947",
+    "first_name": "Melva",
+    "middle_name": "Virginia",
+    "last_name": "Lawson",
+    "display_name": "Melva Virginia Lawson",
+    "birth_year": 1947,
+    "death_year": 2005,
+    "father": "hubert-allen-lawson-1919",
+    "mother": "honorine-virginia-mathis-1932",
+    "spouses": [],
+    "family_lines": [
+      "singletary"
+    ],
+    "biography": [
+      "Melva Virginia Lawson was born in 1947, the daughter of Hubert Allen Lawson and Honorine Virginia Mathis.",
+      "Melva is identified as one of the two daughters recorded in her parents' household in the 1950 United States Federal Census of Lafayette County, Florida. Her given name is not clearly recorded in the census.",
+      "Melva was later known as Melva Virginia Lawson Parramore.",
+      "She died in 2005 and was buried at Mount Pleasant Cemetery in Chattahoochee, Gadsden County, Florida."
+    ]
+  },
+  {
+    "id": "windle-mae-lawson-1949",
+    "first_name": "Windle",
+    "middle_name": "Mae",
+    "last_name": "Lawson",
+    "display_name": "Windle Mae Lawson",
+    "birth_year": 1949,
+    "father": "hubert-allen-lawson-1919",
+    "mother": "honorine-virginia-mathis-1932",
+    "spouses": [],
+    "family_lines": [
+      "singletary"
+    ]
+  },
+  {
+    "id": "hubert-allen-lawson-1952",
+    "first_name": "Hubert",
+    "middle_name": "Allen",
+    "last_name": "Lawson",
+    "display_name": "Hubert Allen Lawson Jr.",
+    "birth_year": 1952,
+    "death_year": 2008,
+    "father": "hubert-allen-lawson-1919",
+    "mother": "honorine-virginia-mathis-1932",
+    "spouses": [],
+    "family_lines": [
+      "singletary"
+    ],
+    "biography": [
+      "Hubert Allen Lawson Jr. was born in 1952, the son of Hubert Allen Lawson and Honorine Virginia Mathis.",
+      "He died in 2008. His exact birth and death dates and burial location remain to be verified."
+    ]
+  },
+  {
+    "id": "shirley-elease-lawson-1954",
+    "first_name": "Shirley",
+    "middle_name": "Elease",
+    "last_name": "Lawson",
+    "display_name": "Shirley Elease Lawson",
+    "birth_year": 1954,
+    "father": "hubert-allen-lawson-1919",
+    "mother": "honorine-virginia-mathis-1932",
+    "spouses": [],
+    "family_lines": [
+      "singletary"
     ]
   }
 ]

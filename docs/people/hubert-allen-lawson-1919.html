@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hubert Allen Lawson | Singletary-Herrin Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="../reunions.html">Reunions</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Hubert Allen Lawson</h1>
+
+
+            <p><strong>1919–2015</strong></p>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        April 21, 1919
+
+
+
+                        — Lafayette County, Florida, United States
+
+                </p>
+
+
+
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+
+
+
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="honorine-virginia-mathis-1932.html">
+                              Honorine Virginia Mathis
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+                <h3>Children</h3>
+
+                <ul>
+
+
+
+                        <li>
+                            <a href="melva-virginia-lawson-1947.html">
+                                Melva Virginia Lawson
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="windle-mae-lawson-1949.html">
+                                Windle Mae Lawson
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="hubert-allen-lawson-1952.html">
+                                Hubert Allen Lawson
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="shirley-elease-lawson-1954.html">
+                                Shirley Elease Lawson
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+                <p>No military service information has been added.</p>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>Hubert Allen Lawson was born April 21, 1919, in Lafayette County, Florida. His World War II draft registration identifies his father as Cleve T. Lawson.</p>
+
+                 <p>On October 16, 1940, Hubert registered for the World War II draft in Mayo, Lafayette County, Florida. He was living on Route 1 in Mayo and was employed by C. H. Stephenson. The registration does not establish military service.</p>
+
+                 <p>Hubert married Honorine Virginia Mathis on May 12, 1945, in Live Oak, Suwannee County, Florida. His marriage application recorded his age as 26 and his occupation as farming.</p>
+
+                 <p>The 1950 United States Federal Census recorded Hubert, aged 30, living with Honorine and their two daughters in Lafayette County, Florida. He was employed in the timber industry, sawing poles.</p>
+
+                 <p>Hubert and Honorine had four children: Melva Virginia Lawson, Windle Mae Lawson, Hubert Allen Lawson Jr., and Shirley Elease Lawson.</p>
+
+                 <p>Hubert and Honorine divorced in April 1963 in Gadsden County, Florida.</p>
+
+                 <p>FamilySearch family tree information identifies Hubert's death year as 2015. His exact death date, place of death and burial location remain to be verified.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                 <p>No additional photographs have been added.</p>
+
+
+
+        </section>
+
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+             <ol>
+
+
+
+                    <li>
+
+                        <strong>1940 World War II Draft Registration — Hubert Lawson</strong>
+
+
+                            <br>
+                            Type: military
+
+
+
+                            <p>
+                                 World War II Selective Service registration card for Hubert Lawson, completed October 16, 1940. Hubert reported his birth date as April 21, 1919, and his birthplace as Lafayette County, Florida. He identified his father, Cleve T. Lawson, as his contact and C. H. Stephenson as his employer. Hubert was residing on Route 1 in Mayo. This record does not establish military service.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Mayo, Lafayette County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Birth date and birthplace, Father's name, Residence in Lafayette County, Employment, World War II draft registration
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1940_hubert_lawson_wwii_draft_registration.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1945 Marriage of Hubert Lawson and Honorine Mathis</strong>
+
+
+                            <br>
+                            Type: marriage
+
+
+
+                            <p>
+                                 Original Suwannee County marriage application, license and certificate, and county marriage register documenting the marriage of Hubert Lawson and Honorine Mathis on May 12, 1945. The marriage was performed by County Judge J. M. Hearn in Live Oak and recorded in Marriage Book 10, page 315. Certificate number 19189. Hubert was recorded as 26 years old and a farmer. Honorine was recorded as 18 years old and a student, although her documented birth date establishes that she was 12 at the time. The parental consent section of the application was blank. The circumstances of the age discrepancy remain unknown.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Live Oak, Suwannee County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Marriage date and location, Marriage relationship, Honorine's maiden name, Hubert's occupation, Reported ages and age discrepancy
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+
+
+                                    <a href="https://d19qead08pko0m.cloudfront.net/documents/1945_hubert_lawson_honorine_mathis_marriage_application.jpg" target="_blank">
+                                        View Page 1
+                                    </a>
+
+
+                                        |
+
+
+
+
+                                    <a href="https://d19qead08pko0m.cloudfront.net/documents/1945_hubert_lawson_honorine_mathis_marriage_certificate.jpg" target="_blank">
+                                        View Page 2
+                                    </a>
+
+
+                                        |
+
+
+
+
+                                    <a href="https://d19qead08pko0m.cloudfront.net/documents/1945_hubert_lawson_honorine_mathis_marriage_register.jpg" target="_blank">
+                                        View Page 3
+                                    </a>
+
+
+
+
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1950 U.S. Federal Census — Hubert Lawson Family</strong>
+
+
+                            <br>
+                            Type: census
+
+
+
+                            <p>
+                                 1950 United States Federal Census, Lafayette County, Florida, Enumeration District 34-3, sheet 9, dwelling 82, lines 27–30, enumerated April 6, 1950. Household: Hubert Lawson (30), wife Honorine (17), and two daughters identified through family information as Melva Virginia and Windle Mae Lawson. The handwritten given names of the daughters are uncertain. Hubert was employed in the timber industry, sawing poles. Honorine was keeping house. Supplemental responses indicate that Honorine completed the seventh grade, had been married for four completed years, and had given birth to two children.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Lafayette County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Marriage relationship, Family household, Parent-child relationships, Residence in Lafayette County, Hubert's occupation, Honorine's educational history
+                        </p>
+
+
+
+
+
+
+
+
+
+                        <p>
+
+
+
+                                <a href="https://d19qead08pko0m.cloudfront.net/documents/1950_hubert_lawson_family_census.jpg" target="_blank">
+                                    View Document
+                                </a>
+
+
+
+                        </p>
+
+
+
+                </li>
+
+
+
+                    <li>
+
+                        <strong>1963 Florida Divorce Index — Hubert and Honorine Lawson</strong>
+
+
+                            <br>
+                            Type: divorce
+
+
+
+                            <p>
+                                 Florida Divorce Index, 1927–2001, recording the divorce of Honorine Lawson and Hubert Lawson in April 1963 in Gadsden County, Florida. Certificate number 6241. This citation is based on the indexed record; the original divorce decree has not yet been obtained.
+                            </p>
+
+
+
+
+
+                            <p>
+                                <strong>Location:</strong>
+                                Gadsden County, Florida
+                            </p>
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Supports:</strong>
+                            Dissolution of marriage, Divorce month and year, Divorce location
+                        </p>
+
+
+
+
+
+
+
+
+
+                </li>
+
+
+
+        </ol>
+
+
+    </section>
+
+
+
+
+    </main>
+
+    <footer>
+        Singletary-Herrin Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

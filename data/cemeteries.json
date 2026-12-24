@@ -1726,49 +1726,50 @@
   ]
 },
 {
-    "id": "mount-pleasant-cemetery",
-    "name": "Mount Pleasant Cemetery",
-    "city": "Chattahoochee",
-    "county": "Gadsden",
-    "state": "Florida",
-    "address": "U.S. Highway 90 East, Chattahoochee, FL",
-    "latitude": 30.69390,
-    "longitude": -84.75900,
-    "description": "Mount Pleasant Cemetery is located along U.S. Highway 90 East in Chattahoochee, Gadsden County, Florida.",
-    "findagrave_url": "https://www.findagrave.com/cemetery/72311/mount-pleasant-cemetery",
-    "burials": [
-        {
-            "person_id": "honorine-virginia-mathis-1932",
-            "name": "Honorine Virginia Mathis Grimsley",
-            "last_name": "Grimsley",
-            "years": "1932–2005",
-            "note": "1st Cousin 2x Removed",
-            "findagrave_url": "https://www.findagrave.com/memorial/140580505/honorine_virginia_grimsley"
-        },
-        {
-            "person_id": "frank-mathis-1907",
-            "name": "Frank Mathis",
-            "last_name": "Mathis",
-            "years": "1907–1969",
-            "note": "Great Granduncle",
-            "findagrave_url": "https://www.findagrave.com/memorial/117461802/frank_mathis"
-        },
-        {
-            "person_id": "minnie-ola-redman",
-            "name": "Minnie Ola Redman Mathis",
-            "last_name": "Mathis",
-            "years": "1908–1986",
-            "note": "Wife of Great Granduncle",
-            "findagrave_url": "https://www.findagrave.com/memorial/117461804/minnie_ola_mathis"
-        },
-        {
-            "name": "Melva Virginia Lawson Parramore",
-            "last_name": "Parramore",
-            "years": "1947–2005",
-            "note": "2nd Cousin 1x Removed",
-            "findagrave_url": "https://www.findagrave.com/memorial/98689866/melva_virginia_parramore"
-        }
-    ]
+  "id": "mount-pleasant-cemetery",
+  "name": "Mount Pleasant Cemetery",
+  "city": "Chattahoochee",
+  "county": "Gadsden",
+  "state": "Florida",
+  "address": "U.S. Highway 90 East, Chattahoochee, FL",
+  "latitude": 30.6939,
+  "longitude": -84.759,
+  "description": "Mount Pleasant Cemetery is located along U.S. Highway 90 East in Chattahoochee, Gadsden County, Florida.",
+  "findagrave_url": "https://www.findagrave.com/cemetery/72311/mount-pleasant-cemetery",
+  "burials": [
+    {
+      "person_id": "honorine-virginia-mathis-1932",
+      "name": "Honorine Virginia Mathis Grimsley",
+      "last_name": "Grimsley",
+      "years": "1932–2005",
+      "note": "1st Cousin 2x Removed",
+      "findagrave_url": "https://www.findagrave.com/memorial/140580505/honorine_virginia_grimsley"
+    },
+    {
+      "person_id": "frank-mathis-1907",
+      "name": "Frank Mathis",
+      "last_name": "Mathis",
+      "years": "1907–1969",
+      "note": "Great Granduncle",
+      "findagrave_url": "https://www.findagrave.com/memorial/117461802/frank_mathis"
+    },
+    {
+      "person_id": "minnie-ola-redman",
+      "name": "Minnie Ola Redman Mathis",
+      "last_name": "Mathis",
+      "years": "1908–1986",
+      "note": "Wife of Great Granduncle",
+      "findagrave_url": "https://www.findagrave.com/memorial/117461804/minnie_ola_mathis"
+    },
+    {
+      "name": "Melva Virginia Lawson Parramore",
+      "last_name": "Parramore",
+      "years": "1947–2005",
+      "note": "2nd Cousin 1x Removed",
+      "findagrave_url": "https://www.findagrave.com/memorial/98689866/melva_virginia_parramore",
+      "person_id": "melva-virginia-lawson-1947"
+    }
+  ]
 },
 {
     "id": "bethany-cemetery",

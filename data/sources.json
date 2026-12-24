@@ -6575,5 +6575,152 @@
     "documents": [
       "1977_john_hazel_sapp_obituary.jpg"
     ]
-  }
+  },
+    {
+      "id": "1940-hubert-lawson-wwii-draft-registration",
+      "type": "military",
+      "title": "1940 World War II Draft Registration — Hubert Lawson",
+      "people": [
+        "hubert-allen-lawson-1919"
+      ],
+      "family_lines": [
+        "singletary"
+      ],
+      "date": "1940-10-16",
+      "location": "Mayo, Lafayette County, Florida",
+      "description": "World War II Selective Service registration card for Hubert Lawson, completed October 16, 1940. Hubert reported his birth date as April 21, 1919, and his birthplace as Lafayette County, Florida. He identified his father, Cleve T. Lawson, as his contact and C. H. Stephenson as his employer. Hubert was residing on Route 1 in Mayo. This record does not establish military service.",
+      "supports": [
+        "Birth date and birthplace",
+        "Father's name",
+        "Residence in Lafayette County",
+        "Employment",
+        "World War II draft registration"
+      ],
+      "documents": [
+        "1940_hubert_lawson_wwii_draft_registration.jpg"
+      ]
+    },
+    {
+      "id": "1945-marriage-hubert-lawson-honorine-mathis",
+      "type": "marriage",
+      "title": "1945 Marriage of Hubert Lawson and Honorine Mathis",
+      "people": [
+        "hubert-allen-lawson-1919",
+        "honorine-virginia-mathis-1932"
+      ],
+      "family_lines": [
+        "singletary"
+      ],
+      "date": "1945-05-12",
+      "location": "Live Oak, Suwannee County, Florida",
+      "description": "Original Suwannee County marriage application, license and certificate, and county marriage register documenting the marriage of Hubert Lawson and Honorine Mathis on May 12, 1945. The marriage was performed by County Judge J. M. Hearn in Live Oak and recorded in Marriage Book 10, page 315. Certificate number 19189. Hubert was recorded as 26 years old and a farmer. Honorine was recorded as 18 years old and a student, although her documented birth date establishes that she was 12 at the time. The parental consent section of the application was blank. The circumstances of the age discrepancy remain unknown.",
+      "supports": [
+        "Marriage date and location",
+        "Marriage relationship",
+        "Honorine's maiden name",
+        "Hubert's occupation",
+        "Reported ages and age discrepancy"
+      ],
+      "documents": [
+        "1945_hubert_lawson_honorine_mathis_marriage_application.jpg",
+        "1945_hubert_lawson_honorine_mathis_marriage_certificate.jpg",
+        "1945_hubert_lawson_honorine_mathis_marriage_register.jpg"
+      ]
+    },
+    {
+      "id": "1950-hubert-lawson-family-census",
+      "type": "census",
+      "title": "1950 U.S. Federal Census — Hubert Lawson Family",
+      "people": [
+        "hubert-allen-lawson-1919",
+        "honorine-virginia-mathis-1932",
+        "melva-virginia-lawson-1947",
+        "windle-mae-lawson-1949"
+      ],
+      "family_lines": [
+        "singletary"
+      ],
+      "date": "1950-04-06",
+      "location": "Lafayette County, Florida",
+      "description": "1950 United States Federal Census, Lafayette County, Florida, Enumeration District 34-3, sheet 9, dwelling 82, lines 27–30, enumerated April 6, 1950. Household: Hubert Lawson (30), wife Honorine (17), and two daughters identified through family information as Melva Virginia and Windle Mae Lawson. The handwritten given names of the daughters are uncertain. Hubert was employed in the timber industry, sawing poles. Honorine was keeping house. Supplemental responses indicate that Honorine completed the seventh grade, had been married for four completed years, and had given birth to two children.",
+      "supports": [
+        "Marriage relationship",
+        "Family household",
+        "Parent-child relationships",
+        "Residence in Lafayette County",
+        "Hubert's occupation",
+        "Honorine's educational history"
+      ],
+      "documents": [
+        "1950_hubert_lawson_family_census.jpg"
+      ]
+    },
+    {
+      "id": "1963-hubert-lawson-honorine-mathis-divorce",
+      "type": "divorce",
+      "title": "1963 Florida Divorce Index — Hubert and Honorine Lawson",
+      "people": [
+        "hubert-allen-lawson-1919",
+        "honorine-virginia-mathis-1932"
+      ],
+      "family_lines": [
+        "singletary"
+      ],
+      "date": "1963-04",
+      "location": "Gadsden County, Florida",
+      "description": "Florida Divorce Index, 1927–2001, recording the divorce of Honorine Lawson and Hubert Lawson in April 1963 in Gadsden County, Florida. Certificate number 6241. This citation is based on the indexed record; the original divorce decree has not yet been obtained.",
+      "supports": [
+        "Dissolution of marriage",
+        "Divorce month and year",
+        "Divorce location"
+      ],
+      "documents": []
+    },
+    {
+      "id": "honorine-mathis-social-security-claims",
+      "type": "other",
+      "title": "U.S. Social Security Applications and Claims Index — Honorine Virginia Mathis",
+      "people": [
+        "honorine-virginia-mathis-1932"
+      ],
+      "family_lines": [
+        "singletary"
+      ],
+      "date": null,
+      "location": "United States",
+      "description": "U.S. Social Security Applications and Claims Index record identifying Honorine's birth date as October 5, 1932, in Mayo, Lafayette County, Florida, and her death date as May 27, 2005. Her parents were identified as Frank Mathis and Mary V. Allen. Recorded name history includes Honorine Lawson in May 1950, Honorine Virginia York in July 1964, Honorine Virginia Lawson in June 1966, Honorine Virginia Barber in April 1968, and Honorine V. Grimsley on July 9, 1979. These entries document recorded names but do not establish marriage dates.",
+      "supports": [
+        "Birth date and birthplace",
+        "Death date",
+        "Parents' names",
+        "Recorded surname history"
+      ],
+      "documents": []
+    },
+    {
+      "id": "2005-honorine-virginia-mathis-grimsley-obituary",
+      "type": "obituary",
+      "title": "2005 Obituary of Honorine Virginia Mathis Grimsley",
+      "people": [
+        "honorine-virginia-mathis-1932"
+      ],
+      "family_lines": [
+        "singletary"
+      ],
+      "date": null,
+      "location": "Camilla, Mitchell County, Georgia",
+      "description": "Obituary of Honorine V. Grimsley, who died May 27, 2005, at Mitchell County Hospital in Camilla, Georgia, aged 72. The obituary identifies her birth date as October 5, 1932, in Mayo, Florida, and her parents as Frank and Mary Allen Mathis. It documents her employment at Florida State Hospital, her move to Camilla in 1969, and her operation of B & H Furniture Store with her husbands Sam Barber and James Grimsley. She retired in 1997 and was a member of Camilla United Methodist Church. Burial was at Mount Pleasant Cemetery in Chattahoochee, Florida. The newspaper name and publication date remain unverified.",
+      "supports": [
+        "Birth date and birthplace",
+        "Death date and location",
+        "Parents' names",
+        "Subsequent marriages",
+        "Employment and business ownership",
+        "Residence and church membership",
+        "Burial location"
+      ],
+      "documents": [
+        "2005_honorine_virginia_mathis_grimsley_obituary.jpg"
+      ]
+    }
 ]
