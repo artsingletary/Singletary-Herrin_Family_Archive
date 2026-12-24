@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-MMTEL90RK4";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/css/style.css">
+    <title>Daniel Herrin Sends Seven Sons to Fight for the Confederacy | Singletary-Herrin Family Archive</title>
+</head>
+<body>
+
+    <header>
+        <h1>Singletary-Herrin Family Archive</h1>
+        <p>Preserving the stories and memories of our family.</p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+        <a href="../reunions.html">Reunions</a>
+    </nav>
+
+    <main class="story-page">
+
+        <p><a href="../stories.html">&larr; Back to Stories</a></p>
+
+        <h2>Daniel Herrin Sends Seven Sons to Fight for the Confederacy</h2>
+
+        <p class="story-category">Military History</p>
+
+
+
+
+
+        <p><strong>Author:</strong> Art Singletary — Based on research compiled by Thomas Earl Cleland</p>
+
+
+        <!-- Story chapters -->
+
+
+
+        <section class="story-section">
+
+
+            <h3>A Family in Southeastern Georgia</h3>
+
+
+
+            <p>Daniel Herrin, my fourth great-granduncle, was reportedly born around 1810 in Wayne County, Georgia, in an area that later became part of Brantley County. A son of Heron Herrin, Daniel raised a large family during a period when agriculture was central to the economy of southeastern Georgia. According to research compiled by Thomas Earl Cleland, Daniel was the father of eighteen children. Three were born to his first wife, Mehala Kelly. Following her death, Daniel married Jemima Ammons, a daughter of William Ammons, with whom he reportedly had fifteen additional children.</p>
+
+
+
+
+
+
+
+        </section>
+
+        <!-- Family connection diagram after Chapter 3 -->
+
+
+
+
+
+        <section class="story-section">
+
+
+            <h3>Seven Sons Go to War</h3>
+
+
+
+            <p>The Civil War brought considerable hardship to the Herrin household. Cleland's account reports that seven of Daniel's sons entered Confederate military service and that only five returned. For a large agricultural family, the absence of seven sons also represented a substantial loss of labor. The war permanently changed the family when two of Daniel's sons, John Daniel Herrin and Herrin Herrin, known as Jeff, died during their military service.</p>
+
+
+
+
+
+
+
+        </section>
+
+        <!-- Family connection diagram after Chapter 3 -->
+
+
+
+
+
+        <section class="story-section">
+
+
+            <h3>John Daniel Herrin</h3>
+
+
+
+            <p>According to Cleland's research, John Daniel enlisted as a private in Company D of the 26th Georgia Infantry on July 29, 1861. He was reportedly killed on May 10, 1864, during the Battle of Spotsylvania Court House in Virginia. Another member of our extended family, William M. Williams, served in Company K of the same regiment. His military and burial documentation records his death at Spotsylvania on May 12, 1864.</p>
+
+
+
+
+            <ul class="service-documents">
+
+
+
+
+
+
+
+
+                <li><a href="https://d19qead08pko0m.cloudfront.net/documents/1929_william_m_williams_headstone_application.png" target="_blank" rel="noopener noreferrer">1929 War Department Headstone Application — William M. Williams</a></li>
+
+
+            </ul>
+
+
+
+
+        </section>
+
+        <!-- Family connection diagram after Chapter 3 -->
+
+
+
+
+
+        <section class="story-section">
+
+
+            <h3>Herrin 'Jeff' Herrin</h3>
+
+
+
+            <p>Jeff reportedly enlisted in Company D of the 26th Georgia Infantry at Brunswick, Georgia, on October 9, 1861. Cleland's account records that he was wounded at Fredericksburg, Virginia, on May 3, 1863, and subsequently killed on August 17, 1864, during the regiment's operations in the Shenandoah Valley. The specific engagement in which he died has not been established.</p>
+
+
+
+
+            <ul class="service-documents">
+
+
+
+
+
+            </ul>
+
+
+
+
+        </section>
+
+        <!-- Family connection diagram after Chapter 3 -->
+
+
+
+
+
+        <section class="story-section">
+
+
+            <h3>Daniel's Other Sons</h3>
+
+
+
+            <p>Cleland identifies eight additional sons and their reported spouses: William Riley Herrin married Emma M. Delispine; James H. Herrin married Martha E. Lewis; Henry Levi Herrin married Nancy Corbitt; Owen Herrin married Mary E. King; Aaron Herrin married Easter Minchew; Moses Herrin married Belle Pearson; S. Wayne Herrin married first Martha Raybon and later Kate Kelly; and Sherod F. Herrin married Victoria Highsmith. Which five of these sons returned from Confederate military service remains to be independently established.</p>
+
+
+
+
+
+
+
+        </section>
+
+        <!-- Family connection diagram after Chapter 3 -->
+
+
+
+
+
+        <section class="story-section">
+
+
+            <h3>Daniel's Daughters</h3>
+
+
+
+            <p>The account also identifies seven daughters and their reported husbands: Mary E. Herrin married John C. Highsmith; Jane Herrin married William Douglas; Louisa Herrin married Ransom C. Gainey; Martha Herrin married James Crawford; Olive Herrin married Alfred L. Henderson; Telitha Herrin married Colquitt Davis; and Malissie Herrin married David Warren Highsmith.</p>
+
+
+
+
+
+
+
+        </section>
+
+        <!-- Family connection diagram after Chapter 3 -->
+
+
+
+
+
+        <section class="story-section">
+
+
+            <h3>A Family Legacy</h3>
+
+
+
+            <p>Daniel Herrin's family provides an example of the profound effects of the Civil War on southeastern Georgia households. The loss of two sons became part of the family's history, while the marriages of his other children connected the Herrins with numerous families throughout the region. Further research into census records, marriage records, military service files and cemetery records may help reconstruct Daniel's extensive family.</p>
+
+
+
+
+
+
+
+        </section>
+
+        <!-- Family connection diagram after Chapter 3 -->
+
+
+
+
+
+        <section class="story-section">
+
+
+            <h3>Sources and Research Notes</h3>
+
+
+
+            <p>This account is based on information assembled by Thomas Earl Cleland, who identified Pioneers of Wiregrass Georgia, Volume II, by Folks Huxford, and South Georgia Rebels by Alton J. Murray as his sources. Cleland's article also references the April and May 1995 editions of Armadillo Tracks, published by the Brantley County Historical and Preservation Society, Inc. The original publication date and online location of Cleland's article have not yet been established. The reported family relationships, marriages and military service details require further corroboration. The account identifies seventeen of Daniel's reported eighteen children. The identity of the remaining child has not been established from this article. This story documents the family's historical experiences and Confederate military service within the context of the American Civil War, a conflict rooted in slavery and secession.</p>
+
+
+
+
+            <ul class="service-documents">
+
+
+
+
+
+            </ul>
+
+
+
+
+        </section>
+
+        <!-- Family connection diagram after Chapter 3 -->
+
+
+
+
+
+        <!-- Related family members -->
+
+
+        <section class="story-related">
+
+            <h3>People in This Story</h3>
+
+            <ul>
+
+                <li>
+                    <a href="../people/daniel-herrin-1810.html">
+                        Daniel Herrin
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- Historical documents and sources -->
+
+
+        <section class="story-sources">
+
+            <h3>Historical Documents &amp; Sources</h3>
+
+            <ol>
+
+                <li>
+                    <strong>Daniel Herrin Sends Seven Sons to Fight for the Confederacy — Thomas Earl Cleland</strong>
+
+
+
+
+                    <p>Family-history account compiled by Thomas Earl Cleland from Pioneers of Wiregrass Georgia, Volume II, by Folks Huxford, and South Georgia Rebels by Alton J. Murray. The account describes Daniel Herrin's marriages, children, and the reported Confederate military service of seven of his sons, including John Daniel Herrin and Herrin 'Jeff' Herrin, who died during the Civil War. The article references the April and May 1995 editions of Armadillo Tracks, published by the Brantley County Historical and Preservation Society, Inc. The original publication date and online location of Cleland's article remain unknown. The account is a secondary source requiring corroboration through original historical records.</p>
+
+
+
+
+
+                </li>
+
+                <li>
+                    <strong>1929 War Department Headstone Application — William M. Williams</strong>
+
+
+                    <span> — 1929-10-11</span>
+
+
+
+                    <p>War Department application for a government headstone submitted October 11, 1929, by Mrs. C. P. Andrews of Spotsylvania, Virginia. The application identifies William M. Williams as a private in Company K, 26th Georgia Infantry, Confederate Army, and records his death as May 12, 1864. The burial location is given as Confederate Cemetery in Spotsylvania, Virginia. The application was verified July 1, 1930.</p>
+
+
+
+                    <p><a href="https://d19qead08pko0m.cloudfront.net/documents/1929_william_m_williams_headstone_application.png" target="_blank" rel="noopener noreferrer">View Document</a></p>
+
+
+
+                </li>
+
+            </ol>
+
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>Singletary-Herrin Family Archive</p>
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+</html>

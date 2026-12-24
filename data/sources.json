@@ -6746,5 +6746,26 @@
       "documents": [
         "1920_robert_newton_allen_family_census.jpg"
       ]
+    },
+    {
+      "id": "daniel-herrin-seven-sons-cleland",
+      "type": "family_history",
+      "title": "Daniel Herrin Sends Seven Sons to Fight for the Confederacy — Thomas Earl Cleland",
+      "people": [
+        "daniel-herrin-1810"
+      ],
+      "family_lines": [
+        "herrin"
+      ],
+      "date": "",
+      "location": "Wayne County, Georgia",
+      "description": "Family-history account compiled by Thomas Earl Cleland from Pioneers of Wiregrass Georgia, Volume II, by Folks Huxford, and South Georgia Rebels by Alton J. Murray. The account describes Daniel Herrin's marriages, children, and the reported Confederate military service of seven of his sons, including John Daniel Herrin and Herrin 'Jeff' Herrin, who died during the Civil War. The article references the April and May 1995 editions of Armadillo Tracks, published by the Brantley County Historical and Preservation Society, Inc. The original publication date and online location of Cleland's article remain unknown. The account is a secondary source requiring corroboration through original historical records.",
+      "supports": [
+        "Reported marriages of Daniel Herrin",
+        "Reported names and marriages of Daniel's children",
+        "Reported Confederate military service of seven sons",
+        "Reported wartime deaths of John Daniel and Herrin Herrin"
+      ],
+      "documents": []
     }
 ]

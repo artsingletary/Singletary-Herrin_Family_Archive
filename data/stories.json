@@ -319,7 +319,69 @@
   "asberry-palmer-case-acquittal-1932-02-26"
   ],
   "status": "published"
-}
-
-
+},
+  {
+    "id": "daniel-herrin-seven-sons-civil-war",
+    "title": "Daniel Herrin Sends Seven Sons to Fight for the Confederacy",
+    "category": "Military History",
+    "family_lines": [
+      "herrin"
+    ],
+    "summary": "The story of Daniel Herrin, a southeastern Georgia father of eighteen children whose family reportedly sent seven sons into Confederate military service during the Civil War, losing two of them.",
+    "author": "Art Singletary — Based on research compiled by Thomas Earl Cleland",
+    "date": "",
+    "cover_photo": "",
+    "people": [
+      "daniel-herrin-1810"
+    ],
+    "sections": [
+      {
+        "heading": "A Family in Southeastern Georgia",
+        "text": "Daniel Herrin, my fourth great-granduncle, was reportedly born around 1810 in Wayne County, Georgia, in an area that later became part of Brantley County. A son of Heron Herrin, Daniel raised a large family during a period when agriculture was central to the economy of southeastern Georgia. According to research compiled by Thomas Earl Cleland, Daniel was the father of eighteen children. Three were born to his first wife, Mehala Kelly. Following her death, Daniel married Jemima Ammons, a daughter of William Ammons, with whom he reportedly had fifteen additional children."
+      },
+      {
+        "heading": "Seven Sons Go to War",
+        "text": "The Civil War brought considerable hardship to the Herrin household. Cleland's account reports that seven of Daniel's sons entered Confederate military service and that only five returned. For a large agricultural family, the absence of seven sons also represented a substantial loss of labor. The war permanently changed the family when two of Daniel's sons, John Daniel Herrin and Herrin Herrin, known as Jeff, died during their military service."
+      },
+      {
+        "heading": "John Daniel Herrin",
+        "text": "According to Cleland's research, John Daniel enlisted as a private in Company D of the 26th Georgia Infantry on July 29, 1861. He was reportedly killed on May 10, 1864, during the Battle of Spotsylvania Court House in Virginia. Another member of our extended family, William M. Williams, served in Company K of the same regiment. His military and burial documentation records his death at Spotsylvania on May 12, 1864.",
+        "sources": [
+          "daniel-herrin-seven-sons-cleland",
+          "william-m-williams-headstone-application-1929"
+        ]
+      },
+      {
+        "heading": "Herrin 'Jeff' Herrin",
+        "text": "Jeff reportedly enlisted in Company D of the 26th Georgia Infantry at Brunswick, Georgia, on October 9, 1861. Cleland's account records that he was wounded at Fredericksburg, Virginia, on May 3, 1863, and subsequently killed on August 17, 1864, during the regiment's operations in the Shenandoah Valley. The specific engagement in which he died has not been established.",
+        "sources": [
+          "daniel-herrin-seven-sons-cleland"
+        ]
+      },
+      {
+        "heading": "Daniel's Other Sons",
+        "text": "Cleland identifies eight additional sons and their reported spouses: William Riley Herrin married Emma M. Delispine; James H. Herrin married Martha E. Lewis; Henry Levi Herrin married Nancy Corbitt; Owen Herrin married Mary E. King; Aaron Herrin married Easter Minchew; Moses Herrin married Belle Pearson; S. Wayne Herrin married first Martha Raybon and later Kate Kelly; and Sherod F. Herrin married Victoria Highsmith. Which five of these sons returned from Confederate military service remains to be independently established."
+      },
+      {
+        "heading": "Daniel's Daughters",
+        "text": "The account also identifies seven daughters and their reported husbands: Mary E. Herrin married John C. Highsmith; Jane Herrin married William Douglas; Louisa Herrin married Ransom C. Gainey; Martha Herrin married James Crawford; Olive Herrin married Alfred L. Henderson; Telitha Herrin married Colquitt Davis; and Malissie Herrin married David Warren Highsmith."
+      },
+      {
+        "heading": "A Family Legacy",
+        "text": "Daniel Herrin's family provides an example of the profound effects of the Civil War on southeastern Georgia households. The loss of two sons became part of the family's history, while the marriages of his other children connected the Herrins with numerous families throughout the region. Further research into census records, marriage records, military service files and cemetery records may help reconstruct Daniel's extensive family."
+      },
+      {
+        "heading": "Sources and Research Notes",
+        "text": "This account is based on information assembled by Thomas Earl Cleland, who identified Pioneers of Wiregrass Georgia, Volume II, by Folks Huxford, and South Georgia Rebels by Alton J. Murray as his sources. Cleland's article also references the April and May 1995 editions of Armadillo Tracks, published by the Brantley County Historical and Preservation Society, Inc. The original publication date and online location of Cleland's article have not yet been established. The reported family relationships, marriages and military service details require further corroboration. The account identifies seventeen of Daniel's reported eighteen children. The identity of the remaining child has not been established from this article. This story documents the family's historical experiences and Confederate military service within the context of the American Civil War, a conflict rooted in slavery and secession.",
+        "sources": [
+          "daniel-herrin-seven-sons-cleland"
+        ]
+      }
+    ],
+    "sources": [
+      "daniel-herrin-seven-sons-cleland",
+      "william-m-williams-headstone-application-1929"
+    ],
+    "status": "published"
+  }
 ]
