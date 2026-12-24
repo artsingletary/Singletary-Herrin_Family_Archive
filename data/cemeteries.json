@@ -2076,5 +2076,33 @@
         "note": "Husband of Great Grandaunt"
       }
     ]
+  },
+  {
+    "id": "riverside-baptist-church-cemetery",
+    "name": "Riverside Baptist Church Cemetery",
+    "city": null,
+    "county": "Lafayette",
+    "state": "Florida",
+    "latitude": 30.12899,
+    "longitude": -83.25759,
+    "description": "Riverside Baptist Church Cemetery is located in Lafayette County, Florida.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/2200310/riverside-baptist-church-cemetery",
+    "burials": [
+      {
+        "person_id": "mary-virginia-allen",
+        "name": "Mary Virginia Allen Mathis",
+        "last_name": "Mathis",
+        "years": "1912–1933",
+        "note": "Wife of Great Granduncle",
+        "findagrave_url": "https://www.findagrave.com/memorial/156187200/mary_virginia-mathis"
+      },
+      {
+        "name": "Essie Mae Evans Williams",
+        "last_name": "Williams",
+        "years": "1921–1991",
+        "note": "2nd Cousin 2x Removed",
+        "findagrave_url": "https://www.findagrave.com/memorial/156155575/essie_mae_williams"
+      }
+    ]
   }
 ]

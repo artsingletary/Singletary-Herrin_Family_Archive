@@ -1498,24 +1498,25 @@
         ]
     },
     {
-        "id": "frank-mathis-mary-allen-parental-consent-1927",
-        "type": "Marriage Record",
-        "title": "1927 Parental Consent for Marriage of Frank Mathis and Mary Allen",
-        "people": [
-            "frank-mathis-1907",
-            "mary-virginia-allen"
-        ],
-        "date": "1927-12-24",
-        "location": "Lafayette County, Florida",
-        "description": "Parental consent dated December 24, 1927, authorizing the marriage of Mary Allen, age 15, to Frank Mathis. The document identifies Mary's parents as R. H. Allen and Florence Allen and is witnessed by Lafayette County Judge Moses H. Padgett.",
-        "supports": [
-            "Mary Allen was 15 years old in December 1927",
-            "Mary Allen received parental consent to marry Frank Mathis",
-            "The parental consent was signed December 24, 1927"
-        ],
-        "documents": [
-            "1927_frank_mathis_mary_allen_parental_consent.jpg"
-        ]
+      "id": "frank-mathis-mary-allen-parental-consent-1927",
+      "type": "Marriage Record",
+      "title": "1927 Parental Consent for Marriage of Frank Mathis and Mary Allen",
+      "people": [
+        "frank-mathis-1907",
+        "mary-virginia-allen"
+      ],
+      "date": "1927-12-24",
+      "location": "Lafayette County, Florida",
+      "description": "Parental consent dated December 24, 1927, authorizing the marriage of Mary Allen, age 15, to Frank Mathis. The document identifies Mary's parents as R. N. Allen and Florence Allen. They are identified through family research as Robert Newton Allen and Florence Fryer. The consent was sworn before Lafayette County Judge Padgett.",
+      "supports": [
+        "Mary Allen was 15 years old in December 1927",
+        "Identification of Mary's parents",
+        "Parental consent for Mary's marriage to Frank Mathis",
+        "Parental consent dated December 24, 1927"
+      ],
+      "documents": [
+        "1927_frank_mathis_mary_allen_parental_consent.jpg"
+      ]
     },
     {
         "id": "hiram-jackson-herrin-death-certificate-1928",
@@ -1780,18 +1781,18 @@
         ]
     },
     {
-        "id": "1933-mary-virginia-allen-mathis-death-certificate",
-        "file": "1933_mary_virginia_allen_mathis_death_certificate.jpg",
-        "title": "1933 Florida Death Certificate — Mary Virginia Allen Mathis",
-        "description": "Florida death certificate, state file number 20078, documenting the death of Mary Mathis on June 7, 1933, in Mayo, Lafayette County, Florida, at age 21. She was born December 15, 1911, and was the wife of Frank Mathis. Her parents were Newt Allen and Florence Fryer. She was buried at Riverside Cemetery in Lafaytte County on June 8, 1933. Her death preceded the appearance of her children Joseph Henry and Honorine Virginia Mathis in their paternal grandparents' household in the 1935 Florida State Census.",
-        "type": "death",
-        "people": [
-            "mary-virginia-allen"
-        ],
-        "family_lines": [
-            "singletary"
-        ],
-        "date": "1933-06-07"
+      "id": "1933-mary-virginia-allen-mathis-death-certificate",
+      "file": "1933_mary_virginia_allen_mathis_death_certificate.jpg",
+      "title": "1933 Florida Death Certificate — Mary Virginia Allen Mathis",
+      "description": "Florida death certificate, state file number 20078, documenting the death of Mary Mathis on June 7, 1933, in Mayo, Lafayette County, Florida. The certificate records her birth year as 1912 and her age at death as 21. She was the wife of Frank Mathis, who served as the informant. Her parents were recorded as Newt Allen and Florence Fryer. Newt Allen is identified through family research as Robert Newton Allen. Mary was buried at Riverside Cemetery in Lafayette County on June 8, 1933. Her gravestone records a conflicting death date of July 8, 1933. The archive adopts the death certificate's death date. Her death preceded the appearance of her children Joseph Henry and Honorine Virginia Mathis in their paternal grandparents' household in the 1935 Florida State Census.",
+      "type": "death",
+      "people": [
+        "mary-virginia-allen"
+      ],
+      "family_lines": [
+        "singletary"
+      ],
+      "date": "1933-06-07"
     },
     {
         "id": "1935-daniel-m-mathis-family-census",
@@ -6721,6 +6722,29 @@
       ],
       "documents": [
         "2005_honorine_virginia_mathis_grimsley_obituary.jpg"
+      ]
+    },
+    {
+      "id": "1920-robert-newton-allen-family-census",
+      "type": "census",
+      "title": "1920 U.S. Federal Census — Robert Newton Allen Family",
+      "people": [
+        "mary-virginia-allen"
+      ],
+      "family_lines": [
+        "singletary"
+      ],
+      "date": "1920",
+      "location": "Lafayette County, Florida",
+      "description": "1920 United States Federal Census, Lafayette County, Florida. Mary Allen was recorded as seven years old in the household of her parents. Her father was employed as a farmer. Mary's reported age is consistent with the December 20, 1912, birth date recorded on her gravestone.",
+      "supports": [
+        "Mary Allen's approximate birth year",
+        "Residence in Lafayette County",
+        "Family household",
+        "Father's occupation"
+      ],
+      "documents": [
+        "1920_robert_newton_allen_family_census.jpg"
       ]
     }
 ]

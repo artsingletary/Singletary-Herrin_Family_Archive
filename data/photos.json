@@ -2051,5 +2051,15 @@
       "date": null,
       "location": null,
       "photographer": null
+    },
+    {
+      "id": "mary-virginia-allen-grave",
+      "file": "mary_virginia_allen_grave.jpg",
+      "type": "grave",
+      "caption": "Gravestone of Mary V. Allen Mathis at Riverside Baptist Church Cemetery, Lafayette County, Florida. The inscription records her birth as December 20, 1912, and her death as July 8, 1933.",
+      "people": [
+        "mary-virginia-allen"
+      ],
+      "location": "Riverside Baptist Church Cemetery, Lafayette County, Florida"
     }
 ]

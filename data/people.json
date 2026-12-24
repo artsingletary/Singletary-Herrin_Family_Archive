@@ -5,10 +5,10 @@
     "middle_name": "Virginia",
     "last_name": "Allen",
     "display_name": "Mary Virginia Allen",
-    "birth_year": 1911,
+    "birth_year": 1912,
     "death_year": 1933,
-    "birth_date": "1911-05-04",
-    "death_date": "1933-05-07",
+    "birth_date": "1912-12-20",
+    "death_date": "1933-06-07",
     "father": null,
     "mother": null,
     "spouses": [
@@ -18,11 +18,14 @@
       "singletary"
     ],
     "biography": [
-      "Mary Virginia Allen was born May 4, 1911, in Lafayette County, Florida, the daughter of Lewis Allen and Florence Fryer.",
-      "Mary married Frank Mathis (1907–1969) on December 24, 1927, in Mayo, Lafayette County, Florida. Their marriage was performed by County Judge Moses H. Padgett, following written parental consent because Mary was 15 years old. The couple had two children: Joseph Henry Mathis, born April 19, 1930, and Honorine Virginia Mathis, born October 5, 1932.",
-      "Mary died June 7, 1933, in Mayo, Lafayette County, Florida, at the age of 21. Her death certificate identifies Frank Mathis as her husband.",
-      "At the time of Mary's death, Joseph was three years old and Honorine was approximately eight months old."
-    ]
+      "Mary Virginia Allen was born December 20, 1912, in Lafayette County, Florida, the daughter of Robert Newton Allen and Florence Fryer.",
+      "In the 1920 United States Federal Census, Mary was recorded as seven years old and living with her parents in Lafayette County, Florida. Her father was employed as a farmer.",
+      "On December 24, 1927, Mary married Frank Mathis (1907–1969) in Mayo, Lafayette County, Florida. Mary was 15 years old, and her parents provided written consent for the marriage. The couple had two children: Joseph Henry Mathis, born April 19, 1930, and Honorine Virginia Mathis, born October 5, 1932.",
+      "Mary died on June 7, 1933, in Mayo, Lafayette County, Florida, and was buried the following day at Riverside Baptist Church Cemetery. At the time of her death, Joseph was three years old and Honorine was eight months old.",
+      "Mary's gravestone records her birth as December 20, 1912, and her death as July 8, 1933. Her birth date is consistent with her reported ages in the 1920 census and 1927 parental consent. Her death certificate records her birth year as 1912 and her age as 21. The archive adopts the gravestone's birth date and the death certificate's death date, making her 20 years old at death."
+    ],
+    "birth_place": "Lafayette County, Florida, United States",
+    "death_place": "Mayo, Lafayette County, Florida, United States"
   },
   {
     "id": "emma-e-blanton-1857",
@@ -1490,7 +1493,7 @@
     ],
     "biography": [
       "Frank Mathis was born April 30, 1907, in Madison County, Florida, the son of Daniel Mathis and Mary Frances Darling. He was a brother of Lela Mae Mathis.",
-      "Frank married his first wife, Mary Virginia Allen (1911–1933), on December 24, 1927, in Mayo, Lafayette County, Florida. The ceremony was performed by County Judge Moses H. Padgett. Because Mary was only 15 years old, her parents provided written consent for the marriage. Frank and Mary had two children, Joseph Henry Mathis (1930–2012) and Honorine Virginia Mathis (1932–2005), both born in Mayo, Florida. Mary died June 7, 1933, leaving Frank with two young children.",
+      "Frank married his first wife, Mary Virginia Allen (1912–1933), on December 24, 1927, in Mayo, Lafayette County, Florida. The ceremony was performed by County Judge Padgett. Because Mary was 15 years old, her parents provided written consent for the marriage. Frank and Mary had two children, Joseph Henry Mathis (1930–2012) and Honorine Virginia Mathis (1932–2005), both born in Mayo, Florida. Mary died June 7, 1933, leaving Frank with two young children.",
       "Frank later married Minnie Ola Redman. The couple lived in Sneads, Jackson County, Florida. Frank worked in a furniture mill before retiring and was a member of the Baptist Church of Sneads.",
       "Frank died July 22, 1969, at Florida State Hospital in Chattahoochee, Gadsden County, Florida, at age 62. His obituary identified Minnie as his surviving wife, along with his two children and a stepson, John Wayne McQuaid.",
       "He was buried at Mount Pleasant Cemetery in Chattahoochee, Gadsden County, Florida."
