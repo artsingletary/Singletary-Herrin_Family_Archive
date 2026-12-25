@@ -43,7 +43,7 @@
             </label>
 
             <select id="tree-person-select">
-                {% for person in people | sort(attribute="display_name") %}
+                {% for person in people %}
                 <option value="{{ person.id }}"
                     {% if person.id == "everett-darling" %}selected{% endif %}>
                     {{ person.display_name }}{% if person.years %} ({{ person.years }}){% endif %}

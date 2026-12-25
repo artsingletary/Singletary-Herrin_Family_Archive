@@ -174,6 +174,30 @@ When inclusion is appropriate, generally limit information to:
 Do not add unnecessary exact birth dates, addresses,
 photographs, or personal information.
 
+### Profile Presentation
+
+The Family Tree person selection dropdown and family
+profile lists use consistent name and lifespan formatting.
+
+- Sort alphabetically by last name, then first name,
+  then birth year.
+- Place unknown birth years last when resolving name ties.
+- Display names in natural first-name-first order.
+- Enclose lifespan labels in parentheses when available.
+- Omit parentheses when no lifespan information is available.
+- Preserve maiden names, nicknames, and suffixes.
+
+Use the centralized sort_people_by_name() function in
+build_site.py for the initial alphabetical ordering.
+Templates should not override this ordering by sorting
+on display_name.
+
+Family profile lists retain their interactive sorting
+options and Direct Ancestors Only filter.
+
+Military Service sections are displayed only when a
+person has military service information.
+
 ## Historical Sources
 
 Historical sources are maintained in data/sources.json.
